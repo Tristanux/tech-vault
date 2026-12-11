@@ -180,6 +180,6 @@ de moi.
 - Port 9129 : choisi seulement pour cohabiter avec l'ancien gateway (9119). Au retrait de
   l'ancienne installation, revenir à un seul port standard et mettre à jour
   `webapp.public_url` en même temps.
-- Supprimer `/tmp/poto-setup`, `/tmp/poto-report.txt` et `/tmp/hermes-archive` (après
-  confirmation de l'archive côté `agents`).
+- Supprimer `/tmp/poto-setup` et `/tmp/poto-report.txt` (`/tmp/hermes-archive` supprimé
+  le 2026-12-11, archive constatée côté `agents` : 439 Mo).
 - Seconde copie des données brutes à la bascule.
