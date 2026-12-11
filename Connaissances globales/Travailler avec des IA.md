@@ -329,6 +329,15 @@ s'appuie sur ce qui est déjà décidé.
    gestionnaire de projet (recommandé par Poto, c'est la pièce centrale), Poto, ou les
    exécutants ?
    Vérifier : plus rien d'ouvert sur les principes.
+   **À raffiner plus tard, mis de côté : l'exécutant « jetable » est une notion
+   imparfaite.** Parfois il faut une session qui dure et qu'on peut observer : par
+   exemple un producteur YouTube lancé par le gestionnaire pour une opération très
+   longue, dont le contexte ne doit pas être perdu à chaque nouvelle instruction, et que
+   je veux pouvoir aller regarder. Piste de Poto : distinguer deux sortes d'exécutants,
+   le jetable (tâche courte, seul le résultat remonte) et la session longue (garde son
+   contexte, observable, qu'on peut relancer). D'après la description des outils Hermes,
+   un sous-agent a une transcription consultable en direct et peut être repris ou
+   réorienté ; non essayé.
 2. Bonnes pratiques : les quatre sont validées. La 1 (outils, formats et arborescences
    standards) et la 2 (trouvable sans lire) sont à régler sur ce qui est confortable pour
    un agent, pas pour un humain ; la 3 et la 4 sont portées par les garde-fous.
