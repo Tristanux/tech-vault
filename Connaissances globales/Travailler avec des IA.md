@@ -67,18 +67,21 @@ corrige pas.
   au quotidien, de mon point de vue à moi. Pas dans un projet.
 - **Un gestionnaire par projet** : mon seul interlocuteur pour ce projet. Il a des
   assistants en dessous, que je ne vois pas.
-- **À voir : des profils techniques génériques** (ex. « développeur ») communs à tous les
-  projets, qui portent les règles de conception et bonnes pratiques, et qu'un
-  gestionnaire déploie déjà formés.
-  - Poto : bonne idée sur le fond ; ce qui doit durer, c'est la fiche de poste (règles
-    partagées, chargées par un exécutant jetable), pas un agent permanent de plus. Et un
-    socle commun à tous les projets est l'endroit où la dérive coûte le plus cher : il
-    faut décider qui a le droit d'y écrire.
+- **Fiches de poste par domaine** (technique, documentaire…) : décidé sur le principe.
+  Très haut niveau : ma manière de travailler et mes préférences, pas des recettes. Ce
+  sont des règles partagées qu'un exécutant charge, pas des agents permanents.
+  **Seuls moi et Poto y écrivons** ; les gestionnaires proposent.
+- **Le spécifique du projet** (code, outils, particularités) appartient au gestionnaire du
+  projet et à ses agents, qui héritent de la fiche du domaine pour les règles de base.
+- Ça fait trois étages de règles (formulation de Poto) : **moi** (qui je suis, comment me
+  parler ; vrai pour tout agent), **le métier** (fiche de poste), **le projet**.
+  Exemple d'aujourd'hui : l'étage « moi » existe déjà, mais recopié à la main dans
+  l'`AGENTS.md` YouTube et dans le profil de Poto.
 
 ## Questions ouvertes
-1. **En cours : la hiérarchie de base.** Qui a le droit de modifier les règles communes
-   aux projets : moi/Poto seulement, les gestionnaires proposent (recommandé par Poto),
-   ou les gestionnaires les enrichissent librement ?
+1. **En cours : la hiérarchie de base.** Les fiches de métier : n'écrire que l'étage
+   « moi » et laisser une fiche naître quand un deuxième projet a besoin de la même règle
+   (recommandé par Poto), ou écrire dev et doc dès maintenant ?
 2. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
    retire).
 3. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
