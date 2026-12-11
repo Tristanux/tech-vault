@@ -133,7 +133,8 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 - Kokoro et Phonon passent sous `agents` (reconstruits depuis le lock) : mon compte ne
   garde que le navigateur.
 - Mode d'approbation du nouveau Poto : `smart`.
-- Interface Syncthing protégée par un mot de passe (fait par moi le 2026-12-11).
+- Interface Syncthing protégée par un mot de passe : décidé, mis par moi (pas encore
+  constaté le 2026-12-11).
 - J'ai fait moi-même une copie de `~/projects` et `~/docs` avant le déplacement.
 
 ## Suivi du chantier
