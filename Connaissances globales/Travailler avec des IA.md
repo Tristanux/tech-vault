@@ -544,12 +544,24 @@ s'appuie sur ce qui est déjà décidé.
   un modèle trop gros inutilement. Nuance de Poto : la puissance du skill est un défaut ;
   celui qui lance monte d'un cran après un échec dû au modèle. C'est ce que fait déjà
   l'existant avec ses routes (rapide, moyen, profond).
+- **Décidé : le manteau détermine aussi les outils chargés.** Ce que Hermes permet,
+  d'après la doc du dépôt officiel local (version du 2026-12-08, lue par Poto) :
+  - Les outils sont regroupés en *toolsets*. Une session se lance avec une liste de
+    toolsets et des skills préchargés (`hermes chat --toolsets … --skills …`). Un manteau
+    est donc une façon de lancer la session : un skill et des groupes d'outils.
+  - Chaque profil a ses toolsets par défaut (`hermes tools`), et on peut en couper en
+    cours de session (`/tools disable …`).
+  - *Tool Search* : les outils rares ne sont chargés qu'à la demande, ce qui réduit le
+    coût d'en avoir beaucoup. Déjà actif dans la session de Poto.
+  - Limites : un skill ne donne ni ne retire d'outils (c'est l'inverse, un skill peut
+    s'afficher ou non selon les outils présents), donc c'est au lancement que ça se
+    règle. Un sous-agent hérite des outils de celui qui le lance, sans pouvoir en avoir
+    plus ni qu'on lui en donne moins à l'appel, sauf à le router vers un autre profil.
+  - Non vérifié : comment l'app desktop permet de choisir toolsets et skills au démarrage
+    d'une session (la doc lue décrit la ligne de commande).
 
 ## Questions ouvertes
-1. **Recherche externe, dernier point : le coût de beaucoup d'outils.** Anthropic note
-   qu'un jeu d'outils resserré, adapté à la responsabilité, peut améliorer la fiabilité.
-   Proposition de Poto : le manteau détermine aussi les outils chargés (recommandé ; à
-   vérifier dans Hermes), ou tous les outils toujours disponibles ?
+1. Recherche externe : les quatre points sont traités.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
