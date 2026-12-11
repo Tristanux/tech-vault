@@ -582,10 +582,30 @@ s'appuie sur ce qui est déjà décidé.
   Aiguilleur (il lance la bonne session avec le bon manteau, puis s'efface et ne revient
   que pour la vue d'ensemble) ou relais (tout passe par lui). L'existant YouTube permet
   déjà d'ouvrir une session Producer et de la reprendre (d'après sa carte des agents).
+- **Décidé : le coordinateur est un aiguilleur.** Une fois le chantier lancé, je parle
+  directement à sa session.
+- Ma question : qui gère les problèmes dus au parallélisme ? Chaque chantier se plante
+  dans son coin, le coordinateur m'alerte, ou on conçoit pour qu'il n'y en ait pas, sachant
+  qu'on oubliera forcément quelque chose ? Réponse de Poto, en trois étages :
+  1. **Prévenir par la structure ce qu'on connaît** : chaque chantier a son espace à lui
+     (sa copie du projet, son état, son dossier de sortie), un seul écrivain par fichier
+     partagé, la machine du projet en lecture pour les opérateurs. Il reste peu de choses
+     vraiment partagées : la carte graphique (voix), les quotas des services, une
+     bibliothèque commune.
+  2. **Pour ces ressources partagées, c'est la ressource qui arbitre** (une file
+     d'attente ou un verrou dans l'outil), pas les agents entre eux.
+  3. **Pour l'imprévu : échouer proprement et visiblement, pas astucieusement.** Le
+     chantier qui rencontre une anomalie s'arrête à un point sûr et l'écrit dans son état
+     (« bloqué »), sans corriger ni contourner. Le coordinateur, qui lit les états, le
+     voit et m'alerte avec les faits. Je décide ; le développeur corrige ensuite la
+     cause, de préférence par la structure.
+  - Comme chaque chantier est dans son espace et dans git, une collision coûte un
+    travail à refaire, pas un dégât.
 
 ## Questions ouvertes
-1. **En cours : le coordinateur.** Aiguilleur, je parle ensuite directement à la session
-   de chantier (recommandé par Poto), ou relais pour tout ?
+1. **En cours : le coordinateur et le parallèle.** Devant un conflit, le coordinateur
+   m'alerte et je décide (recommandé par Poto), ou il arbitre lui-même (réordonner,
+   relancer) et me prévient après ?
    Recherche externe : les quatre points sont traités.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
