@@ -84,6 +84,10 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   leçon notée après un contournement, plus précise et plus récente qu'une règle générale,
   tend à l'emporter, et dans une longue session les consignes du début pèsent de moins en
   moins.
+- **Hermes ne gère pas mémoire et skills tout seul** : relecture automatique en
+  arrière-plan et entretien automatique des skills coupés sur tous les profils. On les
+  fait évoluer nous-mêmes, explicitement, en conversation, selon les besoins. Raison :
+  sur 205 écritures de skills dans `poto`, 191 venaient de cette relecture (2026-12-11).
 - Une fiche de poste est un skill chargé à la demande. Elles restent vides tant qu'aucune
   règle n'est mûre.
 - Dans un projet : un socle commun court lu par tous (ce qu'est le projet, où sont les
@@ -205,9 +209,9 @@ minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centi
 - Peut-on couper l'écriture de mémoire et de skills pour une session donnée. Constaté le
   2026-12-11 : pendant la discussion, deux skills (`machine-tooling-admin`,
   `thinking-partner-conversation`) et trois notes de mémoire, dont un doublon, sont
-  apparus dans le profil `poto` sans que la session de Poto les ait écrits ; sans doute
-  un mécanisme d'arrière-plan de Hermes, non identifié. Poto a retiré les trois notes en
-  les remplaçant par une seule.
+  apparus dans le profil `poto` sans que la session de Poto les ait écrits. Poto a retiré
+  les trois notes en les remplaçant par une seule. **Identifié** : la relecture
+  automatique en arrière-plan de Hermes (journal des skills) ; décidé de la couper.
 - Les traces de Hermes suffisent-elles à retrouver les phases d'un workflow.
 - Comment le petit contrôle sur l'opérateur distingue les manteaux, puisque c'est le même
   agent.
