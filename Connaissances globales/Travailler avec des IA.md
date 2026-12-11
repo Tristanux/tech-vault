@@ -84,11 +84,34 @@ elles se rempliront au fur et à mesure, au bon étage. Aucun agent n'est écrit
 Exemple d'aujourd'hui : l'étage « moi » existe déjà, mais recopié à la main dans
 l'`AGENTS.md` YouTube et dans le profil de Poto.
 
+### Sécurité et accès (en cours)
+- Mon inquiétude : tout est dans ma home, les agents accèdent à peu près à tout, je ne
+  connais pas leurs limites. Je veux que « qui accède à quoi » soit clair et posé dès la
+  hiérarchie de base.
+- **Constaté par Poto (2026-12-11)** : tout tourne sous mon compte `tle`, sans cloison.
+  Depuis sa session, Poto peut lire `~/.ssh`, `~/.gnupg`, `~/.mozilla`, le vault Perso et
+  `~/.hermes/.env`. Aucun profil ne déclare de bac à sable dans sa config (donc supposé :
+  les agents YouTube sont dans le même cas, non testé depuis leurs sessions). Seule
+  limite réelle vue : pas de `sudo` sans mot de passe.
+- Principe proposé par Poto : **une consigne n'est pas une limite**, seul le système
+  limite. Le risque n'est pas l'agent malveillant mais l'erreur, et l'agent qui lit un
+  contenu extérieur piégé ; dangereux quand il cumule contenu extérieur + données privées
+  + moyen d'envoyer dehors.
+- Zones proposées, qui suivent la hiérarchie : **privé** (clés, navigateur, Perso, mails :
+  aucun agent de projet) ; **machine/tooling** (Poto seul) ; **projet** (son gestionnaire
+  et ses exécutants, leur dossier et rien d'autre) ; **actes irréversibles vers
+  l'extérieur** (publier, payer, envoyer, supprimer : mon accord). Un exécutant n'a
+  jamais plus que celui qui l'a lancé.
+- Point faible assumé : Poto est de mon côté du mur, avec un accès large.
+
 ## Questions ouvertes
-1. **Suite possible de la hiérarchie** : le test qui dit à quel étage va une règle
-   (piste de Poto : le plus haut étage où elle est vraie pour tout ce qui est en dessous).
-2. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
+1. **En cours : sécurité.** Quelle force pour le mur : un seul mur entre « moi + Poto »
+   et tous les agents de projet (recommandé par Poto), un mur par projet, ou des
+   consignes seules + sauvegardes ? Le « comment » dans Hermes n'est pas encore regardé.
+2. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
+   étage où elle est vraie pour tout ce qui est en dessous).
+3. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
    retire).
-3. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
+4. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
    entretenue, ou une page courte entretenue + le reste à la demande ?
-4. Plus tard : comment vérifier sans y passer mes journées.
+5. Plus tard : comment vérifier sans y passer mes journées.
