@@ -320,6 +320,9 @@ s'appuie sur ce qui est déjà décidé.
   dans cette note en attendant d'être utile.
 - Suite voulue : descendre dans chaque catégorie d'agents et leur organisation, pour les
   théoriser dans un premier temps (toujours sans rien construire).
+- Schémas dans les notes : en Mermaid (bloc de code que Obsidian dessine, et qui reste du
+  texte lisible par un agent). Le schéma de la page est passé de l'arbre en texte à
+  Mermaid ; rendu non vérifié par Poto, à regarder dans Obsidian.
 
 ## Questions ouvertes
 1. **En cours : détailler les catégories d'agents.** Par laquelle commencer : le

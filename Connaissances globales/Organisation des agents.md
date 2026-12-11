@@ -7,11 +7,17 @@ profils Hermes) ne suit pas ce schéma. Le raisonnement et le détail sont dans
 
 ## Qui parle à qui
 
-```
-Moi                        décide, juge le résultat
-├── Poto                   à côté de moi, hors des projets : réfléchir, outillage, quotidien
-└── Gestionnaire de projet un par projet, mon seul interlocuteur sur ce projet
-    └── Exécutants         jetables, lancés pour une tâche, je ne les vois pas
+```mermaid
+flowchart TD
+    Moi["Moi<br>décide, juge le résultat"]
+    Poto["Poto<br>à côté de moi, hors des projets<br>réfléchir, outillage, quotidien"]
+    Gestionnaire["Gestionnaire de projet<br>un par projet, mon seul interlocuteur"]
+    Executants["Exécutants<br>jetables, lancés pour une tâche"]
+    Moi --- Poto
+    Moi -->|demande| Gestionnaire
+    Gestionnaire -->|compte rendu| Moi
+    Gestionnaire -->|demande| Executants
+    Executants -->|compte rendu| Gestionnaire
 ```
 
 - Une **demande** descend : le but, à quoi on voit que c'est fini, les limites.
