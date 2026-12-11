@@ -152,6 +152,19 @@ de moi.
   (pas `wheel`), home `/home/agents` en `700`, services autorisés hors session
   (`Linger=yes`). Le refus de `sudo` depuis une session d'agent sera constaté à l'étape 6.
   Ensuite : étape 2, installer Hermes sous `agents`.
+- **Étape 2 faite (2026-12-11)** : Hermes `2e0157dd` sous `agents`, Blank Slate, profil
+  par défaut = Poto (aucun autre profil), réglages décidés appliqués, skills
+  `hermes-agent` et `obsidian` identiques à l'original. Prompt système 14,4 → 8,1 Ko
+  (index des skills 3,3 → 0,2 Ko) ; schémas d'outils inchangés (31,6 Ko). Test : répond
+  « Poto », `id` = `agents`. Piège rencontré : `install.sh --non-interactive` sème tous
+  les skills fournis avant que Blank Slate pose le marqueur ; corrigé par
+  `hermes skills opt-out --remove` puis recopie des deux skills. Pas encore portés : nos
+  deux skills, la mémoire de départ, le plugin de délégation.
+- **Hors étape** : copie figée des données brutes (conversations de tous les profils,
+  journaux, mémoire, skills, historiques git, sessions Claude Code YouTube ; sans
+  secrets) dans `/home/agents/archive/hermes-2026-12-11`. Une seconde copie est à faire
+  à la bascule.
+- Ensuite : étape 3, relier le navigateur au nouveau gateway (port 9129).
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
