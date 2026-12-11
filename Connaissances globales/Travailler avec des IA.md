@@ -384,13 +384,24 @@ s'appuie sur ce qui est déjà décidé.
     demande, revérifier, ranger) revient surtout à la session de chantier.
   - La page [[Connaissances globales/Organisation des agents|Organisation des agents]]
     est corrigée en ce sens.
+- **Décidé : un état par chantier, écrit par sa session.** Le coordinateur le lit sans y
+  écrire.
+- Ma question : faut-il aller chercher les bonnes pratiques publiées, ou Poto en sait-il
+  assez ? Réponse de Poto : ça vaut le coup, de façon bornée. Tout ce qu'il a avancé ici
+  est du raisonnement tiré de son entraînement, jamais mesuré ; le domaine bouge vite ;
+  et nos décisions sont structurelles, donc peu chères à confronter maintenant et chères
+  à défaire plus tard. Limites : beaucoup de contenu en ligne est de l'opinion ou du
+  marketing, seules comptent les sources de première main (retours d'équipes qui ont
+  fait tourner des systèmes d'agents, doc Hermes) ; et mes propres mesures sur YouTube
+  valent plus que n'importe quel article pour mon cas.
 
 ## Questions ouvertes
-1. **En cours : coordinateur et sessions de chantier.** Qui tient l'état : un état par
-   chantier, écrit par sa session, que le coordinateur lit sans écrire (recommandé par
-   Poto, cohérent avec « un seul écrivain » et « le coordinateur ne détient rien »), ou
-   un état de projet unique tenu par le coordinateur ? Même question ensuite pour les
-   règles du projet et le journal.
+1. **Recherche externe** : lancer une recherche bornée qui confronte nos décisions à des
+   sources de première main et ne rend que confirmations, contradictions et oublis, avec
+   les liens (recommandé par Poto, maintenant et en arrière-plan), plus tard, ou pas du
+   tout ?
+   **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
+   les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
    **Traité : l'exécutant « jetable » était une notion imparfaite.** Mon besoin d'une
    session qui dure et qu'on peut observer (le producteur YouTube sur une opération très
