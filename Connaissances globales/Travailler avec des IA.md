@@ -311,8 +311,21 @@ s'appuie sur ce qui est déjà décidé.
   hors dépôt ; celles-là sont donc de mon côté, au même titre que les actes vers
   l'extérieur.
 
+### Premier noyau (écrit)
+- À ma demande, Poto a écrit une page de doc courte, pour moi : le noyau d'organisation
+  des agents et les grands principes.
+  [[Connaissances globales/Organisation des agents|Organisation des agents]].
+  Elle ne reprend que la hiérarchie, les trois étages, le mur et six principes ; le reste
+  (journal des décisions, fichier d'état, rangement, détail de la vérification) reste
+  dans cette note en attendant d'être utile.
+- Suite voulue : descendre dans chaque catégorie d'agents et leur organisation, pour les
+  théoriser dans un premier temps (toujours sans rien construire).
+
 ## Questions ouvertes
-1. Vérifier : plus rien d'ouvert sur les principes.
+1. **En cours : détailler les catégories d'agents.** Par laquelle commencer : le
+   gestionnaire de projet (recommandé par Poto, c'est la pièce centrale), Poto, ou les
+   exécutants ?
+   Vérifier : plus rien d'ouvert sur les principes.
 2. Bonnes pratiques : les quatre sont validées. La 1 (outils, formats et arborescences
    standards) et la 2 (trouvable sans lire) sont à régler sur ce qui est confortable pour
    un agent, pas pour un humain ; la 3 et la 4 sont portées par les garde-fous.

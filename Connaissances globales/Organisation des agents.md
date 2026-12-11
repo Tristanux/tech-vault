@@ -1,0 +1,56 @@
+# Organisation des agents
+
+Le noyau de départ : qui fait quoi, et les grands principes. Tout ce qui suit est décidé
+sur le principe (2026-12-11). **Rien n'est encore construit** : l'existant (projet YouTube,
+profils Hermes) ne suit pas ce schéma. Le raisonnement et le détail sont dans
+[[Connaissances globales/Travailler avec des IA|Travailler avec des IA]].
+
+## Qui parle à qui
+
+```
+Moi                        décide, juge le résultat
+├── Poto                   à côté de moi, hors des projets : réfléchir, outillage, quotidien
+└── Gestionnaire de projet un par projet, mon seul interlocuteur sur ce projet
+    └── Exécutants         jetables, lancés pour une tâche, je ne les vois pas
+```
+
+- Une **demande** descend : le but, à quoi on voit que c'est fini, les limites.
+- Un **compte rendu** remonte : le résultat, ce qui est vérifié ou supposé, ce qui n'a
+  pas marché, ce qui m'attend.
+- Un exécutant n'a jamais plus de droits que celui qui l'a lancé, et il n'écrit pas dans
+  les fichiers communs : un seul écrivain par fichier partagé, le gestionnaire.
+
+## Où vivent les règles
+
+Trois étages, chacun hérite du précédent. Une règle va à l'étage le plus haut où elle
+reste vraie pour tout ce qui est en dessous.
+
+| Étage | Contient | Qui écrit |
+|---|---|---|
+| 1. Moi | Qui je suis, comment me parler | Moi et Poto |
+| 2. Le métier | Une fiche de poste par domaine (technique, documentaire) : ma manière de travailler. Vides pour l'instant | Moi et Poto ; les gestionnaires proposent |
+| 3. Le projet | Code, outils, particularités | Le gestionnaire du projet |
+
+## Le mur
+
+- Moi seul d'un côté, tous les agents de l'autre, Poto compris.
+- Tout est fermé par défaut ; on ouvre à chacun ce dont il a besoin.
+- Le mur est tenu par le système, pas par des consignes.
+- Ce qui le traverse passe par moi : l'agent prépare, j'appuie. Cela vaut pour le
+  système, ma home, publier, payer, envoyer, et pour ce qui n'est pas vraiment réversible
+  (bases de données, configuration).
+
+## Les principes
+
+1. **Je lâche le comment, je garde le quoi et le « est-ce bon ».** Je juge le résultat,
+   pas le travail.
+2. **Un agent repart de zéro à chaque session.** Ce qui doit durer est écrit dans son
+   environnement, pas expliqué une fois.
+3. **Une consigne n'est pas une limite.** Ce qui doit être garanti l'est par le système
+   ou par un contrôle.
+4. **Le banal plutôt que l'original.** Des outils, formats et arborescences standards, où
+   chaque chose se trouve sans avoir à tout lire.
+5. **Rien n'entre tant que son absence n'a pas fait mal.** Ce qui est chargé en permanence
+   tient sur une page, en ordre de grandeur : pour ajouter, on retire.
+6. **On corrige le résultat d'abord.** Si l'erreur revient, on corrige la cause : une
+   demande plus claire, puis un contrôle, et en dernier une règle.
