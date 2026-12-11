@@ -9,6 +9,21 @@ récapitulatif point par point ; le détail seulement sur demande ; une question
 sous forme d'options. Les projets (`~/projects`) ne servent que d'exemples, on ne les
 corrige pas.
 
+## Priorité absolue : ne pas refaire un empilement
+
+**Très important, à relire avant toute mise en œuvre.** Cette note accumule beaucoup
+d'idées qui semblent bonnes une par une, et on va continuer à en ajouter. Le danger est de
+reproduire exactement ce qu'on veut quitter : des instructions énormes, un bloc de
+consignes par bonne idée, des scripts autour, et de nouveau un système trop gros.
+
+- Cette note est un **réservoir d'idées, pas un cahier des charges**. « Décidé » ici veut
+  dire « d'accord sur le principe », pas « à écrire dans les instructions d'un agent ».
+- Le jour où on met en œuvre : partir du plus petit noyau possible, **élaguer et supprimer
+  ce qui ne sert pas**, et organiser pour que ça ne s'accumule pas.
+- Garde-fous proposés par Poto : une idée n'entre dans les instructions que quand son
+  absence a fait mal une fois ; ce qui est chargé en permanence a un budget de taille ;
+  ce qu'un contrôle peut tenir ne s'écrit pas en consigne.
+
 ## 2026-12-11
 
 ### Point de départ
@@ -248,20 +263,17 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     - Mécanisme général contre l'accumulation, pour ce qui est chargé en permanence
       (règles, état) : **un budget de taille**, pour ajouter il faut retirer ou fusionner.
       C'est la contre-pression qui manque aujourd'hui.
-  - **5. Le rangement de fin de session** (mon idée, en cours). En fin de session, le
-    gestionnaire fait un petit ménage de tout ce qui est en cours, pas seulement des
-    décisions, pour limiter la dérive après une longue session. Avis de Poto : bon
-    moment, puisque la session suivante repart de zéro. Contenu court et mécanique :
-    état à jour, décisions remplacées marquées, restes temporaires retirés, commit, et ce
-    qui n'a pas pu être clos est dit. Réserve : une session ne se termine pas toujours
-    proprement (app fermée, contexte épuisé), donc le rangement ne peut pas dépendre
-    uniquement de « la fin ».
+  - **5. Le rangement** (mon idée, décidé). Le gestionnaire fait un petit ménage de tout
+    ce qui est en cours, pas seulement des décisions, pour limiter la dérive après une
+    longue session. **Déclenché à chaque jalon, et quand je dis qu'on clôture.** Contenu
+    court et mécanique : état à jour, décisions remplacées marquées, restes temporaires
+    retirés, commit, et ce qui n'a pas pu être clos est dit. Raison du déclenchement par
+    jalon : une session ne se termine pas toujours proprement (app fermée, contexte
+    épuisé).
 
 ## Questions ouvertes
-1. **En cours : le rangement.** Déclenché à chaque jalon et quand je dis qu'on clôture
-   (recommandé par Poto), ou seulement quand je le demande ?
-   Restent ensuite : confirmer « un seul écrivain » ; puis les quatre pratiques (Poto
-   propose de commencer par la 4).
+1. **Bonnes pratiques, suite** : confirmer « un seul écrivain par fichier » ; puis les
+   quatre pratiques (Poto propose de commencer par la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
