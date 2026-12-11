@@ -203,6 +203,11 @@ de moi.
   mémoire réécrite (3,2 → 2,2 Ko), sans référence à un projet en particulier : la base
   reste générique. Écritures de mémoire et de skills soumises à mon accord
   (`memory.write_approval` et `skills.write_approval`), à revoir si l'interface déplaît.
+- **Doc à jour (2026-12-11)** : README de `tooling` (qui tourne où, recette « nouvelle
+  machine » de l'installation légère) et `Tooling.md` ; `profiles-snapshot` copie aussi
+  mémoire et skills, avec contrôle anti-secret ; `versions-check` traite Kdenlive comme
+  optionnel par compte.
+- Ensuite : étape 6, vérification des cinq points depuis le nouveau Poto.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
@@ -214,6 +219,9 @@ de moi.
   `webapp.public_url` en même temps.
 - `/tmp` : rien à faire, vidé au redémarrage (archive constatée côté `agents` avant).
 - Seconde copie des données brutes à la bascule.
+- `tooling/profiles/` : `profiles-snapshot` ne se lance plus que sous `agents` (il copie
+  désormais aussi mémoire et skills). Au retrait, supprimer les dossiers des anciens
+  profils de `tle` (ils restent dans l'historique git).
 - Supprimer sous `tle` les anciennes copies de la voix (`~/tools/kokoro-venv`,
   `phonon-venv`, `whisper.cpp`, `models`, `~/.cache/huggingface` : environ 23 Go) et ses
   unités désactivées, une fois la nouvelle installation validée.
