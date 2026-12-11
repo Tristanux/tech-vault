@@ -114,9 +114,12 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
   desktop, automatiques). Coupés : génération d'images, contrôle du bureau, tâches
   planifiées, connexion de comptes, liste de tâches. `tts` : à garder seulement si la
   réponse parlée de l'app en dépend (à vérifier à l'étape 0).
-- À trancher à l'étape 0, proposition de Poto : couper l'entretien automatique des skills
-  (curator), et soumettre à mon accord les écritures de la relecture automatique
-  (`write_approval`). Mesurer la taille du prompt avant et après pour constater le gain.
+- Hermes ne gère plus mémoire et skills tout seul : relecture automatique en arrière-plan
+  coupée (`/refine` reste possible à la main) et entretien automatique des skills
+  (curator) coupé. Mémoire et skills changent seulement en conversation, explicitement,
+  selon les besoins. Constat qui l'a motivé : sur 205 écritures de skills dans `poto`,
+  191 venaient de cette relecture. Mesurer la taille du prompt avant et après pour
+  constater le gain.
 
 ## Suivi du chantier
 
