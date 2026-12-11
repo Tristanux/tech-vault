@@ -559,6 +559,19 @@ s'appuie sur ce qui est déjà décidé.
     plus ni qu'on lui en donne moins à l'appel, sauf à le router vers un autre profil.
   - Non vérifié : comment l'app desktop permet de choisir toolsets et skills au démarrage
     d'une session (la doc lue décrit la ligne de commande).
+- Ma question : un sous-agent reçoit-il à chaque lancement un énorme bloc d'instructions
+  avec tous les skills, d'où un gros gâchis de contexte ? **Mesuré par Poto** sur les
+  trois sous-agents de la recherche (profil `poto`, 2026-12-11) :
+  - Consignes reçues par un sous-agent : environ 13 600 caractères. Ni le `SOUL.md` de
+    Poto ni sa mémoire n'y figurent.
+  - Les skills n'y sont pas en entier : seulement un index d'une ligne par skill, environ
+    3 300 caractères pour 41 skills. Le contenu d'un skill n'est lu que s'il est chargé.
+  - Le plus gros coût fixe est ailleurs : les descriptions d'outils, 33 600 octets pour
+    19 outils dans la session de Poto (le sous-agent en hérite, un peu moins ; non mesuré
+    pour lui).
+  - 95 à 97 % des tokens d'entrée des trois sous-agents ont été relus depuis le cache.
+  - Conclusion : pas de gros gâchis, un petit. Les deux leviers sont ceux déjà décidés :
+    peu de skills actifs par profil, et des outils resserrés par manteau.
 
 ## Questions ouvertes
 1. Recherche externe : les quatre points sont traités.
