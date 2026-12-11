@@ -132,12 +132,19 @@ l'`AGENTS.md` YouTube et dans le profil de Poto.
   chaîne voix, et comment Hermes le permet concrètement.
 - **Décidé sur le principe : les actes irréversibles vers l'extérieur passent par mon
   accord** (publier, payer, envoyer, supprimer).
+- « Poto hors de mon compte peut-il encore m'aider sur le système ou ponctuellement dans
+  ma home ? » Oui (réponse de Poto, principe, non essayé) : c'est moi qui ouvre la porte,
+  au cas par cas. Deux portes : **Poto prépare, j'exécute** (une commande ou un script
+  que je lance moi-même dans mon terminal, avec mon mot de passe) ; ou **j'ouvre un
+  dossier précis** le temps d'une tâche. Le mot de passe ne passe jamais par la
+  conversation. À savoir : `sudo` traverse tout le mur (root lit ma home), donc le
+  compte des agents n'a pas `sudo`.
 
 ## Questions ouvertes
-1. **Sécurité, reste à discuter** : comment cet accord est garanti. Piste de Poto, même
-   logique que le mur : l'agent n'a pas la clé (identifiants de publication, de paiement,
-   d'envoi), il prépare et j'appuie ; plutôt qu'un agent qui a la clé et la consigne de
-   demander. Pour « supprimer », en local : sauvegardes et git plutôt qu'un accord.
+1. **Sécurité, reste à discuter** : « l'agent prépare, j'appuie » devient-il la règle
+   générale pour tout ce qui traverse le mur (système, ma home, actes irréversibles vers
+   l'extérieur : l'agent n'a pas la clé), ou certains actes extérieurs se font sans moi ?
+   Pour « supprimer », en local : sauvegardes et git plutôt qu'un accord.
 2. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
 3. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
