@@ -198,17 +198,23 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     SQLite, banal et bien connu des agents. Pas avant d'en avoir le besoin.
 - **Les cadres, un par un** (demande, compte rendu, état, décision ; puis un seul
   écrivain par fichier).
-  - **1. La demande** (en cours). Proposition de Poto : trois éléments, **le but** (quoi
-    et pourquoi, une phrase), **fini quand** (ce qu'on peut constater), **les limites**
-    (ce qu'on ne touche pas). Le cadre contraint l'agent, pas moi : je dicte librement,
-    c'est le gestionnaire qui met ma demande sous cette forme, et il l'utilise telle
-    quelle pour ses exécutants.
+  - **1. La demande** (décidé). Trois éléments : **le but** (quoi et pourquoi, une
+    phrase), **fini quand** (ce qu'on peut constater), **les limites** (ce qu'on ne
+    touche pas). Le cadre contraint l'agent, pas moi : je dicte librement, c'est le
+    gestionnaire qui met ma demande sous cette forme, et il l'utilise telle quelle pour
+    ses exécutants. **Il démarre tout de suite en affichant sa lecture en une ligne** ;
+    il n'attend mon feu vert que pour un travail long ou irréversible.
+  - **2. Le compte rendu** (en cours). Proposition de Poto : quatre éléments, dans cet
+    ordre, **le résultat** (fait, pas fait ou en partie, une phrase), **vérifié ou
+    supposé**, **ce qui n'a pas marché**, **ce qui m'attend** (une décision, un fichier à
+    ouvrir avec son chemin). Même forme d'un exécutant vers le gestionnaire. Le détail
+    sur demande.
 
 ## Questions ouvertes
-1. **En cours : le cadre « demande ».** Après ma dictée, le gestionnaire démarre tout de
-   suite en affichant sa lecture en une ligne (recommandé par Poto, sauf travail long ou
-   irréversible), ou il reformule et attend mon feu vert à chaque fois ? Restent ensuite :
-   compte rendu, état, décision, un seul écrivain ; puis les quatre pratiques (Poto
+1. **En cours : le cadre « compte rendu ».** Le compte rendu d'un exécutant est une
+   déclaration, pas un fait : le gestionnaire revérifie ce qui porte le résultat et
+   signale le reste comme non vérifié (recommandé par Poto), ou il relaie tel quel ?
+   Restent ensuite : état, décision, un seul écrivain ; puis les quatre pratiques (Poto
    propose de commencer par la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
