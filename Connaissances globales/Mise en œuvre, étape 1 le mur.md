@@ -100,6 +100,23 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 - L'ancienne installation est gardée intacte jusqu'à ma validation de la nouvelle.
 - Le nouveau compte s'appelle `agents`.
 - L'exécutant est une session de Poto dédiée à ce chantier, sur l'installation actuelle.
+- On repart de quasiment zéro, au plus juste dès l'installation : sans les skills fournis
+  par Hermes (installation « à blanc », qui tient aussi aux mises à jour). Les autres
+  reviennent un par un, sur besoin constaté. Skills de départ :
+  - `hermes-agent`, dans sa version d'origine, sans les retouches locales ;
+  - `machine-tooling-admin`, qui reprend les leçons propres à la machine (voix, carte
+    graphique) tirées de l'ancien `hermes-agent` ;
+  - `obsidian` et `thinking-partner-conversation`.
+  `blocked-page-recovery`, `grounded-citations` et `systematic-debugging` (fournis par
+  Hermes, surtout utilisés pour YouTube) reviendront avec YouTube.
+- Outils gardés : fichiers, terminal, exécution de code, web, navigateur, vision, skills,
+  mémoire, questions, délégation, recherche dans les sessions (plus ceux de l'app
+  desktop, automatiques). Coupés : génération d'images, contrôle du bureau, tâches
+  planifiées, connexion de comptes, liste de tâches. `tts` : à garder seulement si la
+  réponse parlée de l'app en dépend (à vérifier à l'étape 0).
+- À trancher à l'étape 0, proposition de Poto : couper l'entretien automatique des skills
+  (curator), et soumettre à mon accord les écritures de la relecture automatique
+  (`write_approval`). Mesurer la taille du prompt avant et après pour constater le gain.
 
 ## Suivi du chantier
 
