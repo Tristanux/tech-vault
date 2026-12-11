@@ -603,10 +603,14 @@ s'appuie sur ce qui est déjà décidé.
     travail à refaire, pas un dégât.
 - **Décidé : devant un conflit, le coordinateur m'alerte et je décide.** Page de doc mise
   à jour (aiguilleur, alerte).
+- **Décidé : le coordinateur est un troisième manteau de l'équipier**, pas un agent à
+  part. Un projet a donc un seul agent, l'équipier, et trois manteaux : développeur,
+  opérateur, coordinateur. Page de doc mise à jour.
 
 ## Questions ouvertes
-1. **En cours : le coordinateur.** Est-ce un troisième manteau de l'équipier (recommandé
-   par Poto : pas d'agent en plus, même connaissance du projet) ou un agent à part ?
+1. Structure des agents de projet : plus rien d'ouvert sur les principes. Reste, si on
+   veut : le rôle de Poto dans ce schéma ; qui tient le journal des décisions quand
+   plusieurs chantiers tournent.
    Recherche externe : les quatre points sont traités.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).

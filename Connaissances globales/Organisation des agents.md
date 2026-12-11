@@ -32,7 +32,8 @@ flowchart TD
   est une fiche de poste chargée à la demande, pas une identité ; les droits sur le
   projet sont les mêmes. En anglais, pour les consignes des agents : *teammate*,
   *developer hat*, *operator hat*.
-- Le **coordinateur** n'est pas au-dessus, il est devant : un point d'entrée unique et de
+- Le **coordinateur** est le troisième manteau de l'équipier (*coordinator hat*). Il
+  n'est pas au-dessus, il est devant : un point d'entrée unique et de
   quoi mener plusieurs chantiers en parallèle. C'est un aiguilleur : il lance la bonne
   session avec le bon manteau, puis je parle directement à celle-ci. Il lit les états
   des chantiers et m'alerte quand l'un est bloqué ; il ne décide pas à ma place. Rien
