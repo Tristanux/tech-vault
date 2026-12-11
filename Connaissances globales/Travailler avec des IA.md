@@ -279,18 +279,45 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     jalon : une session ne se termine pas toujours proprement (app fermée, contexte
     épuisé).
 
+### Vérifier et corriger sans y passer mes journées (en cours)
+Explication de Poto (raisonnement, rien de mesuré). Rien de nouveau à construire : ça
+s'appuie sur ce qui est déjà décidé.
+- Principe : mon temps est la ressource rare, donc ne doit m'arriver que ce que moi seul
+  peux juger. Trois niveaux, du moins cher au plus cher :
+  1. **La machine** vérifie ce qui se vérifie mécaniquement (tests, contrôles, le « fini
+     quand » de la demande).
+  2. **Le gestionnaire** revérifie ce que rendent les exécutants ; au besoin un agent
+     neuf relit, parce que celui qui a fait le travail a tendance à le justifier.
+  3. **Moi** : seulement ce qui demande mon jugement (est-ce ce que je voulais, est-ce
+     bon). Je juge le résultat, en utilisateur, pas le travail.
+- Ce que je regarde : le résultat lui-même, le compte rendu, le fichier d'état, et le
+  journal parcouru (surtout les choix faits sans moi).
+- Ce qui rend ça léger : le critère de fin est fixé à la demande, donc je sais quoi
+  regarder ; je vérifie par sondage, avec une profondeur proportionnelle au coût d'une
+  erreur ; et la réversibilité remplace une partie de la vérification (tout est dans git,
+  rien d'irréversible ne part sans moi), donc une erreur non vue coûte peu.
+- Corriger : la première fois, on corrige le résultat. Si ça se reproduit, on corrige la
+  cause, dans cet ordre de préférence : une demande plus claire, puis un contrôle, puis
+  en dernier une règle au bon étage. C'est le garde-fou « une idée n'entre que quand son
+  absence a fait mal » appliqué.
+- Signaux de dérive sans tout relire : la même erreur qui revient, et un fichier d'état
+  ou des comptes rendus qui gonflent.
+
 ## Questions ouvertes
-1. Bonnes pratiques : les quatre sont validées. La 1 (outils, formats et arborescences
+1. **En cours : vérifier.** Où je place mon curseur : selon le risque (recommandé par
+   Poto : toujours ce qui est irréversible ou coûteux, le reste par sondage, plus serré
+   au début d'un projet), tout regarder au début puis relâcher, ou seulement le résultat
+   final ?
+2. Bonnes pratiques : les quatre sont validées. La 1 (outils, formats et arborescences
    standards) et la 2 (trouvable sans lire) sont à régler sur ce qui est confortable pour
    un agent, pas pour un humain ; la 3 et la 4 sont portées par les garde-fous.
    **Prochaine étape proposée par Poto** : dégager le plus petit noyau à mettre en œuvre
    (voir « Priorité absolue »), plutôt que d'ajouter des idées.
-2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
+3. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
-3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
+4. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
-4. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
-   retire). Piste déjà posée : un budget de taille sur ce qui est chargé en permanence.
-5. Réglé : le « comment ça marche » pour moi passe par le fichier d'état du projet et des
+5. Dérive des règles : largement couverte par « seuls moi et Poto écrivons dans le
+   commun », les trois garde-fous et l'ordre de correction ci-dessus. À rouvrir si besoin.
+6. Réglé : le « comment ça marche » pour moi passe par le fichier d'état du projet et des
    explications à la demande (voir le cadre « état »).
-6. Plus tard : comment vérifier sans y passer mes journées.
