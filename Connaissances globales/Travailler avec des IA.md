@@ -513,11 +513,23 @@ s'appuie sur ce qui est déjà décidé.
     droits entre développeur et opérateur ne peut alors plus tenir à l'agent, elle doit
     tenir à la façon dont la session est lancée. Le coordinateur serait sans doute un
     troisième rôle du même agent ; à confirmer.
+- **Mon schéma, retenu : l'équipier et ses manteaux.** Chaque équipier connaît le projet
+  et son fonctionnement de base ; on lui donne un manteau de développeur quand il faut
+  développer, d'opérateur quand il faut opérer. **Mêmes droits sur le projet** dans les
+  deux cas. Nom de l'agent : **équipier**.
+  - Correction de Poto sur lui-même : il avait dit que la frontière développeur /
+    opérateur se tenait « par les droits, comme le mur ». C'était trop lourd. Il y a deux
+    sortes de limites : **le mur** (sécurité, tenu par le système) et **la discipline à
+    l'intérieur du mur** (le rôle, tenu par le manteau). Un opérateur qui corrige la
+    machine n'est pas un problème de sécurité : tout est dans git, réversible et visible.
+  - Reste que « remonter sans corriger » redevient une consigne, et qu'un agent a
+    tendance à réparer ce qu'il croise. D'où la question ci-dessous.
+  - Page de doc mise à jour (équipier, manteaux).
 
 ## Questions ouvertes
-1. **En cours : le nom de l'agent généraliste du projet.** « Agent de projet », appelé
-   par le nom du projet (recommandé par Poto : puisqu'il n'a pas d'identité propre, un
-   nom évocateur en suggérerait une), équipier, ou compagnon ?
+1. **En cours : tenir la discipline de l'opérateur.** Le manteau + un contrôle léger qui
+   repère ou refuse une modification de la machine faite sous le manteau d'opérateur
+   (recommandé par Poto), ou le manteau seul ?
    **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
    d'outils.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour

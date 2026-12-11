@@ -21,13 +21,15 @@ flowchart TD
     Chantier -->|demande| Executants
 ```
 
-- La **session de chantier** est l'unité de travail : une par chantier (une vidéo, une
-  fonctionnalité). Elle tient ses outils, fait l'essentiel elle-même et se suffit : je
-  peux lui parler directement sans rien perdre.
-- Deux rôles de chantier. **Développeur** : il construit et modifie la machine du projet
-  (code, règles, prompts, outils). **Opérateur** : il fait tourner la machine ; s'il bute
-  sur un problème, il le remonte et ne touche pas au fonctionnement du projet en cours de
-  route. Un rôle est une fiche de poste chargée à la demande, pas une identité.
+- L'**équipier** est l'agent généraliste du projet : il connaît le projet et son
+  fonctionnement de base. Une **session de chantier** est un équipier au travail sur un
+  chantier (une vidéo, une fonctionnalité). Elle tient ses outils, fait l'essentiel
+  elle-même et se suffit : je peux lui parler directement sans rien perdre.
+- L'équipier endosse un **manteau** selon le besoin. **Développeur** : il construit et
+  modifie la machine du projet (code, règles, prompts, outils). **Opérateur** : il fait
+  tourner la machine ; s'il bute sur un problème, il le remonte et ne touche pas au
+  fonctionnement du projet en cours de route. Un manteau est une fiche de poste chargée
+  à la demande, pas une identité ; les droits sur le projet sont les mêmes.
 - Le **coordinateur** n'est pas au-dessus, il est devant : un point d'entrée unique et de
   quoi mener plusieurs chantiers en parallèle. Rien d'essentiel ne vit dans son seul
   contexte ; si on le retire, rien ne casse. Son coût est à surveiller.
