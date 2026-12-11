@@ -172,10 +172,24 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
      d'être écrite dans une consigne.
 - Nuance : ce qu'on lâche, c'est la documentation pour humains, pas la clarté du code ;
   un code simple aux noms clairs est aussi ce que l'agent comprend le mieux.
+- **Communication entre agents** (mon constat : c'est bricolé, messages de décision,
+  notes, rapports). Avis de Poto : oui, à cadrer au global, mais peu.
+  - Mécanisme : les agents sont amnésiques et isolés, donc tout ce qui passe d'un agent
+    ou d'une session à l'autre doit être écrit ; si rien n'est fixé, chacun invente son
+    canal et ils se multiplient.
+  - Cadrer les **sortes** de messages, pas le détail. Quatre suffisent : **la demande**
+    (ce que je veux, à quoi on voit que c'est fini), **le compte rendu** (fait, vérifié
+    ou supposé, où regarder), **l'état** (où en est le travail, un fichier réécrit en
+    place), **la décision** (le pourquoi, journal court où on ne fait qu'ajouter).
+    Chaque sorte a un seul endroit par projet ; tout le reste est jetable.
+  - Les sortes sont globales (étage « moi »/métier) ; les endroits sont par projet.
+  - La hiérarchie à un seul gestionnaire supprime déjà une bonne part du besoin : moins
+    d'agents permanents, moins de canaux entre eux.
 
 ## Questions ouvertes
-1. **En cours : bonnes pratiques.** Par laquelle des quatre commencer (Poto propose la 4,
-   qui touche directement l'empilement de règles) ?
+1. **En cours : bonnes pratiques.** Communication : cadrer les quatre sortes au global
+   (recommandé par Poto), ou seulement ce qui dure (état, décision) ? Puis : par laquelle
+   des quatre pratiques commencer (Poto propose la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
