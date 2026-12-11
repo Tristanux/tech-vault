@@ -24,6 +24,8 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
   `thinking-partner-conversation`, `machine-tooling-admin`), outils au plus juste.
 - Mémoire et skills ne changent qu'en conversation, avec mon accord (`write_approval`) ;
   relecture automatique et entretien automatique coupés.
+- Modèles : `claude-sonnet-5-5` par défaut ; exécutants délégués sur `claude-haiku-5-5`
+  (`delegation.model`), constaté sur un exécutant de test le 2026-12-11.
 - Approbation des commandes : `smart`.
 - Les questions à choix attendent ma réponse sans limite de temps
   (`agent.clarify_timeout: 0`) ; écrire un message à la place l'annule.
