@@ -573,8 +573,20 @@ s'appuie sur ce qui est déjà décidé.
   - Conclusion : pas de gros gâchis, un petit. Les deux leviers sont ceux déjà décidés :
     peu de skills actifs par profil, et des outils resserrés par manteau.
 
+### Le coordinateur (en cours de théorisation)
+- Acquis : léger ; devant, pas au-dessus ; point d'entrée unique ; utile pour mener
+  plusieurs chantiers en parallèle ; ne détient rien (si on le retire, rien ne casse) ;
+  lit les états de chantier sans y écrire ; coût à surveiller. Sans doute un troisième
+  manteau de l'équipier, à confirmer.
+- Première question, qui définit sa nature : une fois un chantier lancé, à qui je parle ?
+  Aiguilleur (il lance la bonne session avec le bon manteau, puis s'efface et ne revient
+  que pour la vue d'ensemble) ou relais (tout passe par lui). L'existant YouTube permet
+  déjà d'ouvrir une session Producer et de la reprendre (d'après sa carte des agents).
+
 ## Questions ouvertes
-1. Recherche externe : les quatre points sont traités.
+1. **En cours : le coordinateur.** Aiguilleur, je parle ensuite directement à la session
+   de chantier (recommandé par Poto), ou relais pour tout ?
+   Recherche externe : les quatre points sont traités.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
