@@ -185,7 +185,10 @@ de moi.
   (`rw-rw----`, groupe `workshop`), modifié puis supprimé par `tle`. Disques montés en
   `700` à `tle` ; Syncthing sans erreur. Point 1 de « Fini quand » tenu ; point 3 tenu
   pour ce qui est ouvert.
-- Ensuite : étape 4, la voix.
+- **Étape 4 en cours** : outillage voix adapté (`tooling` 87c5f4b : un Hermes sans profil
+  nommé, et le bundle de l'interface navigateur `dist-webapp` vérifié et reconstruit par
+  `voice-repatch`). Reconstruction sous `agents` en deux scripts, passation des voix
+  Kokoro/Phonon sur les mêmes ports.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
@@ -197,3 +200,6 @@ de moi.
   `webapp.public_url` en même temps.
 - `/tmp` : rien à faire, vidé au redémarrage (archive constatée côté `agents` avant).
 - Seconde copie des données brutes à la bascule.
+- Supprimer sous `tle` les anciennes copies de la voix (`~/tools/kokoro-venv`,
+  `phonon-venv`, `whisper.cpp`, `models`, `~/.cache/huggingface` : environ 23 Go) et ses
+  unités désactivées, une fois la nouvelle installation validée.
