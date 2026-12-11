@@ -1,7 +1,8 @@
 # Mise en œuvre, étape 1 : le mur
 
-Demande pour l'agent qui met en place. **Validée par moi le 2026-12-11, pas encore
-commencée.** L'agent commence par l'étape 0 et s'arrête pour mon feu vert.
+Demande pour l'agent qui met en place, validée par moi le 2026-12-11. **Étapes 0 à 6
+faites le 2026-12-11** (voir « Suivi du chantier ») ; je valide à l'usage, puis le nouveau
+Poto mène l'étape 7 avec la liste « À boucler à la fin ».
 
 À lire d'abord, dans cet ordre :
 - [[Connaissances globales/Organisation des agents|Organisation des agents]] (une page).

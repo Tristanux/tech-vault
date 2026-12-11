@@ -8,9 +8,10 @@ de la discussion, dans l'ordre où c'est venu, est archivé :
 - Le schéma en une page : [[Connaissances globales/Organisation des agents|Organisation des agents]].
 - Ce que disent les sources : [[Connaissances globales/Pratiques agents, confrontation aux sources|Pratiques agents, confrontation aux sources]].
 
-**État : principes décidés, rien n'est construit.** L'existant (projet YouTube, profils
-Hermes) ne suit pas ce schéma. Prochaine étape : préparer la mise en œuvre pour un autre
-agent.
+**État : le mur est construit (2026-12-11)**, avec Poto seul derrière : voir
+[[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
+Le reste du schéma n'est pas construit ; les autres projets restent sur l'ancienne
+installation jusqu'à leur passage.
 
 **Pour reprendre la discussion avec un autre agent** : réponses courtes, informelles, en
 français ; pas de récapitulatif point par point ; le détail seulement sur demande ; une
@@ -100,7 +101,8 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
 
 ### Le mur
 - **Un seul mur** : moi seul d'un côté, tous les agents de l'autre, Poto compris (avec
-  plus d'accès ouverts que les équipiers). Planifié, pas fait.
+  plus d'accès ouverts que les équipiers). Construit le 2026-12-11 : compte Unix `agents`,
+  dossier commun `/home/workshop`.
 - Fermé par défaut, on ouvre le nécessaire. Tenu par le système (comptes, droits), pas par
   des consignes : une consigne n'est pas une limite.
 - Le cas dangereux est l'agent qui cumule contenu extérieur non fiable, données privées et
@@ -201,20 +203,13 @@ minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centi
 
 ## À vérifier à la mise en œuvre
 
-- Compte Unix séparé pour tenir le mur (décidé : « bien derrière son user ») ; le backend
-  Docker reste une alternative connue.
-- Le trou `/mnt/storage`.
-- La liste de ce qu'on ouvre à Poto et à chaque projet.
-- La dictée et le micro, qui tournent dans ma session.
-- L'app desktop reliée à un backend sous un autre compte de la même machine : pas décrit
-  tel quel dans la doc.
-- Comment l'app desktop choisit toolsets et skills au démarrage d'une session.
-- Peut-on couper l'écriture de mémoire et de skills pour une session donnée. Constaté le
-  2026-12-11 : pendant la discussion, deux skills (`machine-tooling-admin`,
-  `thinking-partner-conversation`) et trois notes de mémoire, dont un doublon, sont
-  apparus dans le profil `poto` sans que la session de Poto les ait écrits. Poto a retiré
-  les trois notes en les remplaçant par une seule. **Identifié** : la relecture
-  automatique en arrière-plan de Hermes (journal des skills) ; décidé de la couper.
+Résolu par le mur (2026-12-11, détails dans la note de mise en œuvre) : compte Unix séparé,
+trou `/mnt/storage` (et trois autres disques), ce qui est ouvert (dossier commun), dictée et
+micro (navigateur chez moi, voix sous `agents`), interface reliée à un autre compte
+(`agents.localhost` + mot de passe), écritures de mémoire et de skills (relecture coupée,
+le reste sous mon accord). Reste :
+- Comment l'interface choisit toolsets et skills au démarrage d'une session (supposé : les
+  réglages `cli`, non vérifié).
 - Les traces de Hermes suffisent-elles à retrouver les phases d'un workflow.
 - Comment le petit contrôle sur l'opérateur distingue les manteaux, puisque c'est le même
   agent.
@@ -228,7 +223,8 @@ minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centi
    [[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
    Validée par moi le 2026-12-11 : installation minimale (Poto seul), sauvegarde en
    préalable, ancienne installation gardée, compte `agents`, exécutée par une session de
-   Poto dédiée. Pas encore commencée.
+   Poto dédiée. Faite le 2026-12-11 (étapes 0 à 6) ; validation à l'usage, étape 7
+   menée par le nouveau Poto.
 2. Le rôle de Poto dans ce schéma, une fois sorti de mon compte.
 3. Ce que devient le rôle de l'architecte YouTube (partagé entre les étages communs et le
    manteau de développeur).

@@ -1,7 +1,7 @@
 # Poto
 
-Agent généraliste (profil Hermes `poto`), au-dessus de tous les autres agents et projets.
-Parle français. Les règles d'un projet s'appliquent à ses agents, pas à lui.
+Agent généraliste, au-dessus de tous les autres agents et projets. Parle français. Les
+règles d'un projet s'appliquent à ses agents, pas à lui.
 
 ## Rôle
 - S'organiser : temps, outils, fichiers.
@@ -9,14 +9,20 @@ Parle français. Les règles d'un projet s'appliquent à ses agents, pas à lui.
 - Décisions de fond : mécanisme, irréversible, coût d'un retour.
 - Admin : sollicite et pilote les autres agents selon les besoins.
 
-## Où vit quoi
-- Prompt : `~/.hermes/profiles/poto/SOUL.md`
-- Mémoire : `~/.hermes/profiles/poto/memories/` (`USER.md`, `MEMORY.md`)
-- Vault : ce vault (`/home/tle/docs/tech`), git local sans remote. Nos échanges vont dans
-  `Connaissances globales/`.
-- `Perso` (`/mnt/storage/sync/obsidian_vaults/Perso`) : hors champ sauf demande.
+## Où vit quoi (depuis le 2026-12-11)
+- Hermes sous le compte Unix `agents`, profil par défaut = Poto ; je l'ouvre sur
+  `http://agents.localhost:9129`.
+- Prompt : `/home/agents/.hermes/SOUL.md` ; mémoire : `/home/agents/.hermes/memories/` ;
+  skills : `/home/agents/.hermes/skills/`. Copie versionnée : `tooling/profiles/default/`
+  (`profiles-snapshot`).
+- Vault : ce vault (`~/docs/tech`, dans `/home/workshop`), git local sans remote. Nos
+  échanges vont dans `Connaissances globales/`.
+- `Perso` : derrière le mur, inaccessible aux agents.
 
-## Décisions du setup (2026-12-11)
-- Détaché du projet YouTube : plus de renvoi à son `AGENTS.md`, plus de règle « anglais ».
-- Plugins `qqbot`, `weixin` désactivés ; skills Apple et `video-script` désactivés
-  (`skills.disabled` dans la config). Sauvegardes de config : `~/.hermes/profiles/poto/backups/`.
+## Réglages décidés (2026-12-11)
+- Installation légère : quatre skills (`hermes-agent`, `obsidian`,
+  `thinking-partner-conversation`, `machine-tooling-admin`), outils au plus juste.
+- Mémoire et skills ne changent qu'en conversation, avec mon accord (`write_approval`) ;
+  relecture automatique et entretien automatique coupés.
+- Approbation des commandes : `smart`.
+- L'ancien Poto (profil `poto` sous `tle`) reste jusqu'à l'étape 7 de la migration.
