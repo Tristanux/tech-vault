@@ -204,6 +204,11 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     gestionnaire qui met ma demande sous cette forme, et il l'utilise telle quelle pour
     ses exécutants. **Il démarre tout de suite en affichant sa lecture en une ligne** ;
     il n'attend mon feu vert que pour un travail long ou irréversible.
+    Pas de répétition : la demande ne contient que ce qui change à chaque tâche (trois
+    lignes). Ce qui est constant (comment rendre compte, mes préférences, règles du
+    projet) vit dans les étages et se charge, ou se désigne par un renvoi d'une ligne,
+    jamais par une copie. À vérifier le jour venu : ce qu'un exécutant Hermes charge
+    automatiquement.
   - **2. Le compte rendu** (en cours). Proposition de Poto : quatre éléments, dans cet
     ordre, **le résultat** (fait, pas fait ou en partie, une phrase), **vérifié ou
     supposé**, **ce qui n'a pas marché**, **ce qui m'attend** (une décision, un fichier à
