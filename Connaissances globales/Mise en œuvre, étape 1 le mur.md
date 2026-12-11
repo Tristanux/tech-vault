@@ -232,7 +232,8 @@ de moi.
   Décision : l'ancienne installation est arrêtée maintenant, YouTube en pause jusqu'à sa
   reconstruction sous `agents`. Retrait en deux temps : (1) arrêt réversible + suppression
   des anciennes voix (`/home/workshop/retire-old-hermes-step1.sh`, lancé par moi) ;
-  (2) quelques jours après : seconde copie des données brutes, suppression de
+  fait le 2026-12-11 (port 9119 fermé, aucun processus Hermes sous `tle`, voix
+  d'`agents` vertes ; script supprimé) ; (2) quelques jours après : seconde copie des données brutes, suppression de
   `/home/tle/.hermes`, anciens profils retirés de `tooling/profiles/`, port standard.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
