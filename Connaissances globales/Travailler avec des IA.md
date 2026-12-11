@@ -185,6 +185,17 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
   - Les sortes sont globales (étage « moi »/métier) ; les endroits sont par projet.
   - La hiérarchie à un seul gestionnaire supprime déjà une bonne part du besoin : moins
     d'agents permanents, moins de canaux entre eux.
+- **Parallélisme** (ma question : des sous-agents lancés en nombre ne vont-ils pas se
+  marcher dessus dans des fichiers partagés ? faut-il un stockage fait pour ça ?). Avis
+  de Poto : le risque est réel, un stockage dédié est disproportionné à mon échelle.
+  - Solution par la structure : **un seul écrivain par fichier partagé**. Les exécutants
+    n'écrivent pas dans le commun, ils rendent leur compte rendu à celui qui les a
+    lancés ; seul le gestionnaire écrit l'état et les décisions. Si un exécutant doit
+    laisser une trace, c'est dans un fichier à lui, jamais à la suite d'un fichier commun.
+  - Déjà en partie pratiqué sur YouTube : « les workers ne committent pas, c'est l'agent
+    qui les a lancés » et un worktree séparé pour l'architecte.
+  - Si un jour plusieurs agents permanents doivent écrire et interroger en même temps :
+    SQLite, banal et bien connu des agents. Pas avant d'en avoir le besoin.
 
 ## Questions ouvertes
 1. **En cours : bonnes pratiques.** Communication : cadrer les quatre sortes au global
