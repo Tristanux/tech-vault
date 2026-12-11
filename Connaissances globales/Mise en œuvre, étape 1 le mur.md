@@ -178,7 +178,14 @@ de moi.
   `/etc/fstab.bak-20261211`) avec `uid=1000,gid=1000,umask=077` sur les trois NTFS,
   racine de `/mnt/fedora2` à `tle` en `700`. Syncthing : « Ignore Permissions » sur le
   dossier synchronisé avant, pour ne pas propager le changement de droits.
-- Ensuite : redémarrage, vérifications, puis étape 4, la voix.
+- **Redémarrage et test du mur faits (2026-12-11)**. Constaté depuis le nouveau Poto :
+  `id` = `agents` + `workshop` ; gateway `active` et `enabled` ; refus sur `/home/tle`,
+  `/mnt/storage`, le vault Perso et `/mnt/windows` ; `sudo -n true` refusé (exit 1) ;
+  lecture du dossier commun et git OK. Écriture croisée : fichier créé par `agents`
+  (`rw-rw----`, groupe `workshop`), modifié puis supprimé par `tle`. Disques montés en
+  `700` à `tle` ; Syncthing sans erreur. Point 1 de « Fini quand » tenu ; point 3 tenu
+  pour ce qui est ouvert.
+- Ensuite : étape 4, la voix.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
@@ -188,6 +195,5 @@ de moi.
 - Port 9129 : choisi seulement pour cohabiter avec l'ancien gateway (9119). Au retrait de
   l'ancienne installation, revenir à un seul port standard et mettre à jour
   `webapp.public_url` en même temps.
-- Supprimer `/tmp/poto-setup` et `/tmp/poto-report.txt` (`/tmp/hermes-archive` supprimé
-  le 2026-12-11, archive constatée côté `agents` : 439 Mo).
+- `/tmp` : rien à faire, vidé au redémarrage (archive constatée côté `agents` avant).
 - Seconde copie des données brutes à la bascule.
