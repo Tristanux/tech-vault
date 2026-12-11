@@ -17,7 +17,21 @@ possède pas.
 - **Le dossier commun `/home/workshop`** (groupe `workshop`) contient `projects`, `docs`
   et `media`, aux mêmes chemins des deux côtés (`~/projects`, `~/docs`, `~/media`).
 - **J'ouvre Hermes** dans le navigateur sur `http://agents.localhost:9120`, avec mon mot
-  de passe.
+  de passe. Raison du nom : sur une adresse `127.0.0.1` seule, Hermes n'accepte que des
+  liens à usage unique ouverts par un navigateur de son propre compte.
+
+## Le mur en pratique (décidé, 2026-12-11)
+
+- Fermés aux agents, en plus de ma home : le vault Perso et les disques de `/mnt`
+  (`storage`, `windows`, `winapps`, `fedora2`). Raison : un agent qui peut modifier un
+  programme que je lance franchit le mur par moi.
+- Ce qui demande root ou ma home : Poto prépare une commande ou un script, je le lance ;
+  ou je lui donne le fichier (chat ou dossier commun). Pas de dossier ouvert
+  temporairement, pas de Poto sous mon compte.
+- Les secrets : posés par moi. Ceux des anciens profils (YouTube) attendent leur
+  reconstruction dans `/home/agents/old-hermes-secrets`.
+- L'ancienne installation (sous `tle`) est supprimée ; ses données brutes, sans secrets,
+  sont dans `/home/agents/archive/`.
 
 ## Ce que c'est
 
@@ -61,15 +75,16 @@ changent que sur demande, avec mon accord.
 **En cas de problème** : `versions-check` dit ce qui a bougé, `git log` donne le dernier
 état bon. On revient en arrière avec `git revert`, puis on reconstruit la pièce.
 
-**Nouvelle machine** : tout se reconstruit depuis le repo, la marche à suivre est dans le
-README ; la disposition des comptes est décrite dans
-[[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
+**Nouvelle machine** : tout se reconstruit depuis le repo, comptes compris ; la marche à
+suivre est dans le README. Le déroulé de la première fois :
+[[Archives/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
 
 ## Pièges connus
 
 - Construire whisper.cpp avec tous les cœurs sature la mémoire : 2 tâches en parallèle
   (`BUILD_JOBS=2`).
-- `hermes-update` et `hermes gateway restart` coupent les conversations : les lancer
-  depuis un terminal, sous `agents`.
+- Un agent ne peut pas redémarrer son propre gateway : `hermes-update` et les
+  redémarrages se lancent depuis un terminal, sous `agents`. La conversation en cours
+  reprend ensuite d'elle-même.
 - `sudo -iu agents` ne fournit pas la session dont `systemctl --user` a besoin : exporter
   `XDG_RUNTIME_DIR` et `DBUS_SESSION_BUS_ADDRESS` (voir le README).

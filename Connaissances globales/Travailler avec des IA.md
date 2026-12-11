@@ -8,10 +8,11 @@ de la discussion, dans l'ordre où c'est venu, est archivé :
 - Le schéma en une page : [[Connaissances globales/Organisation des agents|Organisation des agents]].
 - Ce que disent les sources : [[Connaissances globales/Pratiques agents, confrontation aux sources|Pratiques agents, confrontation aux sources]].
 
-**État : le mur est construit (2026-12-11)**, avec Poto seul derrière : voir
-[[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
-Le reste du schéma n'est pas construit ; les autres projets restent sur l'ancienne
-installation jusqu'à leur passage.
+**État : le mur est construit et la migration terminée (2026-12-11).** Tous les agents
+tournent sous le compte `agents` ; l'ancienne installation est supprimée. Le reste du
+schéma n'est pas construit ; YouTube est en pause jusqu'à sa reconstruction. Disposition :
+[[Connaissances globales/Tooling|Tooling]] ; déroulé :
+[[Archives/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
 
 **Pour reprendre la discussion avec un autre agent** : réponses courtes, informelles, en
 français ; pas de récapitulatif point par point ; le détail seulement sur demande ; une
@@ -115,8 +116,8 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
 - « Réversible » veut dire qu'on sait revenir à l'état d'avant par une commande connue.
   Git couvre le code et le texte, pas une base ni une configuration hors dépôt.
 - Poto hors de mon compte m'aide encore sur le système ou dans ma home : il prépare, je
-  lance moi-même ; ou j'ouvre un dossier précis le temps d'une tâche. Mon mot de passe ne
-  passe jamais par la conversation. Le compte des agents n'a pas `sudo`.
+  lance moi-même ; ou je lui donne le fichier. Pas de dossier ouvert temporairement. Mon
+  mot de passe ne passe jamais par la conversation. Le compte des agents n'a pas `sudo`.
 
 ### Ce qui circule entre agents
 - **La demande** : le but, à quoi on voit que c'est fini, les limites. Je dicte librement,
@@ -172,18 +173,6 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
 
 ## Constats vérifiés (2026-12-11)
 
-Sur ma machine :
-- Tous les agents tournent sous mon compte `tle`, sans cloison. Aucun profil ne déclare de
-  bac à sable. Poto peut lire `~/.ssh`, `~/.gnupg`, `~/.mozilla`, `~/.hermes/.env` et le
-  vault Perso. Pas de `sudo` sans mot de passe.
-- `/home/tle` est en `700` (btrfs), donc fermé aux autres comptes. `/mnt/storage`, où vit
-  le vault Perso, est un disque `fuseblk` monté en `777` pour tous : un autre compte le
-  lirait quand même.
-- 8 profils Hermes, dont trois rôles YouTube doublés d'un « lab ».
-- Le vault tech, `tooling` et `youtube-channel` sont des dépôts git sans dépôt distant.
-  Aucun outil ni minuterie de sauvegarde trouvé ; `syncthing` est installé, ce qu'il
-  synchronise n'a pas été regardé. Une sauvegarde est un préalable à la mise en œuvre.
-
 Dans la doc Hermes du dépôt officiel local (version du 2026-12-08) :
 - Les profils ne sont pas une frontière de sécurité.
 - Le backend Docker fait passer terminal, fichiers et code dans un conteneur : une
@@ -203,11 +192,7 @@ minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centi
 
 ## À vérifier à la mise en œuvre
 
-Résolu par le mur (2026-12-11, détails dans la note de mise en œuvre) : compte Unix séparé,
-trou `/mnt/storage` (et trois autres disques), ce qui est ouvert (dossier commun), dictée et
-micro (navigateur chez moi, voix sous `agents`), interface reliée à un autre compte
-(`agents.localhost` + mot de passe), écritures de mémoire et de skills (relecture coupée,
-le reste sous mon accord). Reste :
+Encore ouvert :
 - Comment l'interface choisit toolsets et skills au démarrage d'une session (supposé : les
   réglages `cli`, non vérifié).
 - Les traces de Hermes suffisent-elles à retrouver les phases d'un workflow.
@@ -216,19 +201,10 @@ le reste sous mon accord). Reste :
 
 ## Questions ouvertes
 
-1. **Mise en œuvre : on commence par le mur** (décidé). Raison : il faudra sans doute
-   réinstaller et reconfigurer Hermes de zéro, proprement, derrière son propre compte ;
-   c'est l'outillage de base, et tout le reste se monte dedans. J'en profiterai pour
-   régler Hermes au plus juste. Le brouillon de la demande pour l'agent qui met en place :
-   [[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
-   Validée par moi le 2026-12-11 : installation minimale (Poto seul), sauvegarde en
-   préalable, ancienne installation gardée, compte `agents`, exécutée par une session de
-   Poto dédiée. Faite le 2026-12-11 (étapes 0 à 6) ; validation à l'usage, étape 7
-   menée par le nouveau Poto.
-2. Le rôle de Poto dans ce schéma, une fois sorti de mon compte.
-3. Ce que devient le rôle de l'architecte YouTube (partagé entre les étages communs et le
+1. Le rôle de Poto dans ce schéma, une fois sorti de mon compte.
+2. Ce que devient le rôle de l'architecte YouTube (partagé entre les étages communs et le
    manteau de développeur).
-4. Qui tient le journal des décisions quand plusieurs chantiers tournent.
+3. Qui tient le journal des décisions quand plusieurs chantiers tournent.
 
 ### Sujets en attente, relevés à la clôture du 2026-12-11
 
@@ -236,6 +212,9 @@ le reste sous mon accord). Reste :
   l'outil change ?
 - Comment je me sers de Poto au quotidien pour m'organiser (temps, fichiers, administratif).
 - Le passage de YouTube au nouveau schéma.
+- La sauvegarde hors de ce disque (vault, `tooling`, `youtube-channel`, archives des
+  anciennes installations), reportée par moi jusqu'à une organisation stable : aucune
+  sauvegarde organisée pour l'instant (seulement ma copie manuelle d'avant la migration).
 
 ## En réserve
 

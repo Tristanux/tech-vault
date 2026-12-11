@@ -11,7 +11,7 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 
 ## Où vit quoi (depuis le 2026-12-11)
 - Hermes sous le compte Unix `agents`, profil par défaut = Poto ; je l'ouvre sur
-  `http://agents.localhost:9129`.
+  `http://agents.localhost:9120`.
 - Prompt : `/home/agents/.hermes/SOUL.md` ; mémoire : `/home/agents/.hermes/memories/` ;
   skills : `/home/agents/.hermes/skills/`. Copie versionnée : `tooling/profiles/default/`
   (`profiles-snapshot`).
@@ -25,4 +25,5 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 - Mémoire et skills ne changent qu'en conversation, avec mon accord (`write_approval`) ;
   relecture automatique et entretien automatique coupés.
 - Approbation des commandes : `smart`.
-- L'ancien Poto (profil `poto` sous `tle`) reste jusqu'à l'étape 7 de la migration.
+- Les questions à choix attendent ma réponse sans limite de temps
+  (`agent.clarify_timeout: 0`) ; écrire un message à la place l'annule.

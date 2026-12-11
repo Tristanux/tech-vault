@@ -1,8 +1,9 @@
 # Mise en œuvre, étape 1 : le mur
 
-Demande pour l'agent qui met en place, validée par moi le 2026-12-11. **Étapes 0 à 6
-faites le 2026-12-11** (voir « Suivi du chantier ») ; je valide à l'usage, puis le nouveau
-Poto mène l'étape 7 avec la liste « À boucler à la fin ».
+**Chantier terminé le 2026-12-11, archivé.** Ce qui reste vrai est repris dans
+[[Connaissances globales/Tooling|Tooling]], [[Connaissances globales/Poto|Poto]] et
+[[Connaissances globales/Travailler avec des IA|Travailler avec des IA]] ; cette note garde
+la demande et le déroulé.
 
 À lire d'abord, dans cet ordre :
 - [[Connaissances globales/Organisation des agents|Organisation des agents]] (une page).

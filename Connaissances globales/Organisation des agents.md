@@ -1,8 +1,8 @@
 # Organisation des agents
 
 Le noyau : qui fait quoi, et les grands principes. Décidé sur le principe le 2026-12-11.
-**Rien n'est encore construit** : l'existant (projet YouTube, profils Hermes) ne suit pas
-ce schéma. Le détail et les raisons sont dans
+**Construit : le mur** (2026-12-11). Le reste ne l'est pas encore ; le projet YouTube,
+en pause, sera reconstruit selon ce schéma. Le détail et les raisons sont dans
 [[Connaissances globales/Travailler avec des IA|Travailler avec des IA]].
 
 ## Qui parle à qui
