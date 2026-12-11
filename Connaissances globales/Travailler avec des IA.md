@@ -221,8 +221,18 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
   que si elles existent. Constaté : le vault tech, `tooling` et `youtube-channel` sont des
   dépôts git sans dépôt distant ; aucun outil ni minuterie de sauvegarde trouvé sur la
   machine ; `syncthing` est installé, ce qu'il synchronise n'a pas été regardé.
-- **Vouloir clairement.** La première des trois compétences (dire ce que je veux et à quoi
-  on voit que c'est réussi) n'a pas été creusée ; on a traité « équiper » et « juger ».
+- **Vouloir clairement : décidé sur le principe.** Chez moi les deux vivent en parallèle :
+  en général je sais ce que je veux mais je ne précise pas tout ou je ne pense pas à
+  tout, donc on précise par des questions ; et même le travail fini, il y a des choses
+  dont je ne peux pas savoir d'avance si elles me plairont.
+  - Lecture de Poto : ce ne sont pas deux systèmes, ce sont deux moments de la même
+    boucle, et une seule règle les couvre : **avant d'engager un travail long, lever ce
+    qui coûterait cher à refaire, par une question si ça se dit, par un échantillon si
+    ça se voit.** Ce qui est bon marché à refaire, l'agent le suppose et l'annonce.
+  - Ça précise « l'agent démarre tout de suite » : il démarre sur ce qui est clair, pose
+    seulement les questions qui bloquent, et montre tôt un échantillon de ce qui relève
+    du goût. Qu'une chose ne me plaise pas à la fin est normal ; une préférence ne monte
+    dans une fiche que si elle revient.
 - **Voir le coût.** On a dit plusieurs fois « on surveillera le coût » sans dire avec quoi.
 
 Peut attendre :
