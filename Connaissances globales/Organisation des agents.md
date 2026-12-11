@@ -40,7 +40,9 @@ flowchart TD
 ## Où vivent les règles
 
 Trois étages, chacun hérite du précédent. Une règle va à l'étage le plus haut où elle
-reste vraie pour tout ce qui est en dessous.
+reste vraie pour tout ce qui est en dessous. Un étage peut préciser celui du dessus,
+jamais le contredire : en cas de conflit, l'étage supérieur gagne et le conflit m'est
+signalé.
 
 | Étage | Contient | Qui écrit |
 |---|---|---|

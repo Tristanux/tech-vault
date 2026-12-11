@@ -74,6 +74,9 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   où elle reste vraie pour tout ce qui est en dessous.
 - Seuls moi et Poto écrivons dans les deux premiers ; les équipiers proposent. Dans le
   projet, c'est le développeur qui écrit.
+- **En cas de contradiction, l'étage supérieur gagne**, et la contradiction m'est
+  signalée. Un skill de projet peut préciser une règle commune, jamais la contredire ;
+  s'il en a besoin, c'est que la règle commune est mal placée ou mal écrite.
 - Une fiche de poste est un skill chargé à la demande. Elles restent vides tant qu'aucune
   règle n'est mûre.
 - Dans un projet : un socle commun court lu par tous (ce qu'est le projet, où sont les
