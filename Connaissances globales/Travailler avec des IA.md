@@ -209,17 +209,24 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     projet) vit dans les étages et se charge, ou se désigne par un renvoi d'une ligne,
     jamais par une copie. À vérifier le jour venu : ce qu'un exécutant Hermes charge
     automatiquement.
-  - **2. Le compte rendu** (en cours). Proposition de Poto : quatre éléments, dans cet
-    ordre, **le résultat** (fait, pas fait ou en partie, une phrase), **vérifié ou
-    supposé**, **ce qui n'a pas marché**, **ce qui m'attend** (une décision, un fichier à
-    ouvrir avec son chemin). Même forme d'un exécutant vers le gestionnaire. Le détail
-    sur demande.
+  - **2. Le compte rendu** (décidé). Quatre éléments, dans cet ordre : **le résultat**
+    (fait, pas fait ou en partie, une phrase), **vérifié ou supposé**, **ce qui n'a pas
+    marché**, **ce qui m'attend** (une décision, un fichier à ouvrir avec son chemin).
+    Même forme d'un exécutant vers le gestionnaire. Le détail sur demande. Le compte
+    rendu d'un exécutant est une déclaration, pas un fait : **le gestionnaire revérifie
+    ce qui porte le résultat** et signale le reste comme non vérifié. Si c'est trop lent,
+    on changera.
+  - **3. L'état** (en cours). Proposition de Poto : un fichier par projet, tenu par le
+    gestionnaire seul, réécrit en place, qui tient sur un écran : **en cours**,
+    **ensuite**, **bloqué ou en attente de moi**. Pas d'historique (c'est le rôle de git
+    et du journal des décisions). Le gestionnaire le lit en début de session, puisqu'il
+    repart de zéro.
 
 ## Questions ouvertes
-1. **En cours : le cadre « compte rendu ».** Le compte rendu d'un exécutant est une
-   déclaration, pas un fait : le gestionnaire revérifie ce qui porte le résultat et
-   signale le reste comme non vérifié (recommandé par Poto), ou il relaie tel quel ?
-   Restent ensuite : état, décision, un seul écrivain ; puis les quatre pratiques (Poto
+1. **En cours : le cadre « état ».** Ce fichier sert-il à la fois de mémoire au
+   gestionnaire et de tableau de bord pour moi (recommandé par Poto : une seule source,
+   ce qui répondrait aussi à « comment je suis un projet »), ou deux documents séparés ?
+   Restent ensuite : décision, un seul écrivain ; puis les quatre pratiques (Poto
    propose de commencer par la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
