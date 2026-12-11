@@ -601,11 +601,12 @@ s'appuie sur ce qui est déjà décidé.
      cause, de préférence par la structure.
   - Comme chaque chantier est dans son espace et dans git, une collision coûte un
     travail à refaire, pas un dégât.
+- **Décidé : devant un conflit, le coordinateur m'alerte et je décide.** Page de doc mise
+  à jour (aiguilleur, alerte).
 
 ## Questions ouvertes
-1. **En cours : le coordinateur et le parallèle.** Devant un conflit, le coordinateur
-   m'alerte et je décide (recommandé par Poto), ou il arbitre lui-même (réordonner,
-   relancer) et me prévient après ?
+1. **En cours : le coordinateur.** Est-ce un troisième manteau de l'équipier (recommandé
+   par Poto : pas d'agent en plus, même connaissance du projet) ou un agent à part ?
    Recherche externe : les quatre points sont traités.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
