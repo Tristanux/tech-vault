@@ -60,6 +60,10 @@ et attend mon feu vert. Il répond à :
   travaille et que j'y accède aussi : deux ou trois dispositions, avec leur compromis.
 - Ce qu'il propose de régler au plus juste dans Hermes (outils et skills actifs par
   profil, mode d'approbation, versions figées), sans rien appliquer.
+- Ce qui, dans Hermes, écrit de la mémoire et des skills sans qu'on le demande, et
+  comment le régler. Constaté le 2026-12-11 : pendant une seule discussion, deux skills
+  et trois notes de mémoire sont apparus dans le profil `poto` sans que la session les
+  ait écrits. Ma décision est que mémoire et skills font partie de la machine.
 
 **0 bis. Sauvegarde, avant toute modification.** Une copie vérifiée, hors de ce disque,
 des dépôts sans dépôt distant (vault tech, `tooling`, `youtube-channel`) et de

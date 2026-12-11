@@ -202,7 +202,12 @@ minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centi
 - L'app desktop reliée à un backend sous un autre compte de la même machine : pas décrit
   tel quel dans la doc.
 - Comment l'app desktop choisit toolsets et skills au démarrage d'une session.
-- Peut-on couper l'écriture de mémoire et de skills pour une session donnée.
+- Peut-on couper l'écriture de mémoire et de skills pour une session donnée. Constaté le
+  2026-12-11 : pendant la discussion, deux skills (`machine-tooling-admin`,
+  `thinking-partner-conversation`) et trois notes de mémoire, dont un doublon, sont
+  apparus dans le profil `poto` sans que la session de Poto les ait écrits ; sans doute
+  un mécanisme d'arrière-plan de Hermes, non identifié. Poto a retiré les trois notes en
+  les remplaçant par une seule.
 - Les traces de Hermes suffisent-elles à retrouver les phases d'un workflow.
 - Comment le petit contrôle sur l'opérateur distingue les manteaux, puisque c'est le même
   agent.
