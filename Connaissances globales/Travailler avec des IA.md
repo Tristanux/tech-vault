@@ -196,11 +196,20 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     qui les a lancés » et un worktree séparé pour l'architecte.
   - Si un jour plusieurs agents permanents doivent écrire et interroger en même temps :
     SQLite, banal et bien connu des agents. Pas avant d'en avoir le besoin.
+- **Les cadres, un par un** (demande, compte rendu, état, décision ; puis un seul
+  écrivain par fichier).
+  - **1. La demande** (en cours). Proposition de Poto : trois éléments, **le but** (quoi
+    et pourquoi, une phrase), **fini quand** (ce qu'on peut constater), **les limites**
+    (ce qu'on ne touche pas). Le cadre contraint l'agent, pas moi : je dicte librement,
+    c'est le gestionnaire qui met ma demande sous cette forme, et il l'utilise telle
+    quelle pour ses exécutants.
 
 ## Questions ouvertes
-1. **En cours : bonnes pratiques.** Communication : cadrer les quatre sortes au global
-   (recommandé par Poto), ou seulement ce qui dure (état, décision) ? Puis : par laquelle
-   des quatre pratiques commencer (Poto propose la 4).
+1. **En cours : le cadre « demande ».** Après ma dictée, le gestionnaire démarre tout de
+   suite en affichant sa lecture en une ligne (recommandé par Poto, sauf travail long ou
+   irréversible), ou il reformule et attend mon feu vert à chaque fois ? Restent ensuite :
+   compte rendu, état, décision, un seul écrivain ; puis les quatre pratiques (Poto
+   propose de commencer par la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
