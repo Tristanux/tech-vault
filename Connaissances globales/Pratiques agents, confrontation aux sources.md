@@ -2,13 +2,13 @@
 
 Recherche du 2026-12-11 : nos décisions de principe
 ([[Connaissances globales/Travailler avec des IA|Travailler avec des IA]]) confrontées à
-des sources de première main. Trois exécutants ont cherché, Poto a relu.
+des sources de première main. Trois exécutants ont cherché, Socrate a relu.
 
 **Ce qui est vérifié** : les 84 citations rendues figurent mot pour mot dans les pages
 gardées en cache ; les citations de la doc Hermes figurent aussi dans la doc du dépôt
 officiel installé sur la machine (`~/.hermes/hermes-agent/website/docs/`, version du
 2026-12-08). **Ce qui ne l'est pas** : les verdicts restent une lecture, faite par un
-modèle rapide puis relue par Poto ; les sources penchent nettement du côté d'Anthropic ;
+modèle rapide puis relue par Socrate ; les sources penchent nettement du côté d'Anthropic ;
 plusieurs sont des docs vivantes sans date.
 
 Pages gardées, pour ne pas les récupérer deux fois (cache, donc temporaire) :

@@ -3,7 +3,7 @@
 L'outillage de base de la machine, au-dessus des projets. Un projet s'en sert, il ne le
 contient pas.
 
-**Qui gère quoi :** Poto gère ce qui vaut pour toute la machine (installation de Hermes,
+**Qui gère quoi :** Socrate gère ce qui vaut pour toute la machine (installation de Hermes,
 voix, plugins, sauvegardes des profils). Chaque projet gère ses profils : prompts,
 skills, modèles, réglages propres. La sauvegarde suit leurs changements, elle ne les
 possède pas.
@@ -25,9 +25,9 @@ possède pas.
 - Fermés aux agents, en plus de ma home : le vault Perso et les disques de `/mnt`
   (`storage`, `windows`, `winapps`, `fedora2`). Raison : un agent qui peut modifier un
   programme que je lance franchit le mur par moi.
-- Ce qui demande root ou ma home : Poto prépare une commande ou un script, je le lance ;
+- Ce qui demande root ou ma home : Socrate prépare une commande ou un script, je le lance ;
   ou je lui donne le fichier (chat ou dossier commun). Pas de dossier ouvert
-  temporairement, pas de Poto sous mon compte.
+  temporairement, pas de Socrate sous mon compte.
 - Les secrets : posés par moi. Ceux des anciens profils (YouTube) attendent leur
   reconstruction dans `/home/agents/old-hermes-secrets`.
 - L'ancienne installation (sous `tle`) est supprimée ; ses données brutes, sans secrets,
@@ -40,7 +40,7 @@ possède pas.
 - **La voix**, entièrement locale :
   - dictée : whisper.cpp, sur le GPU ;
   - réponses parlées : Kokoro pour l'anglais (GPU), Phonon pour le français (processeur,
-    voix Arnaud pour Poto). Phonon passe par un compte Hugging Face.
+    voix Arnaud pour Socrate). Phonon passe par un compte Hugging Face.
 - **Les profils Hermes** : un agent par profil, chacun avec ses réglages et son prompt.
 - **Kdenlive** : le montage vidéo, figé lui aussi.
 

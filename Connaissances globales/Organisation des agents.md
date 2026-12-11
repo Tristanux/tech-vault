@@ -10,18 +10,18 @@ en pause, sera reconstruit selon ce schéma. Le détail et les raisons sont dans
 ```mermaid
 flowchart TD
     Moi["Moi<br>décide, juge le résultat"]
-    Poto["Poto<br>à côté de moi, hors des projets"]
+    Socrate["Socrate<br>à côté de moi, hors des projets"]
     Coordinateur["Équipier, manteau de coordinateur<br>point d'entrée, facultatif"]
     Chantier["Équipier en session de chantier<br>manteau de développeur ou d'opérateur"]
     Executants["Exécutants jetables"]
-    Moi --- Poto
+    Moi --- Socrate
     Moi --> Coordinateur
     Coordinateur -->|lance| Chantier
     Moi -->|ou directement| Chantier
     Chantier -->|lance| Executants
 ```
 
-- **Poto** : m'aide à réfléchir, tient mon outillage et mon quotidien. Hors des projets.
+- **Socrate** : m'aide à réfléchir, tient mon outillage et mon quotidien. Hors des projets.
 - **L'équipier** (*teammate*) : l'unique agent d'un projet. Il connaît le projet et
   endosse un **manteau** (*hat*) selon le besoin. Un manteau est un skill et des outils
   choisis au lancement, pas une identité ; les droits sur le projet sont les mêmes.
@@ -46,13 +46,13 @@ signalé.
 
 | Étage | Contient | Qui écrit |
 |---|---|---|
-| 1. Moi | Qui je suis, comment me parler | Moi et Poto |
-| 2. Le métier | Une fiche de poste par domaine, sous forme de skill. Vides pour l'instant | Moi et Poto ; les équipiers proposent |
+| 1. Moi | Qui je suis, comment me parler | Moi et Socrate |
+| 2. Le métier | Une fiche de poste par domaine, sous forme de skill. Vides pour l'instant | Moi et Socrate ; les équipiers proposent |
 | 3. Le projet | Un socle commun court, puis ce que chaque manteau charge à la demande | Le développeur ; l'opérateur remonte |
 
 ## Le mur
 
-- Moi seul d'un côté, tous les agents de l'autre, Poto compris.
+- Moi seul d'un côté, tous les agents de l'autre, Socrate compris.
 - Fermé par défaut ; on ouvre à chacun ce dont il a besoin.
 - Tenu par le système (comptes, droits), pas par des consignes.
 - Dans le mur, l'agent agit seul. Mon accord est réservé à l'irréversible : publier,

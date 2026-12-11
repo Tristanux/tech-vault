@@ -1,6 +1,6 @@
 # Travailler avec des IA
 
-Comment je travaille avec des agents IA, repensé depuis les bases avec Poto le
+Comment je travaille avec des agents IA, repensé depuis les bases avec Socrate le
 2026-12-11. Cette note garde **ce qui est décidé et pourquoi**, en court. Le fil complet
 de la discussion, dans l'ordre où c'est venu, est archivé :
 [[Archives/Travailler avec des IA, journal du 2026-12-11|journal du 2026-12-11]].
@@ -44,7 +44,7 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
 
 ### Qui fait quoi
 - **Moi** : je décide.
-- **Poto** : à côté de moi, hors des projets. Réfléchir, outillage, quotidien.
+- **Socrate** : à côté de moi, hors des projets. Réfléchir, outillage, quotidien.
 - **Un équipier par projet** (*teammate*) : le seul agent du projet. Il connaît le projet
   et endosse un **manteau** (*hat*) : un skill et des outils choisis au lancement, pas une
   identité. Mêmes droits sur le projet quel que soit le manteau.
@@ -74,7 +74,7 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
 - **Moi** (qui je suis, comment me parler), **le métier** (une fiche de poste par
   domaine), **le projet**. Chacun hérite du précédent. Une règle va à l'étage le plus haut
   où elle reste vraie pour tout ce qui est en dessous.
-- Seuls moi et Poto écrivons dans les deux premiers ; les équipiers proposent. Dans le
+- Seuls moi et Socrate écrivons dans les deux premiers ; les équipiers proposent. Dans le
   projet, c'est le développeur qui écrit.
 - **En cas de contradiction, l'étage supérieur gagne**, et la contradiction m'est
   signalée. Un skill de projet peut préciser une règle commune, jamais la contredire ;
@@ -101,7 +101,7 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   modifier, pas comme ses consignes.
 
 ### Le mur
-- **Un seul mur** : moi seul d'un côté, tous les agents de l'autre, Poto compris (avec
+- **Un seul mur** : moi seul d'un côté, tous les agents de l'autre, Socrate compris (avec
   plus d'accès ouverts que les équipiers). Construit le 2026-12-11 : compte Unix `agents`,
   dossier commun `/home/workshop`.
 - Fermé par défaut, on ouvre le nécessaire. Tenu par le système (comptes, droits), pas par
@@ -115,7 +115,7 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   revient souvent est un défaut à corriger.
 - « Réversible » veut dire qu'on sait revenir à l'état d'avant par une commande connue.
   Git couvre le code et le texte, pas une base ni une configuration hors dépôt.
-- Poto hors de mon compte m'aide encore sur le système ou dans ma home : il prépare, je
+- Socrate hors de mon compte m'aide encore sur le système ou dans ma home : il prépare, je
   lance moi-même ; ou je lui donne le fichier. Pas de dossier ouvert temporairement. Mon
   mot de passe ne passe jamais par la conversation. Le compte des agents n'a pas `sudo`.
 
@@ -201,7 +201,7 @@ Encore ouvert :
 
 ## Questions ouvertes
 
-1. Le rôle de Poto dans ce schéma, une fois sorti de mon compte.
+1. Le rôle de Socrate dans ce schéma, une fois sorti de mon compte.
 2. Ce que devient le rôle de l'architecte YouTube (partagé entre les étages communs et le
    manteau de développeur).
 3. Qui tient le journal des décisions quand plusieurs chantiers tournent.
@@ -210,7 +210,7 @@ Encore ouvert :
 
 - La dépendance à Hermes : tout le schéma s'appuie sur ses mécanismes ; que reste-t-il si
   l'outil change ?
-- Comment je me sers de Poto au quotidien pour m'organiser (temps, fichiers, administratif).
+- Comment je me sers de Socrate au quotidien pour m'organiser (temps, fichiers, administratif).
 - Le passage de YouTube au nouveau schéma.
 - La sauvegarde hors de ce disque (vault, `tooling`, `youtube-channel`, archives des
   anciennes installations), reportée par moi jusqu'à une organisation stable : aucune
