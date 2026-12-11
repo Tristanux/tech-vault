@@ -147,9 +147,11 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 L'agent tient ici, en place, l'état du chantier : en cours, ensuite, bloqué ou en attente
 de moi.
 
-- **Étape 0 faite et validée (2026-12-11).** Toutes les décisions sont prises (section
-  « Confirmé par moi »). Ensuite : étape 1, créer le compte `agents` (commande préparée
-  par Poto, lancée par moi).
+- **Étape 0 faite et validée (2026-12-11).**
+- **Étape 1 faite (2026-12-11)** : compte `agents` (uid 1001) créé, seul dans son groupe
+  (pas `wheel`), home `/home/agents` en `700`, services autorisés hors session
+  (`Linger=yes`). Le refus de `sudo` depuis une session d'agent sera constaté à l'étape 6.
+  Ensuite : étape 2, installer Hermes sous `agents`.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
