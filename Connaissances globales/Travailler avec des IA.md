@@ -535,12 +535,21 @@ s'appuie sur ce qui est déjà décidé.
   l'anglais a une expression toute faite : **hat** (*to wear the developer hat*).
 - **Décidé : en anglais, *teammate* et *hat*** (*developer hat*, *operator hat*). Page de
   doc mise à jour.
+- **Décidé : on découpe par contexte, pas par type de travail.** Critère pour lancer un
+  exécutant jetable : le travail est séparable et son détail n'a pas besoin de revenir,
+  seul le résultat compte ; jamais « parce que c'est un autre métier ». Cas typiques :
+  grosse lecture ou recherche qui encombrerait le contexte, relecture par un agent neuf.
+- **Décidé par moi : la spécialisation passe par les skills**, on garde le principe du
+  manteau, **et chaque skill est associé à une puissance de modèle**, pour ne pas lancer
+  un modèle trop gros inutilement. Nuance de Poto : la puissance du skill est un défaut ;
+  celui qui lance monte d'un cran après un échec dû au modèle. C'est ce que fait déjà
+  l'existant avec ses routes (rapide, moyen, profond).
 
 ## Questions ouvertes
-1. **Recherche externe, point suivant : découper par contexte, pas par type de travail.**
-   Critère proposé par Poto pour lancer un exécutant jetable : le travail est séparable
-   et son détail n'a pas besoin de revenir, seul le résultat compte ; jamais « parce que
-   c'est un autre métier ». À valider. Puis : le coût de beaucoup d'outils.
+1. **Recherche externe, dernier point : le coût de beaucoup d'outils.** Anthropic note
+   qu'un jeu d'outils resserré, adapté à la responsabilité, peut améliorer la fiabilité.
+   Proposition de Poto : le manteau détermine aussi les outils chargés (recommandé ; à
+   vérifier dans Hermes), ou tous les outils toujours disponibles ?
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
