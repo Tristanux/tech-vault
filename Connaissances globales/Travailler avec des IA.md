@@ -475,12 +475,14 @@ s'appuie sur ce qui est déjà décidé.
     défait ou pèse peu, accord groupé ou outil étroit autorisé d'avance ; (c) irréversible
     ou lourd (publier, payer, supprimer, base ou configuration avec impact), accord
     explicite, un par un, jamais groupé.
+- **Décidé : trois classes d'accord, mon attention est réservée à l'irréversible.** Pour
+  le reste, on règle bien les comptes et les droits pour qu'aucun débordement ne soit
+  possible par le système. Ça précise « l'agent prépare, j'appuie » : la règle ne vaut
+  plus partout au même niveau. La page de doc est corrigée.
 
 ## Questions ouvertes
-1. **En cours : l'approbation.** Passer à trois classes d'accord (recommandé par Poto) ou
-   garder l'accord partout au même niveau et ajuster à l'usage ?
-   **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
-   d'outils ; la fiche de poste comme skill.
+1. **Recherche externe**, points restants, un par un : la fiche de poste comme skill ;
+   découper par contexte ; le coût de beaucoup d'outils.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.

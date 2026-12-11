@@ -52,10 +52,13 @@ reste vraie pour tout ce qui est en dessous.
 
 - Moi seul d'un côté, tous les agents de l'autre, Poto compris.
 - Tout est fermé par défaut ; on ouvre à chacun ce dont il a besoin.
-- Le mur est tenu par le système, pas par des consignes.
-- Ce qui le traverse passe par moi : l'agent prépare, j'appuie. Cela vaut pour le
-  système, ma home, publier, payer, envoyer, et pour ce qui n'est pas vraiment réversible
-  (bases de données, configuration).
+- Le mur est tenu par le système (comptes, droits), pas par des consignes : un agent ne
+  peut pas déborder de ce qu'on lui a ouvert.
+- Dans le mur, l'agent agit seul : tout y est contenu et réversible.
+- Mon accord est réservé à ce qui est irréversible ou lourd : publier, payer, envoyer,
+  supprimer, toucher une base de données ou une configuration avec impact. L'agent
+  prépare, j'appuie, un par un. Une demande d'accord qui revient souvent est un défaut à
+  corriger, pas une habitude à prendre.
 
 ## Les principes
 
