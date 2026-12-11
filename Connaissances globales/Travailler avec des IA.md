@@ -279,7 +279,7 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     jalon : une session ne se termine pas toujours proprement (app fermée, contexte
     épuisé).
 
-### Vérifier et corriger sans y passer mes journées (en cours)
+### Vérifier et corriger sans y passer mes journées (principes arrêtés)
 Explication de Poto (raisonnement, rien de mesuré). Rien de nouveau à construire : ça
 s'appuie sur ce qui est déjà décidé.
 - Principe : mon temps est la ressource rare, donc ne doit m'arriver que ce que moi seul
@@ -302,12 +302,17 @@ s'appuie sur ce qui est déjà décidé.
   absence a fait mal » appliqué.
 - Signaux de dérive sans tout relire : la même erreur qui revient, et un fichier d'état
   ou des comptes rendus qui gonflent.
+- **Décidé : mon curseur suit le risque.** Je regarde toujours ce qui est irréversible ou
+  coûteux, le reste par sondage, plus serré au début d'un projet.
+- **Mon dernier mot, sans exception, sur ce qui n'est pas vraiment réversible** :
+  typiquement les bases de données et la configuration, dès que ça peut avoir un impact.
+  Précision de Poto : « réversible » veut dire qu'on sait revenir à l'état d'avant par
+  une commande connue. Git couvre le code et le texte, pas une base ni une configuration
+  hors dépôt ; celles-là sont donc de mon côté, au même titre que les actes vers
+  l'extérieur.
 
 ## Questions ouvertes
-1. **En cours : vérifier.** Où je place mon curseur : selon le risque (recommandé par
-   Poto : toujours ce qui est irréversible ou coûteux, le reste par sondage, plus serré
-   au début d'un projet), tout regarder au début puis relâcher, ou seulement le résultat
-   final ?
+1. Vérifier : plus rien d'ouvert sur les principes.
 2. Bonnes pratiques : les quatre sont validées. La 1 (outils, formats et arborescences
    standards) et la 2 (trouvable sans lire) sont à régler sur ce qui est confortable pour
    un agent, pas pour un humain ; la 3 et la 4 sont portées par les garde-fous.
