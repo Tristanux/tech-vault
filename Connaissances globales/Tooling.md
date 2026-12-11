@@ -16,7 +16,7 @@ possède pas.
   agents, comme les disques de `/mnt` et le vault Perso.
 - **Le dossier commun `/home/workshop`** (groupe `workshop`) contient `projects`, `docs`
   et `media`, aux mêmes chemins des deux côtés (`~/projects`, `~/docs`, `~/media`).
-- **J'ouvre Hermes** dans le navigateur sur `http://agents.localhost:9129`, avec mon mot
+- **J'ouvre Hermes** dans le navigateur sur `http://agents.localhost:9120`, avec mon mot
   de passe.
 
 ## Ce que c'est

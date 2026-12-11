@@ -235,6 +235,13 @@ de moi.
   fait le 2026-12-11 (port 9119 fermé, aucun processus Hermes sous `tle`, voix
   d'`agents` vertes ; script supprimé) ; (2) quelques jours après : seconde copie des données brutes, suppression de
   `/home/tle/.hermes`, anciens profils retirés de `tooling/profiles/`, port standard.
+- **Étape 7 faite (2026-12-11)** : second temps passé (script lancé par moi). Secrets de
+  l'ancienne installation (`.env` par profil, `auth.json`) remis à `agents` dans
+  `~/old-hermes-secrets` (700), pour la reconstruction de YouTube ; seconde copie des données
+  brutes dans `~/archive/hermes-2026-12-11-final` (490 Mo, sans secrets, code ni binaires) ;
+  `/home/tle/.hermes` supprimé ; anciens profils retirés de `tooling/profiles/` (751616e) ;
+  interface sur le port standard de Hermes, `http://agents.localhost:9120`. **Migration
+  terminée** ; reste le passage de YouTube, chantier à part.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
