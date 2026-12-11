@@ -33,7 +33,8 @@ Chaque point se constate par une commande ou un essai, dont la sortie figure au 
 - **Ne rien supprimer ni modifier dans l'ancienne installation** (`/home/tle/.hermes`)
   tant que je n'ai pas validé la nouvelle. Les deux vivent côte à côte.
 - **Ne pas toucher au projet YouTube ni à ses profils** : ils restent sur l'ancienne
-  installation jusqu'à leur tour.
+  installation jusqu'à leur tour. Seule exception décidée : son dossier est déplacé dans
+  le dossier commun, sans changement de contenu ni de chemin.
 - **Ce qui demande les droits administrateur** (créer le compte, régler des droits,
   changer un montage) : l'agent prépare une commande courte et expliquée, je la lance
   moi-même. Mon mot de passe ne passe jamais par la conversation. Le nouveau compte n'a
@@ -123,8 +124,10 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 - Disposition : un dossier commun neutre, partagé entre `tle` et `agents` par un groupe
   (droits hérités automatiquement), contenant tout `~/projects` et tout `~/docs`. Les deux
   homes y pointent par les mêmes liens, donc mêmes chemins des deux côtés. Le reste de ma
-  home s'ouvre au cas par cas, plus tard. Emplacement proposé : `/home/atelier` (même
-  sous-volume que les homes, donc déplacement instantané).
+  home s'ouvre au cas par cas, plus tard. Emplacement : `/home/workshop`, groupe `workshop`
+  (même sous-volume que les homes, donc déplacement instantané). `youtube-channel` y part
+  aussi, contenu et chemins inchangés grâce au lien ; ses agents restent sur l'ancienne
+  installation, et je n'y retouche pas avant que tout soit refait au propre.
 - Accès ponctuel à ma home : Poto prépare et je lance, ou je lui donne le fichier (chat ou
   dossier commun). Pas de dossier ouvert temporairement, pas de Poto admin sous `tle`.
 
