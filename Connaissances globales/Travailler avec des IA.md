@@ -123,11 +123,17 @@ l'`AGENTS.md` YouTube et dans le profil de Poto.
     desktop, qui se connecte à un backend distant (« Remote gateway », d'après la doc
     Hermes ; non essayé sur cette machine). Ce que Poto perd : ma home, ce qui est le but.
     À vérifier le jour venu : la chaîne voix (micro, dictée), qui tourne dans ma session.
+- **Décidé : Poto sort aussi de mon compte**, avec des accès explicites. Le mur devient
+  donc : moi seul d'un côté, tous les agents (Poto compris) de l'autre ; Poto a
+  simplement plus d'accès ouverts que les agents de projet. **Planifié, pas fait** : rien
+  n'est modifié sur la machine.
+- Restera à traiter quand on passera à l'acte : le trou `/mnt/storage` (vault Perso
+  lisible par tous les comptes), la liste de ce qu'on ouvre à Poto et aux projets, la
+  chaîne voix, et comment Hermes le permet concrètement.
 
 ## Questions ouvertes
-1. **En cours : sécurité.** Poto : sort aussi de mon compte, avec des accès explicites
-   (recommandé par Poto), ou reste sous mon compte et le très privé va dans un coffre
-   chiffré ? Le « comment » dans Hermes n'est pas encore regardé.
+1. **Sécurité, reste à discuter** : les actes irréversibles vers l'extérieur (publier,
+   payer, envoyer, supprimer), comment mon accord est demandé sans me noyer.
 2. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
 3. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
