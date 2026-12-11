@@ -191,6 +191,27 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
    manteau de développeur).
 4. Qui tient le journal des décisions quand plusieurs chantiers tournent.
 
+### Sujets laissés de côté, relevés à la clôture du 2026-12-11
+
+À traiter :
+- **Les agents qui s'écrivent eux-mêmes.** Hermes laisse un agent enregistrer de la mémoire
+  et créer ou modifier ses skills en cours de travail (Poto l'a fait deux fois pendant
+  cette discussion). Ça contredit « seuls moi et Poto écrivons dans le commun » et « rien
+  n'entre tant que son absence n'a pas fait mal ». Qui a le droit, et qui relit ?
+- **Les sauvegardes.** « La réversibilité remplace une partie de la vérification » ne tient
+  que si elles existent. Constaté : le vault tech, `tooling` et `youtube-channel` sont des
+  dépôts git sans dépôt distant ; aucun outil ni minuterie de sauvegarde trouvé sur la
+  machine ; `syncthing` est installé, ce qu'il synchronise n'a pas été regardé.
+- **Vouloir clairement.** La première des trois compétences (dire ce que je veux et à quoi
+  on voit que c'est réussi) n'a pas été creusée ; on a traité « équiper » et « juger ».
+- **Voir le coût.** On a dit plusieurs fois « on surveillera le coût » sans dire avec quoi.
+
+Peut attendre :
+- La dépendance à Hermes : tout le schéma s'appuie sur ses mécanismes ; que reste-t-il si
+  l'outil change ?
+- Comment je me sers de Poto au quotidien pour m'organiser (temps, fichiers, administratif).
+- Le passage de YouTube au nouveau schéma.
+
 ## En réserve
 
 Idées évoquées, à ne sortir que si le besoin se présente : un coffre chiffré pour le très
