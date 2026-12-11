@@ -233,7 +233,17 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
     seulement les questions qui bloquent, et montre tôt un échantillon de ce qui relève
     du goût. Qu'une chose ne me plaise pas à la fin est normal ; une préférence ne monte
     dans une fiche que si elle revient.
-- **Voir le coût.** On a dit plusieurs fois « on surveillera le coût » sans dire avec quoi.
+  - Validé par moi.
+- **Voir le coût** (en cours). On a dit plusieurs fois « on surveillera le coût » sans dire
+  avec quoi. Constat de Poto : la donnée existe déjà, Hermes enregistre pour chaque
+  session le nombre d'appels, les tokens, la durée et un coût estimé, et relie les
+  sous-agents à la session qui les a lancés. Exemple relevé le 2026-12-11 : cette
+  discussion, environ 181 minutes, 233 appels, coût estimé 21 dollars ; les trois
+  sous-agents de recherche, environ 3 à 4 centimes chacun. C'est une estimation d'après
+  une grille de prix, pas une facture.
+  Proposition : rien à construire, une ligne dans le compte rendu de fin de chantier
+  (durée mesurée, coût estimé avec les sous-agents, nombre de fois où j'ai dû
+  intervenir), et on compare des ordres de grandeur entre chantiers du même genre.
 
 Peut attendre :
 - La dépendance à Hermes : tout le schéma s'appuie sur ses mécanismes ; que reste-t-il si
