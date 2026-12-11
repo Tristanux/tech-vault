@@ -5,28 +5,39 @@ contient pas.
 
 **Qui gère quoi :** Poto gère ce qui vaut pour toute la machine (installation de Hermes,
 voix, plugins, sauvegardes des profils). Chaque projet gère ses profils : prompts,
-skills, modèles, réglages propres (pour YouTube, l'architecte). La sauvegarde suit leurs
-changements, elle ne les possède pas.
+skills, modèles, réglages propres. La sauvegarde suit leurs changements, elle ne les
+possède pas.
+
+## Qui tourne où
+
+- **Le compte `agents`** fait tourner Hermes, tous les agents et toute la voix. Il n'a
+  pas `sudo`.
+- **Mon compte `tle`** ne garde que le navigateur et mes fichiers ; il est fermé aux
+  agents, comme les disques de `/mnt` et le vault Perso.
+- **Le dossier commun `/home/workshop`** (groupe `workshop`) contient `projects`, `docs`
+  et `media`, aux mêmes chemins des deux côtés (`~/projects`, `~/docs`, `~/media`).
+- **J'ouvre Hermes** dans le navigateur sur `http://agents.localhost:9129`, avec mon mot
+  de passe.
 
 ## Ce que c'est
 
-- **Hermes** : la plateforme des agents, installée depuis git dans `~/.hermes/hermes-agent`,
-  avec un seul patch local (le micro de l'app desktop).
+- **Hermes** : la plateforme des agents, installée depuis git sous `agents`
+  (`~/.hermes/hermes-agent`), à une version figée, avec un seul patch local (le micro).
 - **La voix**, entièrement locale :
   - dictée : whisper.cpp, sur le GPU ;
   - réponses parlées : Kokoro pour l'anglais (GPU), Phonon pour le français (processeur,
     voix Arnaud pour Poto). Phonon passe par un compte Hugging Face.
 - **Les profils Hermes** : un agent par profil, chacun avec ses réglages et son prompt.
-- **Kdenlive** : le montage, utilisé par le projet YouTube.
+- **Kdenlive** : le montage vidéo, figé lui aussi.
 
 ## Où ça vit
 
 | quoi | où |
 |---|---|
 | sources de l'outillage (scripts, services, patch, plugin, réglages des profils, versions) | `~/projects/tooling`, repo git privé sans distant |
-| ce qui tourne | `~/tools/` (liens vers le repo, binaires et modèles construits), `~/.config/systemd/user/` |
-| secrets | le `.env` de chaque profil, jamais dans le repo |
-| outils propres à un projet | `<projet>/tools/` (exception : le repo YouTube actuel garde `host/`) |
+| ce qui tourne | sous `agents` : `~/tools/` (liens vers le repo, binaires et modèles), `~/.config/systemd/user/` |
+| secrets | le `.env` du profil, posés par moi, jamais dans le repo |
+| outils propres à un projet | `<projet>/tools/` |
 
 Point d'entrée : `~/projects/tooling/README.md`.
 
@@ -37,12 +48,13 @@ Point d'entrée : `~/projects/tooling/README.md`.
 
 **Principe : rien ne bouge tout seul.** Chaque version est figée dans `versions.lock`
 et `locks/`. Kdenlive est bloqué contre `flatpak update`, les plugins ne se mettent pas
-à jour seuls, et Hermes n'avance que par `hermes-update`.
+à jour seuls, et Hermes n'avance que par `hermes-update`. Mémoire et skills des agents ne
+changent que sur demande, avec mon accord.
 
 **Faire évoluer**, une chose à la fois :
 1. Changer une version ou un script dans le repo.
 2. Reconstruire la pièce concernée (`build_whisper.sh`, `build_kokoro_venv.sh`,
-   `install`).
+   `install`), sous `agents`.
 3. Vérifier avec `voice-check` et `versions-check`.
 4. Figer l'état (`versions-check --record`, `profiles-snapshot`), puis commit.
 
@@ -50,16 +62,14 @@ et `locks/`. Kdenlive est bloqué contre `flatpak update`, les plugins ne se met
 état bon. On revient en arrière avec `git revert`, puis on reconstruit la pièce.
 
 **Nouvelle machine** : tout se reconstruit depuis le repo, la marche à suivre est dans le
-README.
-
-## Les agents
-
-Les agents du projet YouTube sont renvoyés vers `~/projects/tooling` par leur `AGENTS.md`.
-La demande est en attente chez l'architecte (rapport du 2026-12-11).
+README ; la disposition des comptes est décrite dans
+[[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
 
 ## Pièges connus
 
-- Construire whisper.cpp avec tous les cœurs sature la mémoire : 4 tâches en parallèle
-  au plus (`BUILD_JOBS`).
-- `hermes-update` redémarre le gateway, ce qui coupe les conversations : le lancer
-  depuis un terminal normal.
+- Construire whisper.cpp avec tous les cœurs sature la mémoire : 2 tâches en parallèle
+  (`BUILD_JOBS=2`).
+- `hermes-update` et `hermes gateway restart` coupent les conversations : les lancer
+  depuis un terminal, sous `agents`.
+- `sudo -iu agents` ne fournit pas la session dont `systemctl --user` a besoin : exporter
+  `XDG_RUNTIME_DIR` et `DBUS_SESSION_BUS_ADDRESS` (voir le README).
