@@ -1,0 +1,91 @@
+# Mise en œuvre, étape 1 : le mur
+
+Demande pour l'agent qui met en place. **Brouillon du 2026-12-11, à valider par moi avant
+tout démarrage.** Rien n'est commencé.
+
+À lire d'abord, dans cet ordre :
+- [[Connaissances globales/Organisation des agents|Organisation des agents]] (une page).
+- [[Connaissances globales/Travailler avec des IA|Travailler avec des IA]] : « Priorité
+  absolue », « Le mur », « Constats vérifiés », « À vérifier à la mise en œuvre ».
+- `~/projects/tooling/README.md`, surtout « New machine » : c'est presque la recette
+  d'une installation neuve. Charger le skill `machine-tooling-admin`.
+
+## Le but
+
+Hermes et tous les agents tournent sous un compte Unix à eux, installés de zéro et
+proprement. Mon compte `tle` ne garde que l'app desktop. Les agents ne peuvent plus lire
+ma home ni mes données privées. Au passage, Hermes est configuré au plus juste. C'est
+l'outillage de base sur lequel tout le reste sera monté.
+
+## Fini quand
+
+Chaque point se constate par une commande ou un essai, dont la sortie figure au compte rendu.
+1. Depuis une session d'agent, lire `/home/tle` et le vault Perso est refusé par le
+   système, et `sudo -n true` échoue.
+2. Je parle à Poto depuis l'app desktop comme aujourd'hui, dictée et réponse parlée
+   comprises ; `voice-check` et `versions-check` sont verts.
+3. Poto lit et écrit ce qu'on lui a ouvert (outillage, vault tech, projets) et rien d'autre.
+4. L'ancienne installation est intacte et peut être relancée telle quelle.
+5. Le dépôt `tooling` et `Connaissances globales/Tooling.md` décrivent la nouvelle disposition.
+
+## Les limites
+
+- **Ne rien supprimer ni modifier dans l'ancienne installation** (`/home/tle/.hermes`)
+  tant que je n'ai pas validé la nouvelle. Les deux vivent côte à côte.
+- **Ne pas toucher au projet YouTube ni à ses profils** : ils restent sur l'ancienne
+  installation jusqu'à leur tour.
+- **Ce qui demande les droits administrateur** (créer le compte, régler des droits,
+  changer un montage) : l'agent prépare une commande courte et expliquée, je la lance
+  moi-même. Mon mot de passe ne passe jamais par la conversation. Le nouveau compte n'a
+  pas `sudo`.
+- **Les secrets** (clés des services) : c'est moi qui les place dans le nouveau compte.
+  L'agent ne lit aucun `.env`.
+- **Mes fichiers personnels ne bougent pas.** Le vault Perso n'est jamais lu ; on corrige
+  seulement qui peut y accéder.
+- **Le plus petit noyau** : un seul profil au départ, Poto. Pas de nouveau script, de
+  nouvelle règle ni de nouvelle doc sans nécessité constatée.
+- **Une modification à la fois**, vérifiée par une sortie réelle, puis committée.
+
+## Les étapes
+
+**0. Reconnaissance, en lecture seule.** Rien n'est modifié. L'agent rend un compte rendu
+et attend mon feu vert. Il répond à :
+- Comment l'app desktop, sous mon compte, se relie à un Hermes qui tourne sous un autre
+  compte de la même machine. La doc décrit HTTP(S) et SSH, pas ce cas précis.
+- Où tourne chaque morceau de la chaîne voix (micro, dictée, réponse parlée, carte
+  graphique, correctif local de l'app) et ce qui doit passer sous le nouveau compte.
+- Comment `/mnt/storage` est monté et comment le réserver à mon compte sans casser la
+  synchronisation.
+- Où doivent vivre les projets, le vault tech et l'outillage pour que le nouveau compte y
+  travaille et que j'y accède aussi : deux ou trois dispositions, avec leur compromis.
+- Ce qu'il propose de régler au plus juste dans Hermes (outils et skills actifs par
+  profil, mode d'approbation, versions figées), sans rien appliquer.
+
+**1. Créer le compte** des agents. Commande préparée, lancée par moi.
+
+**2. Installer Hermes de zéro** sous ce compte, à la version figée dans `versions.lock`,
+avec le seul profil Poto.
+
+**3. Relier l'app desktop** au nouveau Hermes et tenir une conversation.
+
+**4. Rétablir la voix** : dictée et réponse parlée.
+
+**5. Ouvrir les accès décidés** à l'étape 0, et fermer `/mnt/storage` aux autres comptes.
+
+**6. Vérifier les cinq points de « Fini quand »** depuis une session du nouveau Poto, et
+rendre compte.
+
+**7. Seulement après ma validation** : proposer, à part, le retrait de l'ancienne
+installation et le passage de YouTube.
+
+## Le compte rendu attendu à chaque étape
+
+Le résultat en une phrase ; ce qui est vérifié (avec la sortie) et ce qui est supposé ; ce
+qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
+
+## À confirmer par moi avant de lancer
+
+- Un seul profil au départ (Poto), YouTube plus tard.
+- L'ancienne installation gardée jusqu'à ma validation.
+- Le nom du nouveau compte.
+- Qui exécute : une session de Poto dédiée à ce chantier, sur l'installation actuelle.

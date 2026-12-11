@@ -167,7 +167,8 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
 
 ## À vérifier à la mise en œuvre
 
-- Compte Unix séparé ou backend Docker pour tenir le mur.
+- Compte Unix séparé pour tenir le mur (décidé : « bien derrière son user ») ; le backend
+  Docker reste une alternative connue.
 - Le trou `/mnt/storage`.
 - La liste de ce qu'on ouvre à Poto et à chaque projet.
 - La dictée et le micro, qui tournent dans ma session.
@@ -179,7 +180,12 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
 
 ## Questions ouvertes
 
-1. Le plan de mise en œuvre pour un autre agent : par où commencer, sur quel projet.
+1. **Mise en œuvre : on commence par le mur** (décidé). Raison : il faudra sans doute
+   réinstaller et reconfigurer Hermes de zéro, proprement, derrière son propre compte ;
+   c'est l'outillage de base, et tout le reste se monte dedans. J'en profiterai pour
+   régler Hermes au plus juste. Le brouillon de la demande pour l'agent qui met en place :
+   [[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
+   Il reste quatre points à confirmer par moi, listés à la fin de ce brouillon.
 2. Le rôle de Poto dans ce schéma, une fois sorti de mon compte.
 3. Ce que devient le rôle de l'architecte YouTube (partagé entre les étages communs et le
    manteau de développeur).
