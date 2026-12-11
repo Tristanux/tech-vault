@@ -227,6 +227,13 @@ de moi.
   liste ci-dessous, puis passage des autres projets). Tout ce qui touche à `/home/tle`
   (anciennes voix, `~/.hermes`, seconde copie des données brutes) est hors de sa portée :
   il prépare un script, je le lance sous mon compte.
+- **Validation donnée, étape 7 en cours (2026-12-11)** : Hermes passé en `v1.0.2` sous
+  `agents` (vérifié, figé, `tooling` 84dd2c6) ; catégories de skills vides retirées.
+  Décision : l'ancienne installation est arrêtée maintenant, YouTube en pause jusqu'à sa
+  reconstruction sous `agents`. Retrait en deux temps : (1) arrêt réversible + suppression
+  des anciennes voix (`/home/workshop/retire-old-hermes-step1.sh`, lancé par moi) ;
+  (2) quelques jours après : seconde copie des données brutes, suppression de
+  `/home/tle/.hermes`, anciens profils retirés de `tooling/profiles/`, port standard.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
