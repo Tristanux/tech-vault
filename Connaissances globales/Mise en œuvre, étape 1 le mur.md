@@ -80,7 +80,8 @@ avec le seul profil Poto.
 
 **4. Rétablir la voix** : dictée et réponse parlée.
 
-**5. Ouvrir les accès décidés** à l'étape 0, et fermer `/mnt/storage` aux autres comptes.
+**5. Ouvrir les accès décidés** à l'étape 0, et fermer `/mnt/storage`, `/mnt/windows`,
+`/mnt/winapps` et `/mnt/fedora2` aux autres comptes.
 
 **6. Vérifier les cinq points de « Fini quand »** depuis une session du nouveau Poto, et
 rendre compte.
@@ -136,15 +137,19 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 - Interface Syncthing protégée par un mot de passe : décidé, mis par moi (pas encore
   constaté le 2026-12-11).
 - J'ai fait moi-même une copie de `~/projects` et `~/docs` avant le déplacement.
+- Fermés aux autres comptes à l'étape 5, avec `/mnt/storage` : `/mnt/windows` et
+  `/mnt/winapps` (options NTFS dans `/etc/fstab`), et `/mnt/fedora2` (bibliothèque Steam,
+  droits Linux à la racine). Raison : un agent qui peut modifier un programme que je lance
+  franchit le mur par moi.
 
 ## Suivi du chantier
 
 L'agent tient ici, en place, l'état du chantier : en cours, ensuite, bloqué ou en attente
 de moi.
 
-- **Étape 0 faite (2026-12-11), en attente de moi** : compte rendu rendu dans la session
-  de Poto. Reste à décider : les autres disques ouverts (`/mnt/windows`, `/mnt/winapps`,
-  `/mnt/fedora2`).
+- **Étape 0 faite et validée (2026-12-11).** Toutes les décisions sont prises (section
+  « Confirmé par moi »). Ensuite : étape 1, créer le compte `agents` (commande préparée
+  par Poto, lancée par moi).
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
