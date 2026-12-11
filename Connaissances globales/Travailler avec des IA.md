@@ -1,0 +1,61 @@
+# Travailler avec des IA
+
+Fil d'une réflexion de fond avec Poto : comment je travaille avec des agents IA, depuis
+les bases. Notes en vrac, dans l'ordre où c'est venu. On réfléchit, on ne construit rien.
+
+**Pour reprendre avec un autre agent** : lis cette note, puis continue la discussion à
+partir de « Questions ouvertes ». Réponses courtes, informelles, en français ; pas de
+récapitulatif point par point ; le détail seulement sur demande ; une question à la fois,
+sous forme d'options. Les projets (`~/projects`) ne servent que d'exemples, on ne les
+corrige pas.
+
+## 2026-12-11
+
+### Point de départ
+- Quelques semaines de travail intensif avec Hermes Agent : projet YouTube multi-agents,
+  agent généraliste (Poto), outillage. Beaucoup appris en tâtonnant.
+- Constat de Poto en regardant vite : 8 profils d'agents (3 rôles doublés d'un « lab »),
+  et un `AGENTS.md` YouTube plein de règles très précises qui ressemblent à des cicatrices
+  d'incidents.
+
+### Ce qui est posé
+- **Résultat avant système.** Les IA sont un moyen. Je lâche le *comment* (code, étapes,
+  détails d'exécution) : les agents sont trop forts et trop rapides pour que je suive.
+- **Je garde le *quoi* et le « est-ce bon ».** Je veux voir les résultats et pouvoir
+  vérifier. Lâcher le comment sans tenir ça, c'est espérer, pas déléguer.
+- **La curiosité reste.** J'aime comprendre comment ça marche ; ça passera par les
+  conversations, pas par une obligation de tout suivre.
+- **Mon nouveau poste : diriger des agents.** C'est à ça que je sers maintenant, et je
+  veux le faire bien, avec un setup propre.
+
+### Idées de Poto (à éprouver, pas des mesures)
+- Un agent lit presque comme un humain, mais arrive sans mémoire, lit vite, croit ce qui
+  est écrit et ne se plaint jamais. Donc « lisible pour un agent » = lisible pour un
+  nouveau venu amnésique.
+- Ce qu'on peut lâcher : le confort humain (mise en forme, prose d'explication, règles
+  dues à l'outil humain, ex. la règle du `|` dans les tableaux à cause d'Obsidian).
+- Ce qui compte plus : noms explicites, une seule source de vérité, outils qui se
+  décrivent eux-mêmes (`film <verb> --help`), vérifications exécutables plutôt que
+  consignes, zéro doc périmée.
+- Piège : l'humain freine la complexité parce qu'il en souffre ; l'agent non, il devient
+  juste plus lent, plus cher et se trompe plus. Il faut un autre signal que ma gêne.
+- L'image de « l'équipe » trompe : un agent n'apprend pas d'une session à l'autre (tout
+  doit être déposé dans son environnement) ; ce sont le même cerveau à plusieurs bureaux
+  (on ne sépare que pour le contexte, les droits ou le parallélisme) ; personne ne me
+  contredit ni ne porte la responsabilité.
+- Le poste ressemble plus à concepteur de poste de travail qu'à chef d'équipe. Trois
+  compétences : **vouloir clairement**, **équiper**, **juger**.
+- La seule chose que j'écris moi-même : l'intention (ce que je veux, ce qui est réussi).
+
+### Mon idée à creuser
+- Puisque les agents font le travail, le projet n'a plus à être lisible par un humain :
+  on l'optimise pour que les agents comprennent vite et bien. L'humain a une petite doc à
+  côté, entretenue par un agent, pour le général et le suivi.
+
+## Questions ouvertes
+1. Laquelle des trois compétences me coûte le plus aujourd'hui : équiper (hypothèse de
+   Poto), vouloir clairement, ou juger ?
+2. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
+   entretenue, ou une page courte entretenue + le reste à la demande ?
+3. Plus tard : comment vérifier sans y passer mes journées.
+4. Plus tard : un agent ou plusieurs, et selon quel critère on sépare.
