@@ -439,13 +439,22 @@ s'appuie sur ce qui est déjà décidé.
     réserve des fichiers à l'architecte, rapports pour lui demander un changement).
   - Un projet purement logiciel n'a que ce rôle ; « produire » n'existe que si le projet
     est une machine qui sort des choses à répétition.
+- **Décidé : une charge de production ne corrige pas le code ni la machine du projet.**
+  Elle peut tourner en parallèle d'autres ; elle remonte les problèmes et laisse un
+  développeur s'en occuper plus tard. Une charge lancée seule sur un sujet ne doit pas
+  risquer de changer le fonctionnement du projet en cours de route.
+- **Le développeur, lui, modifie** : quand je fais des essais, de vrais runs avec des
+  charges de travail pour tester, c'est pour changer des choses, donc il édite le code,
+  corrige et fait évoluer le projet.
+- Remarque de Poto : comme pour le mur, cette frontière se tient par les droits, pas par
+  une consigne (YouTube le fait déjà avec un contrôle au commit). Les problèmes remontés
+  vont dans un fichier par signalement, que le développeur lit ; à préciser le jour venu.
+- La page de doc est complétée en ce sens.
 
 ## Questions ouvertes
-1. **En cours : le développeur.** Seul le développeur modifie la machine du projet et les
-   sessions de production proposent (recommandé par Poto, c'est ce que fait déjà
-   YouTube), ou les sessions de production corrigent elles-mêmes les petites choses ?
-   La page de doc sera à compléter une fois tranché.
-   **Recherche externe** : résultats reçus ; quatre points à discuter (voir plus haut).
+1. **Recherche externe** : quatre points à discuter, un par un (voir plus haut) :
+   découper par contexte ; le coût de beaucoup d'outils ; la fiche de poste comme skill ;
+   l'approbation à l'aveugle.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.

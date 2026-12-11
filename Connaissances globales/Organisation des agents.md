@@ -24,6 +24,10 @@ flowchart TD
 - La **session de chantier** est l'unité de travail : une par chantier (une vidéo, une
   fonctionnalité). Elle tient ses outils, fait l'essentiel elle-même et se suffit : je
   peux lui parler directement sans rien perdre.
+- Deux sortes de chantier. **Construire** : le développeur du projet fabrique et modifie
+  la machine (code, règles, prompts, outils). **Produire** : une charge de travail se
+  sert de la machine ; si elle bute sur un problème, elle le remonte et ne touche pas au
+  fonctionnement du projet en cours de route.
 - Le **coordinateur** n'est pas au-dessus, il est devant : un point d'entrée unique et de
   quoi mener plusieurs chantiers en parallèle. Rien d'essentiel ne vit dans son seul
   contexte ; si on le retire, rien ne casse. Son coût est à surveiller.
@@ -42,7 +46,7 @@ reste vraie pour tout ce qui est en dessous.
 |---|---|---|
 | 1. Moi | Qui je suis, comment me parler | Moi et Poto |
 | 2. Le métier | Une fiche de poste par domaine (technique, documentaire) : ma manière de travailler. Vides pour l'instant | Moi et Poto ; les agents de projet proposent |
-| 3. Le projet | Code, outils, particularités | Les agents du projet |
+| 3. Le projet | Code, outils, particularités | Le développeur du projet ; les charges de production remontent les problèmes |
 
 ## Le mur
 
