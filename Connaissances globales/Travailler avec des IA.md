@@ -77,6 +77,13 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
 - **En cas de contradiction, l'étage supérieur gagne**, et la contradiction m'est
   signalée. Un skill de projet peut préciser une règle commune, jamais la contredire ;
   s'il en a besoin, c'est que la règle commune est mal placée ou mal écrite.
+- **La mémoire et les skills d'un projet font partie de sa machine.** L'opérateur n'en
+  écrit pas et remonte ce qu'il apprend ; le développeur les écrit ; tout est sous git et
+  relu aux jalons. Raison : une tâche au long cours ne doit pas dériver parce qu'elle s'est
+  fabriqué une mémoire qui contredit les consignes de départ. Le risque est réel : une
+  leçon notée après un contournement, plus précise et plus récente qu'une règle générale,
+  tend à l'emporter, et dans une longue session les consignes du début pèsent de moins en
+  moins.
 - Une fiche de poste est un skill chargé à la demande. Elles restent vides tant qu'aucune
   règle n'est mûre.
 - Dans un projet : un socle commun court lu par tous (ce qu'est le projet, où sont les
@@ -107,6 +114,11 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   l'agent la met en forme et démarre tout de suite en affichant sa lecture en une ligne ;
   il n'attend mon feu vert que pour le long ou l'irréversible. Elle ne répète pas ce qui
   est constant.
+- **Avant d'engager un travail long, on lève ce qui coûterait cher à refaire** : par une
+  question si ça se dit, par un échantillon montré tôt si ça se voit (ce qui relève du
+  goût). Ce qui est bon marché à refaire, l'agent le suppose et l'annonce. Qu'une chose
+  ne me plaise pas à la fin est normal ; une préférence ne monte dans une fiche que si
+  elle revient.
 - **Le compte rendu** : le résultat, ce qui est vérifié ou supposé, ce qui n'a pas marché,
   ce qui m'attend. Celui d'un exécutant est une déclaration : qui l'a lancé revérifie ce
   qui porte le résultat. Si c'est trop lent, on changera.
@@ -140,6 +152,13 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   sondage, plus serré au début d'un projet.
 - On corrige d'abord le résultat. Si l'erreur revient, la cause : une demande plus claire,
   puis un contrôle, et en dernier une règle au bon étage.
+- **Le coût : on n'instrumente pas le travail, on analyse ses traces après coup, à la
+  demande.** Je suis sur abonnements : ce qui m'importe est de maîtriser ce qui se répète
+  (combien de vidéos par semaine, où gagner du temps). Hermes enregistre déjà chaque
+  session sans coûter un token à l'agent (appels, tokens, durée, coût estimé, sous-agents,
+  heure et outil de chaque message). Quand je règle un workflow, je demande l'analyse
+  d'un run : durée par phase, mes interventions, consommation par modèle, projection. Si
+  une mesure manque, c'est l'outil qui la note, pas l'agent.
 - Signaux de dérive : la même erreur qui revient, un état ou des comptes rendus qui gonflent.
 
 ## Constats vérifiés (2026-12-11)
@@ -152,6 +171,9 @@ Sur ma machine :
   le vault Perso, est un disque `fuseblk` monté en `777` pour tous : un autre compte le
   lirait quand même.
 - 8 profils Hermes, dont trois rôles YouTube doublés d'un « lab ».
+- Le vault tech, `tooling` et `youtube-channel` sont des dépôts git sans dépôt distant.
+  Aucun outil ni minuterie de sauvegarde trouvé ; `syncthing` est installé, ce qu'il
+  synchronise n'a pas été regardé. Une sauvegarde est un préalable à la mise en œuvre.
 
 Dans la doc Hermes du dépôt officiel local (version du 2026-12-08) :
 - Les profils ne sont pas une frontière de sécurité.
@@ -166,7 +188,9 @@ Dans la doc Hermes du dépôt officiel local (version du 2026-12-08) :
 
 Mesuré sur trois sous-agents du profil `poto` : environ 13 600 caractères de consignes,
 dont un index de 3 300 caractères pour 41 skills (jamais leur contenu) ; 95 à 97 % des
-tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la description des outils.
+tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la description des outils. Coût estimé
+par Hermes (grille de prix, pas une facture) : la discussion du 2026-12-11, environ 181
+minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centimes.
 
 ## À vérifier à la mise en œuvre
 
@@ -178,6 +202,8 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
 - L'app desktop reliée à un backend sous un autre compte de la même machine : pas décrit
   tel quel dans la doc.
 - Comment l'app desktop choisit toolsets et skills au démarrage d'une session.
+- Peut-on couper l'écriture de mémoire et de skills pour une session donnée.
+- Les traces de Hermes suffisent-elles à retrouver les phases d'un workflow.
 - Comment le petit contrôle sur l'opérateur distingue les manteaux, puisque c'est le même
   agent.
 
@@ -195,71 +221,8 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
    manteau de développeur).
 4. Qui tient le journal des décisions quand plusieurs chantiers tournent.
 
-### Sujets laissés de côté, relevés à la clôture du 2026-12-11
+### Sujets en attente, relevés à la clôture du 2026-12-11
 
-À traiter :
-- **Les agents qui s'écrivent eux-mêmes : décidé, on applique la règle de la machine.**
-  La mémoire et les skills d'un projet font partie de sa machine : l'opérateur n'en écrit
-  pas et remonte ce qu'il apprend ; le développeur les écrit ; dans les étages communs,
-  seuls moi et Poto. Tout sous git, relu aux jalons. Ma raison : une tâche au long cours ne
-  doit pas dériver parce qu'elle s'est fabriqué une mémoire qui contredit les consignes
-  de départ. Ce n'est pas une question d'économie, les tailles sont raisonnables.
-  - Ma question : ce risque existe-t-il vraiment ? Réponse de Poto : oui, par deux voies.
-    **D'une session à l'autre** : l'agent bute, contourne, et note son contournement
-    comme une leçon ; la leçon, plus précise et plus récente qu'une règle générale, tend
-    à l'emporter, d'autant que Hermes demande à ses agents de suivre les skills qui
-    correspondent à la tâche. Hermes met lui-même ses agents en garde : une note de
-    mémoire écrite comme un ordre peut prendre le pas sur une demande ultérieure.
-    **Dans une même longue session** : pas besoin de skill, les consignes du début pèsent
-    moins à mesure que le contexte se remplit.
-  - Ce qui protège : l'opérateur n'écrit pas ; les règles de base sont dans le fichier
-    de règles du projet, relu à chaque session ; rangement aux jalons ; repartir des
-    fichiers plutôt que prolonger une session.
-  - À vérifier à la mise en œuvre : peut-on couper l'écriture de mémoire et de skills
-    pour une session donnée.
-- **Les sauvegardes.** « La réversibilité remplace une partie de la vérification » ne tient
-  que si elles existent. Constaté : le vault tech, `tooling` et `youtube-channel` sont des
-  dépôts git sans dépôt distant ; aucun outil ni minuterie de sauvegarde trouvé sur la
-  machine ; `syncthing` est installé, ce qu'il synchronise n'a pas été regardé.
-- **Vouloir clairement : décidé sur le principe.** Chez moi les deux vivent en parallèle :
-  en général je sais ce que je veux mais je ne précise pas tout ou je ne pense pas à
-  tout, donc on précise par des questions ; et même le travail fini, il y a des choses
-  dont je ne peux pas savoir d'avance si elles me plairont.
-  - Lecture de Poto : ce ne sont pas deux systèmes, ce sont deux moments de la même
-    boucle, et une seule règle les couvre : **avant d'engager un travail long, lever ce
-    qui coûterait cher à refaire, par une question si ça se dit, par un échantillon si
-    ça se voit.** Ce qui est bon marché à refaire, l'agent le suppose et l'annonce.
-  - Ça précise « l'agent démarre tout de suite » : il démarre sur ce qui est clair, pose
-    seulement les questions qui bloquent, et montre tôt un échantillon de ce qui relève
-    du goût. Qu'une chose ne me plaise pas à la fin est normal ; une préférence ne monte
-    dans une fiche que si elle revient.
-  - Validé par moi.
-- **Voir le coût** (en cours). On a dit plusieurs fois « on surveillera le coût » sans dire
-  avec quoi.
-  - Mon cadrage : je suis sur abonnements, donc je surveille ma consommation, pas des
-    euros. Ce qui compte, c'est de maîtriser ce qui se répète : quand je monte un
-    workflow (créer une vidéo), savoir si je peux en faire une par semaine ou deux par
-    jour, et où gagner du temps. Je ne veux pas mesurer en permanence ni faire remonter
-    le coût à chaque job ; plutôt un mode de suivi que j'active quand je teste, léger le
-    reste du temps.
-  - Constat de Poto : il faut séparer enregistrer et rapporter. **L'enregistrement est
-    déjà fait par Hermes, pour chaque session, sans coûter un token à l'agent** (c'est le
-    logiciel qui compte, pas le modèle) : appels, tokens, durée, coût estimé, lien entre
-    une session et ses sous-agents, et l'heure et l'outil de chaque message. Exemple du
-    2026-12-11 : cette discussion, environ 181 minutes, 233 appels, coût estimé 21
-    dollars ; les trois sous-agents de recherche, 3 à 4 centimes chacun (estimation
-    d'après une grille de prix, pas une facture).
-  - Ce qui coûterait, c'est de demander à l'agent de suivre et de rapporter lui-même le
-    détail pendant le travail. Poto retire donc sa proposition d'une ligne de coût dans
-    chaque compte rendu.
-  - Proposition révisée : **on n'instrumente pas le travail, on analyse ses traces après
-    coup, à la demande.** Quand je règle un workflow, je demande l'analyse d'un run :
-    durée totale, répartition par phase, mes interventions, consommation par modèle, et
-    la projection (combien par semaine). À vérifier sur un premier cas réel : que les
-    traces suffisent à retrouver les phases. Si un outil doit mesurer quelque chose,
-    c'est l'outil qui le note, pas l'agent.
-
-Peut attendre :
 - La dépendance à Hermes : tout le schéma s'appuie sur ses mécanismes ; que reste-t-il si
   l'outil change ?
 - Comment je me sers de Poto au quotidien pour m'organiser (temps, fichiers, administratif).
