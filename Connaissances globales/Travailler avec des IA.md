@@ -335,11 +335,25 @@ s'appuie sur ce qui est déjà décidé.
   fait que relayer, et chaque passage de relais perd de l'information.
 - À voir ensuite : une seule longue conversation ou une session par chantier ; un seul
   gestionnaire quand le projet mêle des métiers très différents.
+- Ma question : le gestionnaire, c'est le Producer de YouTube ? Réponse de Poto, après
+  lecture de `youtube_vault/Tools/Agents/Agent map.md` : non. Aujourd'hui la chaîne est
+  moi → assistant → une session Producer par vidéo → workers, avec l'architecte à côté
+  pour le projet lui-même (règles, prompts, outillage).
+  - Le gestionnaire correspond à l'**assistant** : mon point d'entrée, qui tient le fil.
+  - Le **Producer** est exactement la « session longue observable » que j'ai soulevée :
+    une session par vidéo, qui garde son contexte, que je peux ouvrir et reprendre, et
+    qui lance elle-même des workers sans mémoire.
+  - L'**architecte** travaille sur le projet lui-même ; dans le nouveau schéma, son rôle
+    se partage entre les étages communs (moi et Poto) et le gestionnaire. À discuter.
+  - Conséquence : le schéma aurait un niveau intermédiaire, gestionnaire → session de
+    chantier (longue, observable) → exécutants jetables. L'existant pratique déjà « le
+    gestionnaire tient le fil et fait faire ».
 
 ## Questions ouvertes
-1. **En cours : le gestionnaire de projet.** Il tient le fil et fait faire, en ne
-   traitant lui-même que les petites choses (recommandé par Poto), ou il fait lui-même
-   l'essentiel et ne délègue que le parallèle et le mécanique ?
+1. **En cours : le gestionnaire de projet.** Le niveau intermédiaire « session de
+   chantier » : seulement quand un chantier est long et a besoin de son propre contexte,
+   sinon le gestionnaire lance directement des jetables (recommandé par Poto), ou
+   systématique pour tout travail ? La page de doc sera à corriger une fois tranché.
    Vérifier : plus rien d'ouvert sur les principes.
    **À raffiner plus tard, mis de côté : l'exécutant « jetable » est une notion
    imparfaite.** Parfois il faut une session qui dure et qu'on peut observer : par
