@@ -1,7 +1,7 @@
 # Mise en œuvre, étape 1 : le mur
 
-Demande pour l'agent qui met en place. **Brouillon du 2026-12-11, à valider par moi avant
-tout démarrage.** Rien n'est commencé.
+Demande pour l'agent qui met en place. **Validée par moi le 2026-12-11, pas encore
+commencée.** L'agent commence par l'étape 0 et s'arrête pour mon feu vert.
 
 À lire d'abord, dans cet ordre :
 - [[Connaissances globales/Organisation des agents|Organisation des agents]] (une page).
@@ -93,9 +93,11 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 - Installation minimale : un seul profil au départ (Poto). On reconstruit le reste
   tranquillement ensuite ; YouTube viendra plus tard.
 - Une sauvegarde est un préalable (étape 0 bis).
+- L'ancienne installation est gardée intacte jusqu'à ma validation de la nouvelle.
+- Le nouveau compte s'appelle `agents`.
+- L'exécutant est une session de Poto dédiée à ce chantier, sur l'installation actuelle.
 
-## À confirmer par moi avant de lancer
+## Suivi du chantier
 
-- L'ancienne installation gardée jusqu'à ma validation.
-- Le nom du nouveau compte.
-- Qui exécute : une session de Poto dédiée à ce chantier, sur l'installation actuelle.
+L'agent tient ici, en place, l'état du chantier : en cours, ensuite, bloqué ou en attente
+de moi. Vide pour l'instant.
