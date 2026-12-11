@@ -130,6 +130,11 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
   installation, et je n'y retouche pas avant que tout soit refait au propre.
 - Accès ponctuel à ma home : Poto prépare et je lance, ou je lui donne le fichier (chat ou
   dossier commun). Pas de dossier ouvert temporairement, pas de Poto admin sous `tle`.
+- Kokoro et Phonon passent sous `agents` (reconstruits depuis le lock) : mon compte ne
+  garde que le navigateur.
+- Mode d'approbation du nouveau Poto : `smart`.
+- Interface Syncthing protégée par un mot de passe (fait par moi le 2026-12-11).
+- J'ai fait moi-même une copie de `~/projects` et `~/docs` avant le déplacement.
 
 ## Suivi du chantier
 
@@ -137,9 +142,8 @@ L'agent tient ici, en place, l'état du chantier : en cours, ensuite, bloqué ou
 de moi.
 
 - **Étape 0 faite (2026-12-11), en attente de moi** : compte rendu rendu dans la session
-  de Poto. Décisions attendues : disposition des dossiers, services de voix, autres
-  disques ouverts (`/mnt/windows`, `/mnt/winapps`, `/mnt/fedora2`), mot de passe de
-  l'interface Syncthing, mode d'approbation.
+  de Poto. Reste à décider : les autres disques ouverts (`/mnt/windows`, `/mnt/winapps`,
+  `/mnt/fedora2`).
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
