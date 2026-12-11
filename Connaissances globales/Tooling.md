@@ -12,9 +12,10 @@ changements, elle ne les possède pas.
 
 - **Hermes** : la plateforme des agents, installée depuis git dans `~/.hermes/hermes-agent`,
   avec un seul patch local (le micro de l'app desktop).
-- **La voix**, entièrement locale sur le GPU :
-  - dictée : whisper.cpp ;
-  - réponses parlées : Kokoro, en service systemd.
+- **La voix**, entièrement locale :
+  - dictée : whisper.cpp, sur le GPU ;
+  - réponses parlées : Kokoro pour l'anglais (GPU), Phonon pour le français (processeur,
+    voix Arnaud pour Poto). Phonon passe par un compte Hugging Face.
 - **Les profils Hermes** : un agent par profil, chacun avec ses réglages et son prompt.
 - **Kdenlive** : le montage, utilisé par le projet YouTube.
 
