@@ -496,11 +496,18 @@ s'appuie sur ce qui est déjà décidé.
   la demande** ce que sa tâche réclame. La distinction ne demande aucun mécanisme en
   plus : elle découle du chargement à la demande. Ça règle aussi la forme de la fiche de
   poste (un skill).
+- Accepté (« ok ») : socle commun court + skills par rôle chargés à la demande.
+- Conséquence relevée par moi : « charge de travail » ou « charge de production » n'est
+  plus le bon terme, puisque c'est un rôle avec sa fiche de poste : un agent générique
+  qui travaille pour le projet. Il lui faut un nom. Propositions de Poto : **opérateur**
+  (recommandé : fait tourner la machine que le développeur construit, vaut pour tout
+  projet), producteur (colle à YouTube, moins à un autre projet), exploitant, ouvrier
+  (va avec « chantier » mais se confond avec les exécutants jetables).
 
 ## Questions ouvertes
-1. **En cours : contexte de départ.** Un socle commun court + des skills par rôle chargés
-   à la demande, le développeur lisant les procédures de production comme des fichiers
-   (recommandé par Poto), ou le même contexte complet pour les deux ?
+1. **En cours : le nom du rôle qui fait tourner le projet.** Opérateur (recommandé par
+   Poto), producteur, exploitant, ouvrier, ou un autre ? La page de doc sera mise à jour
+   avec le nom choisi.
    **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
    d'outils.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
