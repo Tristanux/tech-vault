@@ -223,14 +223,17 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     pour les deux usages** : mémoire du gestionnaire et tableau de bord pour moi ; le
     « comment ça marche » s'explique à la demande. Si une doc dédiée devient nécessaire,
     on l'extraira à ce moment-là.
-  - **4. La décision** (en cours). Proposition de Poto : garder ce qui existe déjà sur
-    YouTube, un journal par projet où l'on ne fait qu'ajouter, cinq lignes au plus par
-    entrée (titre, problème, retenu, pourquoi), écrit par le gestionnaire seul. Critère
-    d'entrée : un choix qu'un agent arrivant sans mémoire serait tenté de rouvrir ou de
-    défaire.
-    Mon objection : à suivre toutes les décisions, le journal grossit, la plupart
-    deviennent hors sujet et encombrent les agents ; ça se gère tout seul ou il faut une
-    maintenance de fond ? Réponse de Poto :
+  - **4. La décision** (décidé). Un journal par projet où l'on ne fait qu'ajouter, cinq
+    lignes au plus par entrée (titre, problème, retenu, pourquoi), écrit par le
+    gestionnaire seul. **Journal complet** : mes décisions et celles que le gestionnaire
+    a prises seul, signalées comme telles. Critère d'entrée : un choix qu'un agent
+    arrivant sans mémoire serait tenté de rouvrir ou de défaire. Consulté, pas chargé ;
+    une décision qui en remplace une autre le dit, l'ancienne est marquée remplacée. Pas
+    de tâche de fond.
+    **À garder en tête** : si un jour on constate des dérives ou des problèmes, penser
+    aux anciennes décisions mal tenues comme cause possible, lever l'alerte, et faire un
+    nettoyage occasionnel du journal.
+    Raisonnement de Poto derrière ces choix :
     - Un journal ne coûte que s'il est lu en entier. Il doit être **consulté, pas
       chargé** : l'agent y cherche avant de changer quelque chose. Grossir ne coûte alors
       presque rien.
@@ -245,14 +248,20 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     - Mécanisme général contre l'accumulation, pour ce qui est chargé en permanence
       (règles, état) : **un budget de taille**, pour ajouter il faut retirer ou fusionner.
       C'est la contre-pression qui manque aujourd'hui.
+  - **5. Le rangement de fin de session** (mon idée, en cours). En fin de session, le
+    gestionnaire fait un petit ménage de tout ce qui est en cours, pas seulement des
+    décisions, pour limiter la dérive après une longue session. Avis de Poto : bon
+    moment, puisque la session suivante repart de zéro. Contenu court et mécanique :
+    état à jour, décisions remplacées marquées, restes temporaires retirés, commit, et ce
+    qui n'a pas pu être clos est dit. Réserve : une session ne se termine pas toujours
+    proprement (app fermée, contexte épuisé), donc le rangement ne peut pas dépendre
+    uniquement de « la fin ».
 
 ## Questions ouvertes
-1. **En cours : le cadre « décision ».** Journal complet (mes décisions et celles du
-   gestionnaire), consulté et non chargé, remplacements marqués à l'écriture, sans tâche
-   de fond (recommandé par Poto) ; le même avec un ménage périodique proposé par le
-   gestionnaire et validé par moi ; ou journal réduit à mes seules décisions ?
-   Restent ensuite : un seul écrivain ; puis les quatre pratiques (Poto propose de
-   commencer par la 4).
+1. **En cours : le rangement.** Déclenché à chaque jalon et quand je dis qu'on clôture
+   (recommandé par Poto), ou seulement quand je le demande ?
+   Restent ensuite : confirmer « un seul écrivain » ; puis les quatre pratiques (Poto
+   propose de commencer par la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
