@@ -20,11 +20,11 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   dire « d'accord sur le principe », pas « à écrire dans les instructions d'un agent ».
 - Le jour où on met en œuvre : partir du plus petit noyau possible, **élaguer et supprimer
   ce qui ne sert pas**, et organiser pour que ça ne s'accumule pas.
-- Garde-fous proposés par Poto : une idée n'entre dans les instructions que quand son
-  absence a fait mal une fois ; ce qui est chargé en permanence a un budget de taille ;
-  ce qu'un contrôle peut tenir ne s'écrit pas en consigne. (Je n'ai commenté que le
-  budget, voir ci-dessous ; les deux autres ne sont pas encore discutés.)
-- **Le budget, accepté avec cette réserve : un ordre de grandeur, pas un comptage** : « ça tient sur une page »,
+- Garde-fous (proposés par Poto, validés tous les trois) : une idée n'entre dans les
+  instructions que quand son absence a fait mal une fois ; ce qui est chargé en
+  permanence a un budget de taille ; ce qu'un contrôle peut tenir ne s'écrit pas en
+  consigne.
+- **Le budget est un ordre de grandeur, pas un comptage** : « ça tient sur une page »,
   « sur un écran ». On ne compte pas les tokens. Le dépasser nettement est un signal pour
   faire du ménage, pas une limite qui bloque.
 
