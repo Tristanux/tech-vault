@@ -32,3 +32,10 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 - Pendant qu'il travaille, Entrée glisse mon message sans l'interrompre
   (`display.busy_input_mode: steer`). Bouton OK et Ctrl+Alt+O : plugin `quick-ok`.
 - Avatar : le robot jouet (`~/media/socrate/`, CC0).
+
+## Le prompt (`SOUL.md`)
+
+Pas de retouche en cours de conversation : Socrate note ses propositions ici, on les passe
+en revue ensemble de temps en temps. Une retouche laisse le prompt aussi court ou plus court.
+
+À revoir : (rien)
