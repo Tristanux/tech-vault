@@ -324,10 +324,22 @@ s'appuie sur ce qui est déjà décidé.
   texte lisible par un agent). Le schéma de la page est passé de l'arbre en texte à
   Mermaid ; rendu non vérifié par Poto, à regarder dans Obsidian.
 
+### Le gestionnaire de projet (en cours de théorisation)
+- Ce qui est déjà acquis à son sujet : mon seul interlocuteur sur le projet ; il met ma
+  dictée sous forme de demande et démarre ; il lance des exécutants et revérifie ce
+  qu'ils rendent ; il est le seul à écrire l'état et le journal ; il range à chaque
+  jalon ; il propose des règles vers le haut sans écrire dans le commun.
+- Première question, qui conditionne le reste : fait-il le travail ou le fait-il faire ?
+  Compromis vu par Poto : s'il fait tout lui-même, son contexte se remplit et il perd le
+  fil sur une longue session ; s'il délègue tout, il perd le contact avec le réel et ne
+  fait que relayer, et chaque passage de relais perd de l'information.
+- À voir ensuite : une seule longue conversation ou une session par chantier ; un seul
+  gestionnaire quand le projet mêle des métiers très différents.
+
 ## Questions ouvertes
-1. **En cours : détailler les catégories d'agents.** Par laquelle commencer : le
-   gestionnaire de projet (recommandé par Poto, c'est la pièce centrale), Poto, ou les
-   exécutants ?
+1. **En cours : le gestionnaire de projet.** Il tient le fil et fait faire, en ne
+   traitant lui-même que les petites choses (recommandé par Poto), ou il fait lui-même
+   l'essentiel et ne délègue que le parallèle et le mécanique ?
    Vérifier : plus rien d'ouvert sur les principes.
    **À raffiner plus tard, mis de côté : l'exécutant « jetable » est une notion
    imparfaite.** Parfois il faut une session qui dure et qu'on peut observer : par
