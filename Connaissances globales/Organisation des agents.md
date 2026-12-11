@@ -28,8 +28,9 @@ flowchart TD
 - L'équipier endosse un **manteau** selon le besoin. **Développeur** : il construit et
   modifie la machine du projet (code, règles, prompts, outils). **Opérateur** : il fait
   tourner la machine ; s'il bute sur un problème, il le remonte et ne touche pas au
-  fonctionnement du projet en cours de route. Un manteau est une fiche de poste chargée
-  à la demande, pas une identité ; les droits sur le projet sont les mêmes.
+  fonctionnement du projet en cours de route (un petit contrôle le vérifie). Un manteau
+  est une fiche de poste chargée à la demande, pas une identité ; les droits sur le
+  projet sont les mêmes.
 - Le **coordinateur** n'est pas au-dessus, il est devant : un point d'entrée unique et de
   quoi mener plusieurs chantiers en parallèle. Rien d'essentiel ne vit dans son seul
   contexte ; si on le retire, rien ne casse. Son coût est à surveiller.

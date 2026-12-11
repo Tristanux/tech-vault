@@ -525,11 +525,18 @@ s'appuie sur ce qui est déjà décidé.
   - Reste que « remonter sans corriger » redevient une consigne, et qu'un agent a
     tendance à réparer ce qu'il croise. D'où la question ci-dessous.
   - Page de doc mise à jour (équipier, manteaux).
+- **Décidé : le manteau d'opérateur + un tout petit contrôle** qui repère ou refuse une
+  modification de la machine faite sous ce manteau, pour fluidifier les échanges.
+- Noms en anglais (les consignes des agents seront sans doute en anglais) : « opérateur »
+  donne *operator*, très bien. Pour « équipier », propositions de Poto : **teammate**
+  (recommandé : traduction directe, un seul mot, banal ; à savoir, Claude Code emploie
+  déjà *teammate* pour les membres d'une équipe d'agents, sens proche), *crew member*
+  (deux mots, fait penser à l'outil CrewAI), *team member* (plus plat). Pour « manteau »,
+  l'anglais a une expression toute faite : **hat** (*to wear the developer hat*).
 
 ## Questions ouvertes
-1. **En cours : tenir la discipline de l'opérateur.** Le manteau + un contrôle léger qui
-   repère ou refuse une modification de la machine faite sous le manteau d'opérateur
-   (recommandé par Poto), ou le manteau seul ?
+1. **En cours : les noms anglais.** *Teammate* pour équipier et *hat* pour manteau
+   (recommandé par Poto), ou autre chose ?
    **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
    d'outils.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
