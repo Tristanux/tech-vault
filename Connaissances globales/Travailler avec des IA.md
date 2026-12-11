@@ -228,9 +228,10 @@ Encore ouvert :
   mémoire vide ou choisie, son propre token), Socrate retirant le sien. Raison : Hermes
   n'a pas de modèle par plateforme, et sous le profil de Socrate le prompt du bot porte
   sa mémoire, lisible par qui prendrait mon compte Discord.
-- La sauvegarde hors de ce disque (vault, `tooling`, `youtube-channel`, archives des
-  anciennes installations), reportée par moi jusqu'à une organisation stable : aucune
-  sauvegarde organisée pour l'instant (seulement ma copie manuelle d'avant la migration).
+- La sauvegarde : vault, `tooling` et `youtube-channel` sont poussés sur GitHub en privé
+  (2026-12-11), une clé de déploiement par dépôt, à chaque jalon. Avec eux, tout se
+  reconstruit sauf les secrets. Hors sauvegarde, choisi : historique Hermes, analyse,
+  archives, médias.
 
 ## En réserve
 

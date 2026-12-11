@@ -15,7 +15,7 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 - Prompt : `/home/agents/.hermes/SOUL.md` ; mémoire : `/home/agents/.hermes/memories/` ;
   skills : `/home/agents/.hermes/skills/`. Copie versionnée : `tooling/profiles/default/`
   (`profiles-snapshot`).
-- Vault : ce vault (`~/docs/tech`, dans `/home/workshop`), git local sans remote. Nos
+- Vault : ce vault (`~/docs/tech`, dans `/home/workshop`), git, sauvegardé sur GitHub en privé (`Tristanux/tech-vault`). Nos
   échanges vont dans `Connaissances globales/`.
 - `Perso` : derrière le mur, inaccessible aux agents.
 
