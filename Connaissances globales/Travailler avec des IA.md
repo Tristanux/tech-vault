@@ -212,6 +212,10 @@ Encore ouvert :
   l'outil change ?
 - Comment je me sers de Socrate au quotidien pour m'organiser (temps, fichiers, administratif).
 - Le passage de YouTube au nouveau schéma.
+- Discord : un profil `dehors` dédié au bot (modèle léger par défaut, outils limités,
+  mémoire vide ou choisie, son propre token), Socrate retirant le sien. Raison : Hermes
+  n'a pas de modèle par plateforme, et sous le profil de Socrate le prompt du bot porte
+  sa mémoire, lisible par qui prendrait mon compte Discord.
 - La sauvegarde hors de ce disque (vault, `tooling`, `youtube-channel`, archives des
   anciennes installations), reportée par moi jusqu'à une organisation stable : aucune
   sauvegarde organisée pour l'instant (seulement ma copie manuelle d'avant la migration).
