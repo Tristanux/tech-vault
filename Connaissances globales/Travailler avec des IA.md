@@ -150,13 +150,38 @@ côté, tous les agents de l'autre, Poto compris ; fermé par défaut, on ouvre 
 nécessaire ; les limites sont tenues par le système, pas par des consignes ; ce qui
 traverse le mur passe par moi.
 
+### Bonnes pratiques pour des projets pilotés par des agents (en cours)
+But : les discuter une par une, puis les sacraliser. Question de départ : sans contrainte
+de lisibilité humaine, y a-t-il des structures et formats plus avantageux pour les agents ?
+
+Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes projets) :
+- Pas de format exotique. Les meilleurs formats pour un agent sont les plus banals
+  (texte, Markdown, JSON, arborescences et outils standards) parce que c'est ce qu'il a
+  le plus vu. Un format « spécial agent » inventé serait moins bien compris.
+- Ce qui change, c'est l'économie : la ressource rare est le contexte de l'agent (ce
+  qu'il lit à chaque session) et il est amnésique. Les bonnes structures sont celles qui
+  lui font trouver la bonne chose en lisant le moins possible, et se vérifier seul.
+- Quatre candidates à discuter :
+  1. **Le banal plutôt que l'original** : ce que l'agent connaît déjà ne se documente pas.
+  2. **Trouvable sans lire** : noms explicites, une chose à un seul endroit, petits
+     fichiers, une carte courte qui pointe au lieu d'expliquer.
+  3. **Peu chargé en permanence, le reste à la demande** : chaque ligne toujours lue est
+     payée à chaque session et dilue les autres.
+  4. **La vérité exécutable plutôt que décrite** : tests, contrôles, commandes qui
+     échouent avec un message utile. Une règle tenue par un contrôle n'a plus besoin
+     d'être écrite dans une consigne.
+- Nuance : ce qu'on lâche, c'est la documentation pour humains, pas la clarté du code ;
+  un code simple aux noms clairs est aussi ce que l'agent comprend le mieux.
+
 ## Questions ouvertes
-1. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
+1. **En cours : bonnes pratiques.** Par laquelle des quatre commencer (Poto propose la 4,
+   qui touche directement l'empilement de règles) ?
+2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
-2. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
+3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
-3. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
+4. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
    retire).
-4. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
+5. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
    entretenue, ou une page courte entretenue + le reste à la demande ?
-5. Plus tard : comment vérifier sans y passer mes journées.
+6. Plus tard : comment vérifier sans y passer mes journées.
