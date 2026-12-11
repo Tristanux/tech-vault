@@ -123,7 +123,7 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
   191 venaient de cette relecture. Mesurer la taille du prompt avant et après pour
   constater le gain.
 - Disposition : un dossier commun neutre, partagé entre `tle` et `agents` par un groupe
-  (droits hérités automatiquement), contenant tout `~/projects` et tout `~/docs`. Les deux
+  (droits hérités automatiquement), contenant tout `~/projects`, tout `~/docs` et tout `~/media` (résultats vidéo YouTube). Les deux
   homes y pointent par les mêmes liens, donc mêmes chemins des deux côtés. Le reste de ma
   home s'ouvre au cas par cas, plus tard. Emplacement : `/home/workshop`, groupe `workshop`
   (même sous-volume que les homes, donc déplacement instantané). `youtube-channel` y part
@@ -170,7 +170,8 @@ de moi.
   adresse `127.0.0.1` seule, Hermes n'accepte que le lien à usage unique, et seulement
   depuis un navigateur du même compte Unix ; un nom non-`127.0.0.1` active la page de
   connexion. Cette disposition est définitive, pas transitoire.
-- Ensuite : étape 4, la voix.
+- Ensuite : le dossier commun (avancé avant la voix, qui a besoin du dépôt `tooling`),
+  puis étape 4, la voix.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
