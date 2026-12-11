@@ -480,9 +480,29 @@ s'appuie sur ce qui est déjà décidé.
   possible par le système. Ça précise « l'agent prépare, j'appuie » : la règle ne vaut
   plus partout au même niveau. La page de doc est corrigée.
 
+### Contexte de départ : développeur et charge de production (en cours)
+- Ma réflexion à voix haute : la charge de chantier embarque des choses précises sur son
+  fonctionnement, pas forcément utiles au développeur ; mais le développeur doit
+  comprendre comment fonctionne la charge qu'il fabrique. Même contexte de départ, ou
+  peut-on distinguer, et y a-t-il un intérêt ?
+- Lecture de Poto : distinguer **savoir faire** et **savoir comment c'est fait**. Les
+  procédures de production sont les consignes de la charge de production, mais pour le
+  développeur ce sont des objets de travail : il les lit comme des fichiers quand il
+  travaille dessus, il ne les charge pas comme ses propres consignes (sinon il risque de
+  les suivre, et elles encombrent son contexte). Inversement, la production n'a pas
+  besoin des règles de développement.
+- Ce que ça donne : un **socle commun court** du projet, lu par les deux (ce qu'est le
+  projet, où sont les choses, comment remonter un problème), puis **chaque rôle charge à
+  la demande** ce que sa tâche réclame. La distinction ne demande aucun mécanisme en
+  plus : elle découle du chargement à la demande. Ça règle aussi la forme de la fiche de
+  poste (un skill).
+
 ## Questions ouvertes
-1. **Recherche externe**, points restants, un par un : la fiche de poste comme skill ;
-   découper par contexte ; le coût de beaucoup d'outils.
+1. **En cours : contexte de départ.** Un socle commun court + des skills par rôle chargés
+   à la demande, le développeur lisant les procédures de production comme des fichiers
+   (recommandé par Poto), ou le même contexte complet pour les deux ?
+   **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
+   d'outils.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
