@@ -1,7 +1,12 @@
 # Tooling
 
 L'outillage de base de la machine, au-dessus des projets. Un projet s'en sert, il ne le
-contient pas. Mainteneur : Poto.
+contient pas.
+
+**Qui gère quoi :** Poto gère ce qui vaut pour toute la machine (installation de Hermes,
+voix, plugins, sauvegardes des profils). Chaque projet gère ses profils : prompts,
+skills, modèles, réglages propres (pour YouTube, l'architecte). La sauvegarde suit leurs
+changements, elle ne les possède pas.
 
 ## Ce que c'est
 
