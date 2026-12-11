@@ -103,11 +103,25 @@ l'`AGENTS.md` YouTube et dans le profil de Poto.
   l'extérieur** (publier, payer, envoyer, supprimer : mon accord). Un exécutant n'a
   jamais plus que celui qui l'a lancé.
 - Point faible assumé : Poto est de mon côté du mur, avec un accès large.
+- **Décidé : un seul mur**, moi + Poto d'un côté, tous les agents de projet de l'autre.
+- Isoler mon personnel sans rien externaliser, explication de Poto (rien n'est fait) :
+  - Mécanisme : ce que mon compte peut lire, tout agent lancé sous mon compte peut le
+    lire. Donc on inverse le défaut : **les agents ne tournent plus sous mon compte**,
+    mais sous un compte à eux, à qui on ouvre ce dont ils ont besoin. Mon personnel ne
+    bouge pas ; ce sont les agents qui sortent. « Privé » = tout ce qui n'est pas ouvert.
+  - Constaté : `/home/tle` est en `700` (btrfs), donc déjà fermé à tout autre compte.
+    `/mnt/storage` (où vit le vault Perso) est un disque `fuseblk` monté en `777` pour
+    tous : les droits Unix n'y protègent rien, un autre compte le lirait quand même.
+  - Deuxième niveau, pour le très sensible : un coffre chiffré fermé par défaut, ouvert
+    par phrase de passe quand j'en ai besoin. Limite : ouvert, il est lisible par tout
+    ce qui tourne sous mon compte.
+  - Limites à garder en tête : ce que je colle dans une conversation est lu ; un
+    navigateur piloté par un agent avec mes sessions ouvertes vaut un accès à mes comptes.
 
 ## Questions ouvertes
-1. **En cours : sécurité.** Quelle force pour le mur : un seul mur entre « moi + Poto »
-   et tous les agents de projet (recommandé par Poto), un mur par projet, ou des
-   consignes seules + sauvegardes ? Le « comment » dans Hermes n'est pas encore regardé.
+1. **En cours : sécurité.** Poto : sort aussi de mon compte, avec des accès explicites
+   (recommandé par Poto), ou reste sous mon compte et le très privé va dans un coffre
+   chiffré ? Le « comment » dans Hermes n'est pas encore regardé.
 2. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
 3. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
