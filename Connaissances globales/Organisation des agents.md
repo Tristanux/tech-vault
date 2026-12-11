@@ -30,7 +30,8 @@ flowchart TD
     toucher au fonctionnement du projet ; un petit contrôle le vérifie.
   - **Coordinateur** : aiguilleur placé devant, pas au-dessus. Il lance la bonne session,
     lit les états des chantiers et m'alerte quand l'un est bloqué. Il ne détient rien et
-    ne décide pas à ma place : si on le retire, rien ne casse. Son coût est à surveiller.
+    ne décide pas à ma place : si on le retire, rien ne casse. Il sert aux runs en
+    parallèle, pas à relayer un run seul ; option à valider sur une mesure de son coût.
 - **La session de chantier** : un équipier sur un chantier (une vidéo, une
   fonctionnalité). Elle fait l'essentiel elle-même et se suffit : je lui parle directement.
 - **Les exécutants jetables** : lancés quand un travail est séparable et que seul son

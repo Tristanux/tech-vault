@@ -55,9 +55,10 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
     repère ou refuse une modification de la machine faite sous ce manteau.
   - **Coordinateur** : aiguilleur placé devant, pas au-dessus. Il lance la bonne session
     puis s'efface ; il lit les états des chantiers et m'alerte quand l'un est bloqué ; il
-    ne détient rien et ne décide pas à ma place. Si on le retire, rien ne casse. Je garde
-    ce point d'entrée pour le confort, en surveillant son coût ; s'il est trop cher, je
-    parle directement aux sessions de chantier.
+    ne détient rien et ne décide pas à ma place. Si on le retire, rien ne casse. Son rôle
+    est les runs en parallèle (tampon et filtre devant plusieurs chantiers), pas le relais
+    d'un run seul, qui a calé dans les traces. Option non validée : on tranche sur une
+    mesure de son coût, sur quelques runs réels, à la reconstruction de YouTube.
 - **La session de chantier** est l'unité de travail : un équipier sur un chantier (une
   vidéo, une fonctionnalité). Elle fait l'essentiel elle-même et est autonome en règles :
   je peux lui donner des ordres directement sans rien perdre. Raison : sur YouTube, j'ai
