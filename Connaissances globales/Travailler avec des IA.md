@@ -176,6 +176,19 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   une mesure manque, c'est l'outil qui la note, pas l'agent.
 - Signaux de dérive : la même erreur qui revient, un état ou des comptes rendus qui gonflent.
 
+### Choisir le modèle (constat sur 5 jours d'historique, 2026-12-07 → 11)
+- Le coût d'une session = appels × contexte relu × prix du modèle. Le contexte pèse plus
+  que le modèle : mes grosses sessions (Opus ou Fable, 11 à 16 h, ~250 000 tokens relus à
+  chaque appel) font à elles seules la moitié du total ; mes vraies discussions courtes
+  ne coûtent presque rien.
+- **Le modèle fort ne lit pas, il juge.** Sonnet explore, croise, rédige les notes
+  d'étape dans un fichier ; Opus ou Fable ne reçoit que ces notes (10 à 20 000 tokens)
+  pour la synthèse, la critique et la décision de fond. Une session neuve par phase,
+  jamais un fil de 15 heures.
+- Opus reste le bon choix pour le rare et le durable (refonte de fond, irréversible) ;
+  Sonnet par défaut pour le reste. Les coûts de l'historique sont des estimations
+  Hermes, pas une facture (abonnements).
+
 ## Constats vérifiés (2026-12-11)
 
 Dans la doc Hermes du dépôt officiel local (version du 2026-12-08) :
