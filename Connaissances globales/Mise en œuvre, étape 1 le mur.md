@@ -189,6 +189,14 @@ de moi.
   nommé, et le bundle de l'interface navigateur `dist-webapp` vérifié et reconstruit par
   `voice-repatch`). Reconstruction sous `agents` en deux scripts, passation des voix
   Kokoro/Phonon sur les mêmes ports.
+  Fait : whisper, Phonon, Kokoro reconstruits sous `agents` depuis le lock ; voix de `tle`
+  arrêtées et désactivées, celles d'`agents` actives sur 8880/8882 ; correctif micro dans
+  `dist-webapp` (tests sautés : pas d'outils de dev Electron sous `agents`, même correctif
+  sur le même commit, testé le 2026-12-08). `voice-check` vert sous `agents` (Kokoro
+  synthétise, whisper transcrit l'échantillon en 4,3 s, gateway sur `hermes-stt`) ;
+  `versions-check` OK hors Kdenlive (absent sous `agents`, normal : il viendra avec
+  YouTube). Outillage corrigé au passage (`tooling` a01f49a, fe03e49, 7204217). Reste :
+  l'essai réel dictée + réponse parlée dans le navigateur.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
