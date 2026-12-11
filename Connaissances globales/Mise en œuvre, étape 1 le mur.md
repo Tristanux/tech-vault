@@ -120,6 +120,13 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
   selon les besoins. Constat qui l'a motivé : sur 205 écritures de skills dans `poto`,
   191 venaient de cette relecture. Mesurer la taille du prompt avant et après pour
   constater le gain.
+- Disposition : un dossier commun neutre, partagé entre `tle` et `agents` par un groupe
+  (droits hérités automatiquement), contenant tout `~/projects` et tout `~/docs`. Les deux
+  homes y pointent par les mêmes liens, donc mêmes chemins des deux côtés. Le reste de ma
+  home s'ouvre au cas par cas, plus tard. Emplacement proposé : `/home/atelier` (même
+  sous-volume que les homes, donc déplacement instantané).
+- Accès ponctuel à ma home : Poto prépare et je lance, ou je lui donne le fichier (chat ou
+  dossier commun). Pas de dossier ouvert temporairement, pas de Poto admin sous `tle`.
 
 ## Suivi du chantier
 
