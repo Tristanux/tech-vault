@@ -61,27 +61,32 @@ corrige pas.
 - **Direction retenue : repartir plus simple.** D'abord une hiérarchie de base des
   agents ; ensuite seulement, les rendre plus efficaces.
 
-### Hiérarchie de base (en cours)
+### Hiérarchie de base (structure retenue, rien de construit)
+Qui parle à qui :
 - **Moi** : je décide.
 - **Poto**, à côté de moi, en co-créateur : réfléchir, gérer mon tooling et mon travail
   au quotidien, de mon point de vue à moi. Pas dans un projet.
 - **Un gestionnaire par projet** : mon seul interlocuteur pour ce projet. Il a des
   assistants en dessous, que je ne vois pas.
-- **Fiches de poste par domaine** (technique, documentaire…) : décidé sur le principe.
-  Très haut niveau : ma manière de travailler et mes préférences, pas des recettes. Ce
-  sont des règles partagées qu'un exécutant charge, pas des agents permanents.
-  **Seuls moi et Poto y écrivons** ; les gestionnaires proposent.
-- **Le spécifique du projet** (code, outils, particularités) appartient au gestionnaire du
-  projet et à ses agents, qui héritent de la fiche du domaine pour les règles de base.
-- Ça fait trois étages de règles (formulation de Poto) : **moi** (qui je suis, comment me
-  parler ; vrai pour tout agent), **le métier** (fiche de poste), **le projet**.
-  Exemple d'aujourd'hui : l'étage « moi » existe déjà, mais recopié à la main dans
-  l'`AGENTS.md` YouTube et dans le profil de Poto.
+
+Où vivent les règles, trois étages, chacun hérite du précédent :
+1. **Moi** : qui je suis, comment me parler. Vrai pour tout agent. Écrit par moi et Poto.
+2. **Le métier** : une fiche de poste par domaine (technique, documentaire…). Très haut
+   niveau : ma manière de travailler et mes préférences, pas des recettes. Des règles
+   qu'un exécutant charge, pas des agents permanents. Écrit par moi et Poto ; les
+   gestionnaires proposent.
+3. **Le projet** : code, outils, particularités. Appartient au gestionnaire du projet.
+
+État : la structure est posée pour savoir où ranger une règle le jour où elle arrive.
+**Les fiches de métier restent vides pour l'instant** (pas d'idée de règle assez mûre) ;
+elles se rempliront au fur et à mesure, au bon étage. Aucun agent n'est écrit ni modifié.
+
+Exemple d'aujourd'hui : l'étage « moi » existe déjà, mais recopié à la main dans
+l'`AGENTS.md` YouTube et dans le profil de Poto.
 
 ## Questions ouvertes
-1. **En cours : la hiérarchie de base.** Les fiches de métier : n'écrire que l'étage
-   « moi » et laisser une fiche naître quand un deuxième projet a besoin de la même règle
-   (recommandé par Poto), ou écrire dev et doc dès maintenant ?
+1. **Suite possible de la hiérarchie** : le test qui dit à quel étage va une règle
+   (piste de Poto : le plus haut étage où elle est vraie pour tout ce qui est en dessous).
 2. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
    retire).
 3. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
