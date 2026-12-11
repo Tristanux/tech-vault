@@ -61,6 +61,11 @@ et attend mon feu vert. Il répond à :
 - Ce qu'il propose de régler au plus juste dans Hermes (outils et skills actifs par
   profil, mode d'approbation, versions figées), sans rien appliquer.
 
+**0 bis. Sauvegarde, avant toute modification.** Une copie vérifiée, hors de ce disque,
+des dépôts sans dépôt distant (vault tech, `tooling`, `youtube-channel`) et de
+l'installation Hermes actuelle. L'agent propose où et comment à l'étape 0, je choisis ;
+la restauration d'au moins un fichier est essayée avant de continuer.
+
 **1. Créer le compte** des agents. Commande préparée, lancée par moi.
 
 **2. Installer Hermes de zéro** sous ce compte, à la version figée dans `versions.lock`,
@@ -83,9 +88,14 @@ installation et le passage de YouTube.
 Le résultat en une phrase ; ce qui est vérifié (avec la sortie) et ce qui est supposé ; ce
 qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 
+## Confirmé par moi
+
+- Installation minimale : un seul profil au départ (Poto). On reconstruit le reste
+  tranquillement ensuite ; YouTube viendra plus tard.
+- Une sauvegarde est un préalable (étape 0 bis).
+
 ## À confirmer par moi avant de lancer
 
-- Un seul profil au départ (Poto), YouTube plus tard.
 - L'ancienne installation gardée jusqu'à ma validation.
 - Le nom du nouveau compte.
 - Qui exécute : une session de Poto dédiée à ce chantier, sur l'installation actuelle.

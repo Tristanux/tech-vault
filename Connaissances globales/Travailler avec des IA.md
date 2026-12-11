@@ -185,7 +185,8 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
    c'est l'outillage de base, et tout le reste se monte dedans. J'en profiterai pour
    régler Hermes au plus juste. Le brouillon de la demande pour l'agent qui met en place :
    [[Connaissances globales/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
-   Il reste quatre points à confirmer par moi, listés à la fin de ce brouillon.
+   Confirmé : installation minimale (Poto seul), sauvegarde en préalable. Il reste trois
+   points à confirmer par moi, listés à la fin de ce brouillon.
 2. Le rôle de Poto dans ce schéma, une fois sorti de mon compte.
 3. Ce que devient le rôle de l'architecte YouTube (partagé entre les étages communs et le
    manteau de développeur).
