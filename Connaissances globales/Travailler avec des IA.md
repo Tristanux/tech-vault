@@ -117,6 +117,12 @@ l'`AGENTS.md` YouTube et dans le profil de Poto.
     ce qui tourne sous mon compte.
   - Limites à garder en tête : ce que je colle dans une conversation est lu ; un
     navigateur piloté par un agent avec mes sessions ouvertes vaut un accès à mes comptes.
+  - « Si Poto sort de mon compte, peut-il encore gérer Hermes ? » Oui, parce que Hermes
+    sortirait avec les agents : son installation, ses profils et son outillage vivraient
+    dans le compte des agents, là où est Poto. Sous mon compte ne resterait que l'app
+    desktop, qui se connecte à un backend distant (« Remote gateway », d'après la doc
+    Hermes ; non essayé sur cette machine). Ce que Poto perd : ma home, ce qui est le but.
+    À vérifier le jour venu : la chaîne voix (micro, dictée), qui tourne dans ma session.
 
 ## Questions ouvertes
 1. **En cours : sécurité.** Poto : sort aussi de mon compte, avec des accès explicites
