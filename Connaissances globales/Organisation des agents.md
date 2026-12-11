@@ -11,20 +11,27 @@ profils Hermes) ne suit pas ce schéma. Le raisonnement et le détail sont dans
 flowchart TD
     Moi["Moi<br>décide, juge le résultat"]
     Poto["Poto<br>à côté de moi, hors des projets<br>réfléchir, outillage, quotidien"]
-    Gestionnaire["Gestionnaire de projet<br>un par projet, mon seul interlocuteur"]
+    Coordinateur["Coordinateur de projet<br>point d'entrée léger, facultatif"]
+    Chantier["Session de chantier<br>fait l'essentiel, autonome"]
     Executants["Exécutants<br>jetables, lancés pour une tâche"]
     Moi --- Poto
-    Moi -->|demande| Gestionnaire
-    Gestionnaire -->|compte rendu| Moi
-    Gestionnaire -->|demande| Executants
-    Executants -->|compte rendu| Gestionnaire
+    Moi -->|par le point d'entrée| Coordinateur
+    Coordinateur -->|demande| Chantier
+    Moi -->|ou directement| Chantier
+    Chantier -->|demande| Executants
 ```
 
+- La **session de chantier** est l'unité de travail : une par chantier (une vidéo, une
+  fonctionnalité). Elle tient ses outils, fait l'essentiel elle-même et se suffit : je
+  peux lui parler directement sans rien perdre.
+- Le **coordinateur** n'est pas au-dessus, il est devant : un point d'entrée unique et de
+  quoi mener plusieurs chantiers en parallèle. Rien d'essentiel ne vit dans son seul
+  contexte ; si on le retire, rien ne casse. Son coût est à surveiller.
 - Une **demande** descend : le but, à quoi on voit que c'est fini, les limites.
 - Un **compte rendu** remonte : le résultat, ce qui est vérifié ou supposé, ce qui n'a
   pas marché, ce qui m'attend.
 - Un exécutant n'a jamais plus de droits que celui qui l'a lancé, et il n'écrit pas dans
-  les fichiers communs : un seul écrivain par fichier partagé, le gestionnaire.
+  les fichiers communs : chaque fichier partagé a un seul écrivain.
 
 ## Où vivent les règles
 
@@ -34,8 +41,8 @@ reste vraie pour tout ce qui est en dessous.
 | Étage | Contient | Qui écrit |
 |---|---|---|
 | 1. Moi | Qui je suis, comment me parler | Moi et Poto |
-| 2. Le métier | Une fiche de poste par domaine (technique, documentaire) : ma manière de travailler. Vides pour l'instant | Moi et Poto ; les gestionnaires proposent |
-| 3. Le projet | Code, outils, particularités | Le gestionnaire du projet |
+| 2. Le métier | Une fiche de poste par domaine (technique, documentaire) : ma manière de travailler. Vides pour l'instant | Moi et Poto ; les agents de projet proposent |
+| 3. Le projet | Code, outils, particularités | Les agents du projet |
 
 ## Le mur
 

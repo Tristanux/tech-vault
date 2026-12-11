@@ -367,23 +367,37 @@ s'appuie sur ce qui est déjà décidé.
   chaque session de chantier incarne. La continuité vient des fichiers, pas d'un agent.
   Ce qu'on perd sans gestionnaire au-dessus : l'arbitrage entre chantiers en parallèle et
   un point d'entrée unique ; à n'ajouter que le jour où ça manque.
+- **Décidé : un coordinateur léger, pour le confort d'un point d'entrée unique, dont on
+  surveille le coût.** S'il s'avère trop cher, on glisse vers l'usage direct de la
+  session de chantier.
+- **Contrainte posée par moi, à respecter dès le départ : la session de chantier est
+  autonome en règles.** Je dois pouvoir lui donner des ordres directement sans rien
+  perdre qui serait resté dans le contexte de l'agent d'entrée. Donc cet agent n'est pas
+  vraiment au-dessus dans la hiérarchie : c'est un coordinateur ponctuel, utile surtout
+  pour mener des choses en parallèle.
+  - Formulation de Poto : le coordinateur est devant, pas au-dessus. Test : si on le
+    retire, rien ne casse. Il ne détient donc aucune connaissance propre ; tout ce qu'il
+    transmet est dans la demande ou dans les fichiers.
+  - Vocabulaire à partir d'ici : **coordinateur** (ex-« gestionnaire »), **session de
+    chantier**, **exécutants jetables**. Les passages plus haut qui disent
+    « gestionnaire » sont à relire avec ça : ce qu'il faisait (mettre en forme la
+    demande, revérifier, ranger) revient surtout à la session de chantier.
+  - La page [[Connaissances globales/Organisation des agents|Organisation des agents]]
+    est corrigée en ce sens.
 
 ## Questions ouvertes
-1. **En cours : le gestionnaire de projet.** Deux niveaux, moi → session de chantier →
-   jetables, sans gestionnaire au-dessus tant que rien ne tourne en parallèle
-   (recommandé par Poto, d'après mon retour d'expérience), ou un gestionnaire léger
-   au-dessus comme point d'entrée et de coordination ? La page de doc sera à corriger
-   une fois tranché.
+1. **En cours : coordinateur et sessions de chantier.** Qui tient l'état : un état par
+   chantier, écrit par sa session, que le coordinateur lit sans écrire (recommandé par
+   Poto, cohérent avec « un seul écrivain » et « le coordinateur ne détient rien »), ou
+   un état de projet unique tenu par le coordinateur ? Même question ensuite pour les
+   règles du projet et le journal.
    Vérifier : plus rien d'ouvert sur les principes.
-   **À raffiner plus tard, mis de côté : l'exécutant « jetable » est une notion
-   imparfaite.** Parfois il faut une session qui dure et qu'on peut observer : par
-   exemple un producteur YouTube lancé par le gestionnaire pour une opération très
-   longue, dont le contexte ne doit pas être perdu à chaque nouvelle instruction, et que
-   je veux pouvoir aller regarder. Piste de Poto : distinguer deux sortes d'exécutants,
-   le jetable (tâche courte, seul le résultat remonte) et la session longue (garde son
-   contexte, observable, qu'on peut relancer). D'après la description des outils Hermes,
-   un sous-agent a une transcription consultable en direct et peut être repris ou
-   réorienté ; non essayé.
+   **Traité : l'exécutant « jetable » était une notion imparfaite.** Mon besoin d'une
+   session qui dure et qu'on peut observer (le producteur YouTube sur une opération très
+   longue, dont le contexte ne se perd pas et que je peux aller regarder) est couvert par
+   la **session de chantier**. Les jetables restent pour les tâches courtes. D'après la
+   description des outils Hermes, un sous-agent a une transcription consultable en
+   direct et peut être repris ou réorienté ; non essayé.
 2. Bonnes pratiques : les quatre sont validées. La 1 (outils, formats et arborescences
    standards) et la 2 (trouvable sans lire) sont à régler sur ce qui est confortable pour
    un agent, pas pour un humain ; la 3 et la 4 sont portées par les garde-fous.
