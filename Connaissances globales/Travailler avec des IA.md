@@ -451,10 +451,36 @@ s'appuie sur ce qui est déjà décidé.
   vont dans un fichier par signalement, que le développeur lit ; à préciser le jour venu.
 - La page de doc est complétée en ce sens.
 
+### L'approbation à l'aveugle (en cours)
+- Le problème : mon accord ne protège que si je lis et comprends ce que j'approuve. Mon
+  attention est limitée ; sollicité trop souvent, je finis par dire oui par réflexe.
+  « Approbation partout » peut donc être moins sûr que des approbations rares et claires,
+  pas seulement plus pénible.
+- Sources (pages en cache) : Meta cite « a user blindly confirming a warning
+  interstitial » comme mode d'échec et en conclut qu'il faut plusieurs couches de
+  défense ; la doc sécurité de Claude Code prévoit une « prompt fatigue mitigation » ; la
+  doc d'OpenAI Codex dit que le bac à sable « reduces approval fatigue », l'agent
+  agissant librement dans la limite déjà approuvée.
+- Lecture de Poto : c'est le mur qui permet d'approuver rarement. Dedans, l'agent agit
+  seul parce que tout est contenu et réversible ; seul ce qui traverse me sollicite.
+  L'objectif devient : des traversées **rares** et **lisibles**.
+  - Rares : une demande d'accord qui revient souvent est un défaut à corriger, soit en
+    l'ouvrant durablement si c'est sans risque, soit par un outil étroit qui ne fait
+    qu'une chose (plutôt que de me faire valider un script libre à chaque fois).
+  - Lisibles : ce que j'approuve se comprend en quelques secondes (ce qui va se passer,
+    sur quoi, si ça se défait). Un script préparé par un agent que je lance sans le lire
+    est une approbation à l'aveugle sous un autre nom ; c'est le point faible de
+    « l'agent prépare, j'exécute ».
+  - Graduées : (a) réversible et dans le mur, pas d'accord ; (b) traverse le mur mais se
+    défait ou pèse peu, accord groupé ou outil étroit autorisé d'avance ; (c) irréversible
+    ou lourd (publier, payer, supprimer, base ou configuration avec impact), accord
+    explicite, un par un, jamais groupé.
+
 ## Questions ouvertes
-1. **Recherche externe** : quatre points à discuter, un par un (voir plus haut) :
-   découper par contexte ; le coût de beaucoup d'outils ; la fiche de poste comme skill ;
-   l'approbation à l'aveugle.
+1. **En cours : l'approbation.** Passer à trois classes d'accord (recommandé par Poto) ou
+   garder l'accord partout au même niveau et ajuster à l'usage ?
+   **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
+   d'outils ; la fiche de poste comme skill.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
