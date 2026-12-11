@@ -22,7 +22,11 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   ce qui ne sert pas**, et organiser pour que ça ne s'accumule pas.
 - Garde-fous proposés par Poto : une idée n'entre dans les instructions que quand son
   absence a fait mal une fois ; ce qui est chargé en permanence a un budget de taille ;
-  ce qu'un contrôle peut tenir ne s'écrit pas en consigne.
+  ce qu'un contrôle peut tenir ne s'écrit pas en consigne. (Je n'ai commenté que le
+  budget, voir ci-dessous ; les deux autres ne sont pas encore discutés.)
+- **Le budget, accepté avec cette réserve : un ordre de grandeur, pas un comptage** : « ça tient sur une page »,
+  « sur un écran ». On ne compte pas les tokens. Le dépasser nettement est un signal pour
+  faire du ménage, pas une limite qui bloque.
 
 ## 2026-12-11
 
