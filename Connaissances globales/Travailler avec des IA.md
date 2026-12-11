@@ -503,11 +503,21 @@ s'appuie sur ce qui est déjà décidé.
   (recommandé : fait tourner la machine que le développeur construit, vaut pour tout
   projet), producteur (colle à YouTube, moins à un autre projet), exploitant, ouvrier
   (va avec « chantier » mais se confond avec les exécutants jetables).
+- **Décidé : le rôle s'appelle « opérateur »** (pendant de « développeur »). Page de doc
+  mise à jour.
+- Mon idée suivante : l'agent lui-même est défini par le skill qu'on lui donne, pas par
+  une identité. Il faut donc un nom pour **l'agent généraliste du projet**, qui endosse
+  le rôle d'opérateur ou de développeur selon le skill.
+  - Lecture de Poto : un seul agent par projet, plusieurs rôles ; c'est « le même cerveau
+    à plusieurs bureaux », en plus léger. Point à vérifier le jour venu : la différence de
+    droits entre développeur et opérateur ne peut alors plus tenir à l'agent, elle doit
+    tenir à la façon dont la session est lancée. Le coordinateur serait sans doute un
+    troisième rôle du même agent ; à confirmer.
 
 ## Questions ouvertes
-1. **En cours : le nom du rôle qui fait tourner le projet.** Opérateur (recommandé par
-   Poto), producteur, exploitant, ouvrier, ou un autre ? La page de doc sera mise à jour
-   avec le nom choisi.
+1. **En cours : le nom de l'agent généraliste du projet.** « Agent de projet », appelé
+   par le nom du projet (recommandé par Poto : puisqu'il n'a pas d'identité propre, un
+   nom évocateur en suggérerait une), équipier, ou compagnon ?
    **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
    d'outils.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
