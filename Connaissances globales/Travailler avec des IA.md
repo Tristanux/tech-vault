@@ -207,7 +207,11 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
 - **Parallélisme** (ma question : des sous-agents lancés en nombre ne vont-ils pas se
   marcher dessus dans des fichiers partagés ? faut-il un stockage fait pour ça ?). Avis
   de Poto : le risque est réel, un stockage dédié est disproportionné à mon échelle.
-  - Solution par la structure : **un seul écrivain par fichier partagé**. Les exécutants
+  - **Décidé : un seul écrivain par fichier partagé.** Si ça pose des soucis de
+    parallélisme plus tard, on verra à ce moment-là : changer la règle, ou trouver un
+    moyen pour que les agents communiquent directement entre eux si le gain de
+    performance est réel.
+  - Solution par la structure : les exécutants
     n'écrivent pas dans le commun, ils rendent leur compte rendu à celui qui les a
     lancés ; seul le gestionnaire écrit l'état et les décisions. Si un exécutant doit
     laisser une trace, c'est dans un fichier à lui, jamais à la suite d'un fichier commun.
@@ -276,8 +280,10 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     épuisé).
 
 ## Questions ouvertes
-1. **Bonnes pratiques, suite** : confirmer « un seul écrivain par fichier » ; puis les
-   quatre pratiques (Poto propose de commencer par la 4).
+1. **Bonnes pratiques, suite** : des quatre pratiques, la 3 (peu chargé en permanence) et
+   la 4 (le contrôle plutôt que la consigne) sont de fait adoptées par les garde-fous.
+   Restent à valider ou discuter : la 1 (le banal plutôt que l'original) et la 2
+   (trouvable sans lire).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
