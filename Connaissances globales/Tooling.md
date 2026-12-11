@@ -20,9 +20,12 @@ contient pas. Mainteneur : Poto.
 | sources de l'outillage (scripts, services, patch, plugin, réglages des profils, versions) | `~/projects/tooling`, repo git privé sans distant |
 | ce qui tourne | `~/tools/` (liens vers le repo, binaires et modèles construits), `~/.config/systemd/user/` |
 | secrets | le `.env` de chaque profil, jamais dans le repo |
-| outils propres à un projet | dans le projet (ex. `film` dans `host/` du repo YouTube) |
+| outils propres à un projet | `<projet>/tools/` (exception : le repo YouTube actuel garde `host/`) |
 
 Point d'entrée : `~/projects/tooling/README.md`.
+
+**Convention :** tout nouveau projet range ses outils internes dans `tools/` à sa racine.
+`~/tools` reste celui de la machine ; le `tools/` d'un projet se lit depuis le projet.
 
 ## Gérer en développeur
 
