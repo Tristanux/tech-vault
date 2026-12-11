@@ -403,8 +403,22 @@ s'appuie sur ce qui est déjà décidé.
     ne pas marteler les services :
     `/home/tle/.hermes/profiles/poto/cache/research/agents-pratiques/` (un sous-dossier
     par thème, avec un `index.md`). C'est un cache, donc temporaire par nature.
-  - Résultats pas encore reçus. Poto vérifiera que les citations figurent bien dans les
-    pages gardées avant de les présenter.
+  - **Résultats reçus et relus (2026-12-11)**, rangés dans
+    [[Connaissances globales/Pratiques agents, confrontation aux sources|Pratiques agents, confrontation aux sources]].
+    Vérifié par Poto : les 84 citations figurent dans les pages gardées, et celles de la
+    doc Hermes figurent aussi dans la doc du dépôt officiel local. Les verdicts restent
+    une lecture ; les sources penchent côté Anthropic.
+  - En bref : rien n'est contredit. Mon retour d'expérience sur le coût du relais est
+    confirmé par des mesures publiées. Quatre points à discuter : découper par contexte
+    et non par type de travail ; beaucoup d'outils dans une session a un coût ; une fiche
+    de poste serait un skill plutôt qu'un fichier toujours lu ; l'approbation à l'aveugle
+    menace « l'agent prépare, j'appuie » appliqué partout.
+  - **Réserve levée** : un sous-agent Hermes reçoit automatiquement les fichiers de
+    règles du projet (`.hermes.md`, `AGENTS.md`), pas le `SOUL.md`. La demande n'a donc
+    pas à les répéter.
+  - Pour le mur : les profils Hermes ne sont pas une frontière de sécurité ; le backend
+    Docker est une alternative au compte Unix séparé (terminal, fichiers et code passent
+    dans le conteneur) ; l'app desktop sait se connecter à un backend ailleurs.
 
 ### Le rôle de développeur (en cours)
 - Mon constat : il me manque un rôle, le **développeur du projet**, celui qui fabrique le
@@ -431,8 +445,7 @@ s'appuie sur ce qui est déjà décidé.
    sessions de production proposent (recommandé par Poto, c'est ce que fait déjà
    YouTube), ou les sessions de production corrigent elles-mêmes les petites choses ?
    La page de doc sera à compléter une fois tranché.
-   **Recherche externe** : en attente des résultats, à présenter puis à confronter à nos
-   décisions.
+   **Recherche externe** : résultats reçus ; quatre points à discuter (voir plus haut).
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
