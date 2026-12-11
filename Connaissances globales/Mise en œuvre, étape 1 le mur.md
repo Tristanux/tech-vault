@@ -221,8 +221,11 @@ de moi.
   Incident : la première copie de sauvegarde a affiché la clé de signature de
   l'interface ; rapport effacé, clé régénérée, `profiles-snapshot` masque désormais ces
   valeurs (`tooling` dcc1b81) ; première copie de Poto committée (032b384).
-- Ensuite : ma validation, puis étape 7 (proposer à part le retrait de l'ancienne
-  installation et le passage des autres projets).
+- **Validation différée, par choix** : je travaille d'abord avec le nouveau Poto ; quand
+  j'ai confiance, c'est lui qui mène l'étape 7 (retrait de l'ancienne installation, avec la
+  liste ci-dessous, puis passage des autres projets). Tout ce qui touche à `/home/tle`
+  (anciennes voix, `~/.hermes`, seconde copie des données brutes) est hors de sa portée :
+  il prépare un script, je le lance sous mon compte.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
