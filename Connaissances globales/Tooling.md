@@ -32,6 +32,12 @@ possède pas.
   reconstruction dans `/home/agents/old-hermes-secrets`.
 - L'ancienne installation (sous `tle`) est supprimée ; ses données brutes, sans secrets,
   sont dans `/home/agents/archive/`.
+- Je vois et modifie la home des agents depuis la mienne : `~/agents`, un miroir `bindfs`
+  (ligne dans `/etc/fstab`). Ce que j'y crée appartient à `agents` ; le mur ne s'ouvre que
+  dans ce sens.
+- Porte extérieure : le bot Discord « Socrate », en messages privés, limité à mon
+  identifiant et aux outils web, images et questions (`platform_toolsets.discord`), sans
+  accès à la machine. Marche tant que le PC est allumé.
 
 ## Ce que c'est
 

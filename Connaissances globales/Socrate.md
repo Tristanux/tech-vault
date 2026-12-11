@@ -29,3 +29,6 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 - Approbation des commandes : `smart`.
 - Les questions à choix attendent ma réponse sans limite de temps
   (`agent.clarify_timeout: 0`) ; écrire un message à la place l'annule.
+- Pendant qu'il travaille, Entrée glisse mon message sans l'interrompre
+  (`display.busy_input_mode: steer`). Bouton OK et Ctrl+Alt+O : plugin `quick-ok`.
+- Avatar : le robot jouet (`~/media/socrate/`, CC0).
