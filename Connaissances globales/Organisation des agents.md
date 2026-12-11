@@ -46,7 +46,7 @@ signalé.
 
 | Étage | Contient | Qui écrit |
 |---|---|---|
-| 1. Moi | Qui je suis, comment me parler : `/home/workshop/AGENTS.md`, la source de vérité (en anglais, lue par les agents) | Moi et Socrate |
+| 1. Moi | Qui je suis, comment me parler : [[Connaissances globales/Working with me|Working with me]], la source de vérité (en anglais) ; les agents en lisent une copie, `/home/workshop/AGENTS.md` | Moi et Socrate |
 | 2. Le métier | Une fiche de poste par domaine, sous forme de skill. Vides pour l'instant | Moi et Socrate ; les équipiers proposent |
 | 3. Le projet | Un socle commun court, puis ce que chaque manteau charge à la demande | Le développeur ; l'opérateur remonte |
 
@@ -56,7 +56,7 @@ signalé.
 - Fermé par défaut ; on ouvre à chacun ce dont il a besoin.
 - Tenu par le système (comptes, droits), pas par des consignes.
 - Dans le mur, l'agent agit seul ; ce qui demande mon accord est la règle 3 de
-  `/home/workshop/AGENTS.md`.
+  [[Connaissances globales/Working with me|Working with me]].
 
 ## Les principes
 

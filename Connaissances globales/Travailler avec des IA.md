@@ -15,7 +15,7 @@ schéma n'est pas construit ; YouTube est en pause jusqu'à sa reconstruction. D
 [[Archives/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
 
 **Pour reprendre la discussion avec un autre agent** : comment me parler est dans
-`/home/workshop/AGENTS.md`. Les projets (`~/projects`) sont des exemples.
+[[Connaissances globales/Working with me|Working with me]]. Les projets (`~/projects`) sont des exemples.
 
 ## Priorité absolue : ne pas refaire un empilement
 
@@ -94,10 +94,10 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   qu'une consigne).
 - Une fiche de poste est un skill chargé à la demande. Elles restent vides tant qu'aucune
   règle n'est mûre.
-- **L'étage « Moi » est écrit** (2026-12-11) : `/home/workshop/AGENTS.md`, six règles
+- **L'étage « Moi » est écrit** (2026-12-11) : [[Connaissances globales/Working with me|Working with me]], six règles
   tirées de cinq jours de traces (analyse et preuves : `~/analysis/output/`), passées une
   à une contre ces notes. C'est la source de vérité ; les notes y renvoient au lieu de la
-  répéter.
+  répéter, et ce qu'un agent charge (`/home/workshop/AGENTS.md`) en est une copie.
 - Dans un projet : un socle commun court lu par tous (ce qu'est le projet, où sont les
   choses, comment remonter un problème), puis chaque manteau charge ce que sa tâche
   réclame. Le développeur lit les procédures de l'opérateur comme des fichiers à

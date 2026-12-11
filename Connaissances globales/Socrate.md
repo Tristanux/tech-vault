@@ -41,7 +41,7 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 Pas de retouche en cours de conversation : Socrate note ses propositions ici, on les passe
 en revue ensemble de temps en temps. Une retouche laisse le prompt aussi court ou plus court.
 
-La page commune à tous les agents (`/home/workshop/AGENTS.md`) passe avant : le prompt ne
+La page commune à tous les agents ([[Connaissances globales/Working with me|Working with me]]) passe avant : le prompt ne
 garde que ce qui est propre à Socrate. Revu le 2026-12-11 : « Court et haut niveau »,
 « Vérifie ce que tu affirmes » et « Garde ce qui dure » retirés, couverts par la page.
 
