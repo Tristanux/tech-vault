@@ -124,4 +124,13 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 ## Suivi du chantier
 
 L'agent tient ici, en place, l'état du chantier : en cours, ensuite, bloqué ou en attente
-de moi. Vide pour l'instant.
+de moi.
+
+- **Étape 0 faite (2026-12-11), en attente de moi** : compte rendu rendu dans la session
+  de Poto. Décisions attendues : disposition des dossiers, services de voix, autres
+  disques ouverts (`/mnt/windows`, `/mnt/winapps`, `/mnt/fedora2`), mot de passe de
+  l'interface Syncthing, mode d'approbation.
+- **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
+  sous le nouveau compte.
+- Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
+  des skills 3,3 Ko ; schémas d'outils 32,8 Ko (19 outils).
