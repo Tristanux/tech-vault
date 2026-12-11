@@ -235,15 +235,29 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
     dans une fiche que si elle revient.
   - Validé par moi.
 - **Voir le coût** (en cours). On a dit plusieurs fois « on surveillera le coût » sans dire
-  avec quoi. Constat de Poto : la donnée existe déjà, Hermes enregistre pour chaque
-  session le nombre d'appels, les tokens, la durée et un coût estimé, et relie les
-  sous-agents à la session qui les a lancés. Exemple relevé le 2026-12-11 : cette
-  discussion, environ 181 minutes, 233 appels, coût estimé 21 dollars ; les trois
-  sous-agents de recherche, environ 3 à 4 centimes chacun. C'est une estimation d'après
-  une grille de prix, pas une facture.
-  Proposition : rien à construire, une ligne dans le compte rendu de fin de chantier
-  (durée mesurée, coût estimé avec les sous-agents, nombre de fois où j'ai dû
-  intervenir), et on compare des ordres de grandeur entre chantiers du même genre.
+  avec quoi.
+  - Mon cadrage : je suis sur abonnements, donc je surveille ma consommation, pas des
+    euros. Ce qui compte, c'est de maîtriser ce qui se répète : quand je monte un
+    workflow (créer une vidéo), savoir si je peux en faire une par semaine ou deux par
+    jour, et où gagner du temps. Je ne veux pas mesurer en permanence ni faire remonter
+    le coût à chaque job ; plutôt un mode de suivi que j'active quand je teste, léger le
+    reste du temps.
+  - Constat de Poto : il faut séparer enregistrer et rapporter. **L'enregistrement est
+    déjà fait par Hermes, pour chaque session, sans coûter un token à l'agent** (c'est le
+    logiciel qui compte, pas le modèle) : appels, tokens, durée, coût estimé, lien entre
+    une session et ses sous-agents, et l'heure et l'outil de chaque message. Exemple du
+    2026-12-11 : cette discussion, environ 181 minutes, 233 appels, coût estimé 21
+    dollars ; les trois sous-agents de recherche, 3 à 4 centimes chacun (estimation
+    d'après une grille de prix, pas une facture).
+  - Ce qui coûterait, c'est de demander à l'agent de suivre et de rapporter lui-même le
+    détail pendant le travail. Poto retire donc sa proposition d'une ligne de coût dans
+    chaque compte rendu.
+  - Proposition révisée : **on n'instrumente pas le travail, on analyse ses traces après
+    coup, à la demande.** Quand je règle un workflow, je demande l'analyse d'un run :
+    durée totale, répartition par phase, mes interventions, consommation par modèle, et
+    la projection (combien par semaine). À vérifier sur un premier cas réel : que les
+    traces suffisent à retrouver les phases. Si un outil doit mesurer quelque chose,
+    c'est l'outil qui le note, pas l'agent.
 
 Peut attendre :
 - La dépendance à Hermes : tout le schéma s'appuie sur ses mécanismes ; que reste-t-il si
