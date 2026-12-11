@@ -406,8 +406,32 @@ s'appuie sur ce qui est déjà décidé.
   - Résultats pas encore reçus. Poto vérifiera que les citations figurent bien dans les
     pages gardées avant de les présenter.
 
+### Le rôle de développeur (en cours)
+- Mon constat : il me manque un rôle, le **développeur du projet**, celui qui fabrique le
+  projet. C'est l'équivalent de l'architecte sur YouTube (mal nommé : je l'avais démarré
+  pour parler architecture). Je me demande s'il doit vivre au niveau du projet, avec ses
+  spécificités. C'est important.
+- Lecture de Poto :
+  - La distinction est **fabriquer le projet / faire tourner le projet**. Sur YouTube :
+    l'architecte change la façon dont les vidéos sont faites (règles, rôles, prompts,
+    skills, outillage), le Producer fait des vidéos.
+  - Ce n'est pas un niveau de plus : c'est une session de chantier avec une autre fiche
+    de poste. Il vit au niveau du projet (il connaît son code et ses outils) et hérite de
+    la fiche « développeur » de l'étage métier, celle que j'imaginais au début.
+  - Ce qui justifie un rôle distinct, ce sont les **droits** : le développeur peut
+    modifier la machine du projet (règles, prompts, outils), les sessions de production
+    l'utilisent et proposent. C'est l'anti-dérive au niveau du projet, et la réponse à
+    « qui écrit les règles du projet ». L'existant YouTube le fait déjà (pre-commit qui
+    réserve des fichiers à l'architecte, rapports pour lui demander un changement).
+  - Un projet purement logiciel n'a que ce rôle ; « produire » n'existe que si le projet
+    est une machine qui sort des choses à répétition.
+
 ## Questions ouvertes
-1. **Recherche externe** : en attente des résultats, à présenter puis à confronter à nos
+1. **En cours : le développeur.** Seul le développeur modifie la machine du projet et les
+   sessions de production proposent (recommandé par Poto, c'est ce que fait déjà
+   YouTube), ou les sessions de production corrigent elles-mêmes les petites choses ?
+   La page de doc sera à compléter une fois tranché.
+   **Recherche externe** : en attente des résultats, à présenter puis à confronter à nos
    décisions.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
