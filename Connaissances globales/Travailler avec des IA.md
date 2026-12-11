@@ -216,24 +216,31 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     rendu d'un exécutant est une déclaration, pas un fait : **le gestionnaire revérifie
     ce qui porte le résultat** et signale le reste comme non vérifié. Si c'est trop lent,
     on changera.
-  - **3. L'état** (en cours). Proposition de Poto : un fichier par projet, tenu par le
-    gestionnaire seul, réécrit en place, qui tient sur un écran : **en cours**,
-    **ensuite**, **bloqué ou en attente de moi**. Pas d'historique (c'est le rôle de git
-    et du journal des décisions). Le gestionnaire le lit en début de session, puisqu'il
-    repart de zéro.
+  - **3. L'état** (décidé). Un fichier par projet, tenu par le gestionnaire seul, réécrit
+    en place, qui tient sur un écran : **en cours**, **ensuite**, **bloqué ou en attente
+    de moi**. Pas d'historique (c'est le rôle de git et du journal des décisions). Le
+    gestionnaire le lit en début de session, puisqu'il repart de zéro. **Un seul fichier
+    pour les deux usages** : mémoire du gestionnaire et tableau de bord pour moi ; le
+    « comment ça marche » s'explique à la demande. Si une doc dédiée devient nécessaire,
+    on l'extraira à ce moment-là.
+  - **4. La décision** (en cours). Proposition de Poto : garder ce qui existe déjà sur
+    YouTube, un journal par projet où l'on ne fait qu'ajouter, cinq lignes au plus par
+    entrée (titre, problème, retenu, pourquoi), écrit par le gestionnaire seul. Critère
+    d'entrée : un choix qu'un agent arrivant sans mémoire serait tenté de rouvrir ou de
+    défaire.
 
 ## Questions ouvertes
-1. **En cours : le cadre « état ».** Ce fichier sert-il à la fois de mémoire au
-   gestionnaire et de tableau de bord pour moi (recommandé par Poto : une seule source,
-   ce qui répondrait aussi à « comment je suis un projet »), ou deux documents séparés ?
-   Restent ensuite : décision, un seul écrivain ; puis les quatre pratiques (Poto
-   propose de commencer par la 4).
+1. **En cours : le cadre « décision ».** Le journal contient-il aussi les choix que le
+   gestionnaire a faits seul, signalés comme tels (recommandé par Poto : c'est ma fenêtre
+   à bas coût sur ce qui se décide sans moi), ou seulement mes décisions ?
+   Restent ensuite : un seul écrivain ; puis les quatre pratiques (Poto propose de
+   commencer par la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
 4. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
    retire).
-5. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
-   entretenue, ou une page courte entretenue + le reste à la demande ?
+5. Réglé : le « comment ça marche » pour moi passe par le fichier d'état du projet et des
+   explications à la demande (voir le cadre « état »).
 6. Plus tard : comment vérifier sans y passer mes journées.
