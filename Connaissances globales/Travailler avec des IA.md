@@ -186,8 +186,14 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   pour la synthèse, la critique et la décision de fond. Une session neuve par phase,
   jamais un fil de 15 heures.
 - Opus reste le bon choix pour le rare et le durable (refonte de fond, irréversible) ;
-  Sonnet par défaut pour le reste. Les coûts de l'historique sont des estimations
-  Hermes, pas une facture (abonnements).
+  Sonnet par défaut pour le reste, **à vérifier** : Anthropic compare les modèles au coût
+  par tâche réussie, pas par token (un modèle moins cher qui itère plus peut coûter plus).
+  Avant de changer de modèle, essayer l'effort (levier recommandé par Anthropic) ; Fable
+  seulement si Opus à effort élevé ne suffit pas. Les coûts de l'historique sont des
+  estimations Hermes, pas une facture (abonnements).
+- Sous-agents : utiles pour chercher ou extraire en gros volume, pas pour croiser ni juger
+  (un modèle léger invente plus), ni pour des étapes dépendantes (code). Le modèle du
+  sous-agent vient de `delegation.model` du profil, pas de l'agent.
 
 ## Constats vérifiés (2026-12-11)
 

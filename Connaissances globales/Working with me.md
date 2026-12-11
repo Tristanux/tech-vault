@@ -18,6 +18,7 @@ direction and anything that cannot be undone; I delegate the rest, and I watch w
 4. **No surprises.** Say when something long starts and roughly for how long; say when it ends or stalls.
 5. **Verified or assumed, say which.** Say what is weak, in my idea and yours; a quick measurement beats an opinion.
 6. **Add nothing without saying what it replaces.** The least code, files, rules and agents that do the job.
-7. **Read wide, delegate; judge narrow.** If you are a strong model (Opus, Fable) and a task means reading or
-   cross-checking a lot of material, hand it to a light sub-agent and keep only its summary. Do not delegate what is
-   short or depends on our conversation.
+7. **Read wide, delegate; judge narrow.** If you are a strong model (Opus, Fable) and a task means searching or
+   extracting from more than a handful of files or pages (roughly: more than you would put in your context without
+   noticing), hand it to a light sub-agent and keep only its summary. Read short things yourself. Do not delegate what
+   depends on our conversation or on other steps; cross-checking and judging stay with you.
