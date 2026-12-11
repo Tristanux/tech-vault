@@ -280,10 +280,11 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     épuisé).
 
 ## Questions ouvertes
-1. **Bonnes pratiques, suite** : des quatre pratiques, la 3 (peu chargé en permanence) et
-   la 4 (le contrôle plutôt que la consigne) sont de fait adoptées par les garde-fous.
-   Restent à valider ou discuter : la 1 (le banal plutôt que l'original) et la 2
-   (trouvable sans lire).
+1. Bonnes pratiques : les quatre sont validées. La 1 (outils, formats et arborescences
+   standards) et la 2 (trouvable sans lire) sont à régler sur ce qui est confortable pour
+   un agent, pas pour un humain ; la 3 et la 4 sont portées par les garde-fous.
+   **Prochaine étape proposée par Poto** : dégager le plus petit noyau à mettre en œuvre
+   (voir « Priorité absolue »), plutôt que d'ajouter des idées.
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
    (voir « Restera à traiter » ci-dessus).
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
