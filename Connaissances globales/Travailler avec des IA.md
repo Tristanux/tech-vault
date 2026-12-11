@@ -348,12 +348,32 @@ s'appuie sur ce qui est déjà décidé.
   - Conséquence : le schéma aurait un niveau intermédiaire, gestionnaire → session de
     chantier (longue, observable) → exécutants jetables. L'existant pratique déjà « le
     gestionnaire tient le fil et fait faire ».
+- **Mon retour d'expérience YouTube, qui corrige ce qui précède** : après beaucoup
+  d'analyses, d'essais et d'erreurs, il est souvent bien plus intéressant de laisser la
+  session de chantier tenir beaucoup d'outils et faire beaucoup elle-même ; une session
+  de gestionnaire au-dessus, ce sont des tokens gâchés qui n'apportent pas grand-chose ;
+  la plupart du temps il vaut mieux s'adresser directement au Producer. Je veux une
+  structure claire, propre et efficace, en pensant performances et coûts.
+- Réponse de Poto : oui, trop d'indirection coûte réellement, et c'est à penser tout de
+  suite parce que c'est structurel. Mon expérience mesurée prime sur son raisonnement
+  (il n'a pas vu mes mesures). Mécanisme : chaque relais relit et résume (tokens payés
+  deux fois), ajoute de l'attente, perd de l'information, et l'agent du dessus, sans les
+  mains dans le travail, juge moins bien. Un niveau ne se justifie que par un contexte
+  distinct, des droits différents ou du parallélisme ; un gestionnaire qui relaie n'en
+  apporte aucun.
+- Schéma révisé proposé : **moi → la session de chantier, qui fait l'essentiel → des
+  jetables quand ça paie**. Le « gestionnaire de projet » n'est plus un agent posé
+  au-dessus : c'est un rôle (fiche de poste + règles du projet + fichier d'état) que
+  chaque session de chantier incarne. La continuité vient des fichiers, pas d'un agent.
+  Ce qu'on perd sans gestionnaire au-dessus : l'arbitrage entre chantiers en parallèle et
+  un point d'entrée unique ; à n'ajouter que le jour où ça manque.
 
 ## Questions ouvertes
-1. **En cours : le gestionnaire de projet.** Le niveau intermédiaire « session de
-   chantier » : seulement quand un chantier est long et a besoin de son propre contexte,
-   sinon le gestionnaire lance directement des jetables (recommandé par Poto), ou
-   systématique pour tout travail ? La page de doc sera à corriger une fois tranché.
+1. **En cours : le gestionnaire de projet.** Deux niveaux, moi → session de chantier →
+   jetables, sans gestionnaire au-dessus tant que rien ne tourne en parallèle
+   (recommandé par Poto, d'après mon retour d'expérience), ou un gestionnaire léger
+   au-dessus comme point d'entrée et de coordination ? La page de doc sera à corriger
+   une fois tranché.
    Vérifier : plus rien d'ouvert sur les principes.
    **À raffiner plus tard, mis de côté : l'exécutant « jetable » est une notion
    imparfaite.** Parfois il faut une session qui dure et qu'on peut observer : par
