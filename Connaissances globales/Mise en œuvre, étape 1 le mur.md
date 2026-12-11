@@ -195,8 +195,9 @@ de moi.
   sur le même commit, testé le 2026-12-08). `voice-check` vert sous `agents` (Kokoro
   synthétise, whisper transcrit l'échantillon en 4,3 s, gateway sur `hermes-stt`) ;
   `versions-check` OK hors Kdenlive (absent sous `agents`, normal : il viendra avec
-  YouTube). Outillage corrigé au passage (`tooling` a01f49a, fe03e49, 7204217). Reste :
-  l'essai réel dictée + réponse parlée dans le navigateur.
+  YouTube). Outillage corrigé au passage (`tooling` a01f49a, fe03e49, 7204217). Réponse
+  parlée constatée par moi dans le navigateur après `tts.openai.api_key local` (le
+  fournisseur exige une clé, les serveurs locaux n'en vérifient aucune).
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
