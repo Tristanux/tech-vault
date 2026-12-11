@@ -533,12 +533,14 @@ s'appuie sur ce qui est déjà décidé.
   déjà *teammate* pour les membres d'une équipe d'agents, sens proche), *crew member*
   (deux mots, fait penser à l'outil CrewAI), *team member* (plus plat). Pour « manteau »,
   l'anglais a une expression toute faite : **hat** (*to wear the developer hat*).
+- **Décidé : en anglais, *teammate* et *hat*** (*developer hat*, *operator hat*). Page de
+  doc mise à jour.
 
 ## Questions ouvertes
-1. **En cours : les noms anglais.** *Teammate* pour équipier et *hat* pour manteau
-   (recommandé par Poto), ou autre chose ?
-   **Recherche externe**, points restants : découper par contexte ; le coût de beaucoup
-   d'outils.
+1. **Recherche externe, point suivant : découper par contexte, pas par type de travail.**
+   Critère proposé par Poto pour lancer un exécutant jetable : le travail est séparable
+   et son détail n'a pas besoin de revenir, seul le résultat compte ; jamais « parce que
+   c'est un autre métier ». À valider. Puis : le coût de beaucoup d'outils.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.

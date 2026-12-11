@@ -30,7 +30,8 @@ flowchart TD
   tourner la machine ; s'il bute sur un problème, il le remonte et ne touche pas au
   fonctionnement du projet en cours de route (un petit contrôle le vérifie). Un manteau
   est une fiche de poste chargée à la demande, pas une identité ; les droits sur le
-  projet sont les mêmes.
+  projet sont les mêmes. En anglais, pour les consignes des agents : *teammate*,
+  *developer hat*, *operator hat*.
 - Le **coordinateur** n'est pas au-dessus, il est devant : un point d'entrée unique et de
   quoi mener plusieurs chantiers en parallèle. Rien d'essentiel ne vit dans son seul
   contexte ; si on le retire, rien ne casse. Son coût est à surveiller.
