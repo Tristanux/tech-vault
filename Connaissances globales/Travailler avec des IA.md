@@ -14,9 +14,8 @@ schéma n'est pas construit ; YouTube est en pause jusqu'à sa reconstruction. D
 [[Connaissances globales/Tooling|Tooling]] ; déroulé :
 [[Archives/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
 
-**Pour reprendre la discussion avec un autre agent** : réponses courtes, informelles, en
-français ; pas de récapitulatif point par point ; le détail seulement sur demande ; une
-question à la fois, sous forme d'options. Les projets (`~/projects`) sont des exemples.
+**Pour reprendre la discussion avec un autre agent** : comment me parler est dans
+`/home/workshop/AGENTS.md`. Les projets (`~/projects`) sont des exemples.
 
 ## Priorité absolue : ne pas refaire un empilement
 
@@ -95,6 +94,10 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   qu'une consigne).
 - Une fiche de poste est un skill chargé à la demande. Elles restent vides tant qu'aucune
   règle n'est mûre.
+- **L'étage « Moi » est écrit** (2026-12-11) : `/home/workshop/AGENTS.md`, six règles
+  tirées de cinq jours de traces (analyse et preuves : `~/analysis/output/`), passées une
+  à une contre ces notes. C'est la source de vérité ; les notes y renvoient au lieu de la
+  répéter.
 - Dans un projet : un socle commun court lu par tous (ce qu'est le projet, où sont les
   choses, comment remonter un problème), puis chaque manteau charge ce que sa tâche
   réclame. Le développeur lit les procédures de l'opérateur comme des fichiers à
@@ -122,7 +125,8 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
 ### Ce qui circule entre agents
 - **La demande** : le but, à quoi on voit que c'est fini, les limites. Je dicte librement,
   l'agent la met en forme et démarre tout de suite en affichant sa lecture en une ligne ;
-  il n'attend mon feu vert que pour le long ou l'irréversible. Elle ne répète pas ce qui
+  il n'attend mon feu vert que pour l'irréversible (un travail long s'annonce, voir la
+  règle 4 de la page commune). Elle ne répète pas ce qui
   est constant.
 - **Avant d'engager un travail long, on lève ce qui coûterait cher à refaire** : par une
   question si ça se dit, par un échantillon montré tôt si ça se voit (ce qui relève du
@@ -193,6 +197,13 @@ minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centi
 ## À vérifier à la mise en œuvre
 
 Encore ouvert :
+- Comment l'étage « Moi » atteint les sessions de projet : Hermes ne lit un `AGENTS.md`
+  que du dossier de travail jusqu'à la racine de son dépôt git (vérifié dans le code), donc
+  `/home/workshop/AGENTS.md` n'atteint pas un projet ; un lien symbolique est refusé.
+  Socrate le charge par son dossier de travail. À régler à la reconstruction de YouTube,
+  dont l'`AGENTS.md` répète aujourd'hui l'étage « Moi » (sections *The human* et
+  *Replying*) ; celui de CharSheets le contredit (expliquer avant d'agir, attendre mon
+  accord sur les choix).
 - Comment l'interface choisit toolsets et skills au démarrage d'une session (supposé : les
   réglages `cli`, non vérifié).
 - Les traces de Hermes suffisent-elles à retrouver les phases d'un workflow.

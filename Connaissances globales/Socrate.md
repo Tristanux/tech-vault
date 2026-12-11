@@ -27,6 +27,9 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 - Modèles : `claude-sonnet-5-5` par défaut ; exécutants délégués sur `claude-haiku-5-5`
   (`delegation.model`), constaté sur un exécutant de test le 2026-12-11.
 - Approbation des commandes : `smart`.
+- Dossier de travail `/home/workshop` (`terminal.cwd`) : c'est ce qui charge la page commune
+  `/home/workshop/AGENTS.md` (Hermes ne lit un `AGENTS.md` que dans le dossier de travail
+  ou son dépôt git).
 - Les questions à choix attendent ma réponse sans limite de temps
   (`agent.clarify_timeout: 0`) ; écrire un message à la place l'annule.
 - Pendant qu'il travaille, Entrée glisse mon message sans l'interrompre
@@ -37,5 +40,9 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 
 Pas de retouche en cours de conversation : Socrate note ses propositions ici, on les passe
 en revue ensemble de temps en temps. Une retouche laisse le prompt aussi court ou plus court.
+
+La page commune à tous les agents (`/home/workshop/AGENTS.md`) passe avant : le prompt ne
+garde que ce qui est propre à Socrate. Revu le 2026-12-11 : « Court et haut niveau »,
+« Vérifie ce que tu affirmes » et « Garde ce qui dure » retirés, couverts par la page.
 
 À revoir : (rien)
