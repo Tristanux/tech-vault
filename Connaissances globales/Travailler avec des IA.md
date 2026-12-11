@@ -394,12 +394,21 @@ s'appuie sur ce qui est déjà décidé.
   marketing, seules comptent les sources de première main (retours d'équipes qui ont
   fait tourner des systèmes d'agents, doc Hermes) ; et mes propres mesures sur YouTube
   valent plus que n'importe quel article pour mon cas.
+- **Recherche externe lancée (2026-12-11), en arrière-plan** : trois exécutants en
+  parallèle confrontent nos décisions à des sources de première main, par thème
+  (A architecture et orchestration, B contexte, règles et mémoire, C sécurité et accès,
+  plus cinq questions factuelles sur Hermes). Ils rendent pour chaque décision un verdict
+  avec citation exacte, et les oublis.
+  - Les pages récupérées sont gardées sur disque, une seule récupération par page, pour
+    ne pas marteler les services :
+    `/home/tle/.hermes/profiles/poto/cache/research/agents-pratiques/` (un sous-dossier
+    par thème, avec un `index.md`). C'est un cache, donc temporaire par nature.
+  - Résultats pas encore reçus. Poto vérifiera que les citations figurent bien dans les
+    pages gardées avant de les présenter.
 
 ## Questions ouvertes
-1. **Recherche externe** : lancer une recherche bornée qui confronte nos décisions à des
-   sources de première main et ne rend que confirmations, contradictions et oublis, avec
-   les liens (recommandé par Poto, maintenant et en arrière-plan), plus tard, ou pas du
-   tout ?
+1. **Recherche externe** : en attente des résultats, à présenter puis à confronter à nos
+   décisions.
    **Coordinateur et sessions de chantier, suite** : même question que pour l'état, pour
    les règles du projet et le journal des décisions (qui écrit).
    Vérifier : plus rien d'ouvert sur les principes.
