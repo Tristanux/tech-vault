@@ -52,10 +52,20 @@ corrige pas.
   on l'optimise pour que les agents comprennent vite et bien. L'humain a une petite doc à
   côté, entretenue par un agent, pour le général et le suivi.
 
+### Ce qui me coûte le plus : équiper
+- L'empilement de règles, où on ne comprend plus ce qui se passe.
+- Ma vraie inquiétude : la dérive. Comme je ne relis pas, les agents s'organisent presque
+  comme ils veulent ; est-ce qu'ils empilent des bêtises et se vissent peu à peu
+  eux-mêmes ? (Poto : oui, c'est le mécanisme attendu, une règle s'ajoute après chaque
+  incident et rien ne pousse à en retirer.)
+- **Direction retenue : repartir plus simple.** D'abord une hiérarchie de base des
+  agents ; ensuite seulement, les rendre plus efficaces.
+
 ## Questions ouvertes
-1. Laquelle des trois compétences me coûte le plus aujourd'hui : équiper (hypothèse de
-   Poto), vouloir clairement, ou juger ?
-2. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
+1. **En cours : la hiérarchie de base.** Première question : un seul interlocuteur par
+   projet (recommandé par Poto), ou plusieurs rôles permanents à qui je parle ?
+2. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
+   retire).
+3. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
    entretenue, ou une page courte entretenue + le reste à la demande ?
-3. Plus tard : comment vérifier sans y passer mes journées.
-4. Plus tard : un agent ou plusieurs, et selon quel critère on sépare.
+4. Plus tard : comment vérifier sans y passer mes journées.
