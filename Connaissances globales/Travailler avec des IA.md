@@ -139,12 +139,20 @@ l'`AGENTS.md` YouTube et dans le profil de Poto.
   dossier précis** le temps d'une tâche. Le mot de passe ne passe jamais par la
   conversation. À savoir : `sudo` traverse tout le mur (root lit ma home), donc le
   compte des agents n'a pas `sudo`.
+- **Décidé : « l'agent prépare, j'appuie » est la règle générale** pour tout ce qui
+  traverse le mur (système, ma home, publier, payer, envoyer), garantie par le fait que
+  l'agent n'a pas la clé. Principe : le plus sûr possible par conception ; on desserre si
+  c'est trop pénible. Mieux vaut retirer une restriction que d'en avoir oublié une.
+  Pour « supprimer », en local : sauvegardes et git plutôt qu'un accord (piste de Poto).
+
+**Sécurité, résumé de ce qui est décidé (rien n'est construit)** : un seul mur, moi d'un
+côté, tous les agents de l'autre, Poto compris ; fermé par défaut, on ouvre ce qui est
+nécessaire ; les limites sont tenues par le système, pas par des consignes ; ce qui
+traverse le mur passe par moi.
 
 ## Questions ouvertes
-1. **Sécurité, reste à discuter** : « l'agent prépare, j'appuie » devient-il la règle
-   générale pour tout ce qui traverse le mur (système, ma home, actes irréversibles vers
-   l'extérieur : l'agent n'a pas la clé), ou certains actes extérieurs se font sans moi ?
-   Pour « supprimer », en local : sauvegardes et git plutôt qu'un accord.
+1. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
+   (voir « Restera à traiter » ci-dessus).
 2. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
 3. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
