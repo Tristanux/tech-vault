@@ -207,7 +207,22 @@ de moi.
   machine » de l'installation légère) et `Tooling.md` ; `profiles-snapshot` copie aussi
   mémoire et skills, avec contrôle anti-secret ; `versions-check` traite Kdenlive comme
   optionnel par compte.
-- Ensuite : étape 6, vérification des cinq points depuis le nouveau Poto.
+- **Étape 6 faite (2026-12-11), en attente de ma validation.** Constaté :
+  1. depuis le nouveau Poto, `/home/tle`, le vault Perso et `sudo` refusés ;
+  2. `voice-check` tout vert (dernière dictée passée par whisper), réponse parlée constatée
+     par moi, `versions-check` « ALL PINNED » ;
+  3. Poto lit et écrit le dossier commun, vault et git compris ; écritures de mémoire et
+     de skills soumises à accord, relecture et entretien coupés ; prompt système 11 Ko ;
+  4. ancienne installation : même commit, seul le correctif micro, ses 7 profils, son
+     gateway et son interface (9119) tournent. Réserves : ses voix passent désormais par
+     les services d'`agents` (relance autonome : réactiver les unités de `tle`), et la
+     session de Poto du chantier a écrit dans les skills et la mémoire de son profil ;
+  5. README de `tooling` et `Tooling.md` à jour.
+  Incident : la première copie de sauvegarde a affiché la clé de signature de
+  l'interface ; rapport effacé, clé régénérée, `profiles-snapshot` masque désormais ces
+  valeurs (`tooling` dcc1b81) ; première copie de Poto committée (032b384).
+- Ensuite : ma validation, puis étape 7 (proposer à part le retrait de l'ancienne
+  installation et le passage des autres projets).
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
@@ -217,6 +232,8 @@ de moi.
 - Port 9129 : choisi seulement pour cohabiter avec l'ancien gateway (9119). Au retrait de
   l'ancienne installation, revenir à un seul port standard et mettre à jour
   `webapp.public_url` en même temps.
+- Retirer sous `agents` les `DESCRIPTION.md` de catégories vides laissés par le retrait
+  des skills fournis (`~/.hermes/skills/<catégorie>/`).
 - `/tmp` : rien à faire, vidé au redémarrage (archive constatée côté `agents` avant).
 - Seconde copie des données brutes à la bascule.
 - `tooling/profiles/` : `profiles-snapshot` ne se lance plus que sous `agents` (il copie
