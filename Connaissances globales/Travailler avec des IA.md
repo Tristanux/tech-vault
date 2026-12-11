@@ -195,10 +195,25 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
 ### Sujets laissés de côté, relevés à la clôture du 2026-12-11
 
 À traiter :
-- **Les agents qui s'écrivent eux-mêmes.** Hermes laisse un agent enregistrer de la mémoire
-  et créer ou modifier ses skills en cours de travail (Poto l'a fait deux fois pendant
-  cette discussion). Ça contredit « seuls moi et Poto écrivons dans le commun » et « rien
-  n'entre tant que son absence n'a pas fait mal ». Qui a le droit, et qui relit ?
+- **Les agents qui s'écrivent eux-mêmes : décidé, on applique la règle de la machine.**
+  La mémoire et les skills d'un projet font partie de sa machine : l'opérateur n'en écrit
+  pas et remonte ce qu'il apprend ; le développeur les écrit ; dans les étages communs,
+  seuls moi et Poto. Tout sous git, relu aux jalons. Ma raison : une tâche au long cours ne
+  doit pas dériver parce qu'elle s'est fabriqué une mémoire qui contredit les consignes
+  de départ. Ce n'est pas une question d'économie, les tailles sont raisonnables.
+  - Ma question : ce risque existe-t-il vraiment ? Réponse de Poto : oui, par deux voies.
+    **D'une session à l'autre** : l'agent bute, contourne, et note son contournement
+    comme une leçon ; la leçon, plus précise et plus récente qu'une règle générale, tend
+    à l'emporter, d'autant que Hermes demande à ses agents de suivre les skills qui
+    correspondent à la tâche. Hermes met lui-même ses agents en garde : une note de
+    mémoire écrite comme un ordre peut prendre le pas sur une demande ultérieure.
+    **Dans une même longue session** : pas besoin de skill, les consignes du début pèsent
+    moins à mesure que le contexte se remplit.
+  - Ce qui protège : l'opérateur n'écrit pas ; les règles de base sont dans le fichier
+    de règles du projet, relu à chaque session ; rangement aux jalons ; repartir des
+    fichiers plutôt que prolonger une session.
+  - À vérifier à la mise en œuvre : peut-on couper l'écriture de mémoire et de skills
+    pour une session donnée.
 - **Les sauvegardes.** « La réversibilité remplace une partie de la vérification » ne tient
   que si elles existent. Constaté : le vault tech, `tooling` et `youtube-channel` sont des
   dépôts git sans dépôt distant ; aucun outil ni minuterie de sauvegarde trouvé sur la
