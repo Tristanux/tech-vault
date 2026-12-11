@@ -61,9 +61,24 @@ corrige pas.
 - **Direction retenue : repartir plus simple.** D'abord une hiérarchie de base des
   agents ; ensuite seulement, les rendre plus efficaces.
 
+### Hiérarchie de base (en cours)
+- **Moi** : je décide.
+- **Poto**, à côté de moi, en co-créateur : réfléchir, gérer mon tooling et mon travail
+  au quotidien, de mon point de vue à moi. Pas dans un projet.
+- **Un gestionnaire par projet** : mon seul interlocuteur pour ce projet. Il a des
+  assistants en dessous, que je ne vois pas.
+- **À voir : des profils techniques génériques** (ex. « développeur ») communs à tous les
+  projets, qui portent les règles de conception et bonnes pratiques, et qu'un
+  gestionnaire déploie déjà formés.
+  - Poto : bonne idée sur le fond ; ce qui doit durer, c'est la fiche de poste (règles
+    partagées, chargées par un exécutant jetable), pas un agent permanent de plus. Et un
+    socle commun à tous les projets est l'endroit où la dérive coûte le plus cher : il
+    faut décider qui a le droit d'y écrire.
+
 ## Questions ouvertes
-1. **En cours : la hiérarchie de base.** Première question : un seul interlocuteur par
-   projet (recommandé par Poto), ou plusieurs rôles permanents à qui je parle ?
+1. **En cours : la hiérarchie de base.** Qui a le droit de modifier les règles communes
+   aux projets : moi/Poto seulement, les gestionnaires proposent (recommandé par Poto),
+   ou les gestionnaires les enrichissent librement ?
 2. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
    retire).
 3. Le « comment ça marche » pour moi : expliqué à la demande (recommandé par Poto), doc
