@@ -164,8 +164,22 @@ de moi.
   journaux, mémoire, skills, historiques git, sessions Claude Code YouTube ; sans
   secrets) dans `/home/agents/archive/hermes-2026-12-11`. Une seconde copie est à faire
   à la bascule.
-- Ensuite : étape 3, relier le navigateur au nouveau gateway (port 9129).
+- **Étape 3 faite (2026-12-11)** : gateway d'`agents` en service utilisateur, interface
+  sur `127.0.0.1:9129`, annoncée comme `http://agents.localhost:9129` avec identifiant
+  et mot de passe (connexion depuis Brave sous `tle` constatée par moi). Raison : sur une
+  adresse `127.0.0.1` seule, Hermes n'accepte que le lien à usage unique, et seulement
+  depuis un navigateur du même compte Unix ; un nom non-`127.0.0.1` active la page de
+  connexion. Cette disposition est définitive, pas transitoire.
+- Ensuite : étape 4, la voix.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
   des skills 3,3 Ko ; schémas d'outils 32,8 Ko (19 outils).
+
+### À boucler à la fin (étape 7)
+- Port 9129 : choisi seulement pour cohabiter avec l'ancien gateway (9119). Au retrait de
+  l'ancienne installation, revenir à un seul port standard et mettre à jour
+  `webapp.public_url` en même temps.
+- Supprimer `/tmp/poto-setup`, `/tmp/poto-report.txt` et `/tmp/hermes-archive` (après
+  confirmation de l'archive côté `agents`).
+- Seconde copie des données brutes à la bascule.
