@@ -130,10 +130,14 @@ l'`AGENTS.md` YouTube et dans le profil de Poto.
 - Restera à traiter quand on passera à l'acte : le trou `/mnt/storage` (vault Perso
   lisible par tous les comptes), la liste de ce qu'on ouvre à Poto et aux projets, la
   chaîne voix, et comment Hermes le permet concrètement.
+- **Décidé sur le principe : les actes irréversibles vers l'extérieur passent par mon
+  accord** (publier, payer, envoyer, supprimer).
 
 ## Questions ouvertes
-1. **Sécurité, reste à discuter** : les actes irréversibles vers l'extérieur (publier,
-   payer, envoyer, supprimer), comment mon accord est demandé sans me noyer.
+1. **Sécurité, reste à discuter** : comment cet accord est garanti. Piste de Poto, même
+   logique que le mur : l'agent n'a pas la clé (identifiants de publication, de paiement,
+   d'envoi), il prépare et j'appuie ; plutôt qu'un agent qui a la clé et la consigne de
+   demander. Pour « supprimer », en local : sauvegardes et git plutôt qu'un accord.
 2. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
 3. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
