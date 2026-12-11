@@ -134,8 +134,7 @@ qui n'a pas marché ; ce qui m'attend, avec les chemins à ouvrir.
 - Kokoro et Phonon passent sous `agents` (reconstruits depuis le lock) : mon compte ne
   garde que le navigateur.
 - Mode d'approbation du nouveau Poto : `smart`.
-- Interface Syncthing protégée par un mot de passe : décidé, mis par moi (pas encore
-  constaté le 2026-12-11).
+- Interface Syncthing protégée par un mot de passe (mis par moi, constaté le 2026-12-11).
 - J'ai fait moi-même une copie de `~/projects` et `~/docs` avant le déplacement.
 - Fermés aux autres comptes à l'étape 5, avec `/mnt/storage` : `/mnt/windows` et
   `/mnt/winapps` (options NTFS dans `/etc/fstab`), et `/mnt/fedora2` (bibliothèque Steam,
@@ -170,8 +169,16 @@ de moi.
   adresse `127.0.0.1` seule, Hermes n'accepte que le lien à usage unique, et seulement
   depuis un navigateur du même compte Unix ; un nom non-`127.0.0.1` active la page de
   connexion. Cette disposition est définitive, pas transitoire.
-- Ensuite : le dossier commun (avancé avant la voix, qui a besoin du dépôt `tooling`),
-  puis étape 4, la voix.
+- **Dossier commun fait (2026-12-11, avancé avant la voix qui a besoin de `tooling`)** :
+  groupe `workshop` (`tle`, `agents`), `/home/workshop` en `2770` avec ACL par défaut
+  du groupe, `projects`, `docs`, `media` déplacés, liens dans les deux homes. Constaté :
+  git fonctionne sur les trois dépôts et les copies de travail YouTube ; le gateway
+  d'`agents` a le groupe. Ma session `tle` ne l'aura qu'après reconnexion.
+- **Disques (étape 5, avancée avant le redémarrage)** : `/etc/fstab` (sauvegarde
+  `/etc/fstab.bak-20261211`) avec `uid=1000,gid=1000,umask=077` sur les trois NTFS,
+  racine de `/mnt/fedora2` à `tle` en `700`. Syncthing : « Ignore Permissions » sur le
+  dossier synchronisé avant, pour ne pas propager le changement de droits.
+- Ensuite : redémarrage, vérifications, puis étape 4, la voix.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
