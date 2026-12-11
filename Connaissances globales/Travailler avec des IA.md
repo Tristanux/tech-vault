@@ -228,11 +228,29 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
     entrée (titre, problème, retenu, pourquoi), écrit par le gestionnaire seul. Critère
     d'entrée : un choix qu'un agent arrivant sans mémoire serait tenté de rouvrir ou de
     défaire.
+    Mon objection : à suivre toutes les décisions, le journal grossit, la plupart
+    deviennent hors sujet et encombrent les agents ; ça se gère tout seul ou il faut une
+    maintenance de fond ? Réponse de Poto :
+    - Un journal ne coûte que s'il est lu en entier. Il doit être **consulté, pas
+      chargé** : l'agent y cherche avant de changer quelque chose. Grossir ne coûte alors
+      presque rien.
+    - Le vrai danger est l'entrée périmée qu'un agent trouve et suit. Parade au moment de
+      l'écriture, par le seul écrivain : une décision qui en remplace une autre le dit,
+      et l'ancienne est marquée remplacée.
+    - Le journal garde le pourquoi, pas les règles en vigueur : une décision à respecter
+      tous les jours devient un contrôle ou une règle au bon étage.
+    - Pas de nettoyage autonome en tâche de fond : un agent qui élague seul les décisions
+      est lui-même une source de dérive. Au plus, un ménage que le gestionnaire propose
+      et que je valide.
+    - Mécanisme général contre l'accumulation, pour ce qui est chargé en permanence
+      (règles, état) : **un budget de taille**, pour ajouter il faut retirer ou fusionner.
+      C'est la contre-pression qui manque aujourd'hui.
 
 ## Questions ouvertes
-1. **En cours : le cadre « décision ».** Le journal contient-il aussi les choix que le
-   gestionnaire a faits seul, signalés comme tels (recommandé par Poto : c'est ma fenêtre
-   à bas coût sur ce qui se décide sans moi), ou seulement mes décisions ?
+1. **En cours : le cadre « décision ».** Journal complet (mes décisions et celles du
+   gestionnaire), consulté et non chargé, remplacements marqués à l'écriture, sans tâche
+   de fond (recommandé par Poto) ; le même avec un ménage périodique proposé par le
+   gestionnaire et validé par moi ; ou journal réduit à mes seules décisions ?
    Restent ensuite : un seul écrivain ; puis les quatre pratiques (Poto propose de
    commencer par la 4).
 2. Sécurité : plus rien d'ouvert sur les principes. Le passage à l'acte reste à planifier
@@ -240,7 +258,7 @@ Réponse de Poto (raisonnement et pratique courante, rien de mesuré sur mes pro
 3. Parqué : le test qui dit à quel étage va une règle (accord de principe : le plus haut
    étage où elle est vraie pour tout ce qui est en dessous).
 4. Parqué : comment empêcher la dérive des règles (qui a le droit d'en ajouter, qui en
-   retire).
+   retire). Piste déjà posée : un budget de taille sur ce qui est chargé en permanence.
 5. Réglé : le « comment ça marche » pour moi passe par le fichier d'état du projet et des
    explications à la demande (voir le cadre « état »).
 6. Plus tard : comment vérifier sans y passer mes journées.
