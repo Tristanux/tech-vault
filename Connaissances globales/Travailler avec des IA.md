@@ -88,6 +88,9 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   arrière-plan et entretien automatique des skills coupés sur tous les profils. On les
   fait évoluer nous-mêmes, explicitement, en conversation, selon les besoins. Raison :
   sur 205 écritures de skills dans `poto`, 191 venaient de cette relecture (2026-12-11).
+  Reste l'agent qui écrit de lui-même en conversation, poussé par les consignes de
+  Hermes : chaque écriture attend mon accord (`write_approval`, un contrôle plutôt
+  qu'une consigne).
 - Une fiche de poste est un skill chargé à la demande. Elles restent vides tant qu'aucune
   règle n'est mûre.
 - Dans un projet : un socle commun court lu par tous (ce qu'est le projet, où sont les

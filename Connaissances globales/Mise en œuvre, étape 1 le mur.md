@@ -198,6 +198,11 @@ de moi.
   YouTube). Outillage corrigé au passage (`tooling` a01f49a, fe03e49, 7204217). Réponse
   parlée constatée par moi dans le navigateur après `tts.openai.api_key local` (le
   fournisseur exige une clé, les serveurs locaux n'en vérifient aucune).
+- **Skills et mémoire portés (2026-12-11)** : `thinking-partner-conversation` (15,2 → 2,1
+  Ko) et `machine-tooling-admin` (23,4 → 4,5 Ko) réécrits pour la nouvelle disposition,
+  mémoire réécrite (3,2 → 2,2 Ko), sans référence à un projet en particulier : la base
+  reste générique. Écritures de mémoire et de skills soumises à mon accord
+  (`memory.write_approval` et `skills.write_approval`), à revoir si l'interface déplaît.
 - **0 bis reportée par moi** : la sauvegarde se décide une fois l'organisation stable,
   sous le nouveau compte.
 - Mesure de départ (`hermes -p poto prompt-size`) : prompt système 14,4 Ko dont index
