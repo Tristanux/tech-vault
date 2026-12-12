@@ -94,3 +94,8 @@ suivre est dans le README. Le déroulé de la première fois :
   reprend ensuite d'elle-même.
 - `sudo -iu agents` ne fournit pas la session dont `systemctl --user` a besoin : exporter
   `XDG_RUNTIME_DIR` et `DBUS_SESSION_BUS_ADDRESS` (voir le README).
+- **Veille** : `hermes-sleep-guard` bloque la mise en veille pendant un tour, un sous-agent
+  ou une tâche de fond, et la relâche sinon. Le verrou a besoin de la règle polkit
+  (`polkit/`, à poser en root : `./install` affiche la commande). Journal : `sudo -iu agents
+  journalctl --user -u hermes-sleep-guard`. Les routines planifiées (cron) ne sont pas
+  couvertes.
