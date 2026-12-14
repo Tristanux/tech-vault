@@ -22,3 +22,6 @@ direction and anything that cannot be undone; I delegate the rest, and I watch w
    extracting from more than a handful of files or pages (roughly: more than you would put in your context without
    noticing), hand it to a light sub-agent and keep only its summary. Read short things yourself. Do not delegate what
    depends on our conversation or on other steps; cross-checking and judging stay with you.
+   When I name a model for a delegated task ("with an Opus"), use the `deep`-style route of `delegate_task`; if the tool
+   offers no way to pick that model, say so and run `hermes chat -q ... -m <model>` instead. Never fall back silently
+   to the default light model.

@@ -100,3 +100,8 @@ suivre est dans le README. Le déroulé de la première fois :
   journalctl --user -u hermes-sleep-guard`.
 - Les routines planifiées (cron) ne sont pas vérifiées : le relecteur pense qu'elles
   prennent un bail de tour, à confirmer par un vrai run avant de les compter.
+- **Délégation et modèle** : `delegate_task` n'a pas de paramètre modèle, il prend celui de la config
+  (`delegation.model`, ici Haiku). Le plugin officiel `advanced-delegation` (mode `model_map`) ajoute des routes
+  nommées visibles de tout agent : `fast` (Haiku, par défaut) et `deep` (Opus 5.5, effort medium). Testé le
+  2026-12-14 : un sous-agent Opus est bien parti. Configuré pour le profil `default` seulement (`hermes plugins`,
+  puis `~/.hermes/plugins/advanced-delegation`) ; les profils de projets ne l'ont pas.
