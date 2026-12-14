@@ -228,6 +228,15 @@ tokens d'entrée relus depuis le cache. Le plus gros coût fixe est la descripti
 par Hermes (grille de prix, pas une facture) : la discussion du 2026-12-11, environ 181
 minutes et 233 appels, 21 dollars ; chaque sous-agent de recherche, 3 à 4 centimes.
 
+## Taille de session et coût (mesuré 2026-12-14)
+
+Sur 105 sessions Claude de l'ancien Hermes (coûts estimés au prix catalogue, pas une facture) :
+- Chaque tour renvoie tout le contexte ; le cache le facture environ 10 %. Le coût d'un appel monte avec le contexte (Sonnet : +0,012 $ par 100k, Opus : +0,021 $).
+- Changer de session ou `/compress` se rentabilise en 3-5 tours au-dessus de ~60-100k, quel que soit le modèle (le rapport écriture/lecture du cache est le même). Avant ~50k, ça ne vaut pas le coup.
+- Cache mort (pause de plus d'une heure) : `/compress` coûte environ 4× plus (il relit tout plein tarif), la nouvelle session coûte pareil. Cache mort et gros contexte : nouvelle session.
+- Le modèle pèse plus que la taille : un appel Opus coûte environ 2,8× un appel Sonnet au même contexte.
+- Non mesuré : la qualité en fonction de la taille (le rapport Chroma « Context rot » montre une baisse progressive sur tous les modèles testés). Les paliers de la jauge (60k / 100k / 150k, `hermes-plugins/context-gauge`) sont donc fondés sur le coût seul.
+
 ## À vérifier à la mise en œuvre
 
 Encore ouvert :
