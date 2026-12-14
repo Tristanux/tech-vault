@@ -97,5 +97,6 @@ suivre est dans le README. Le déroulé de la première fois :
 - **Veille** : `hermes-sleep-guard` bloque la mise en veille pendant un tour, un sous-agent
   ou une tâche de fond, et la relâche sinon. Le verrou a besoin de la règle polkit
   (`polkit/`, à poser en root : `./install` affiche la commande). Journal : `sudo -iu agents
-  journalctl --user -u hermes-sleep-guard`. Les routines planifiées (cron) ne sont pas
-  couvertes.
+  journalctl --user -u hermes-sleep-guard`.
+- Les routines planifiées (cron) ne sont pas vérifiées : le relecteur pense qu'elles
+  prennent un bail de tour, à confirmer par un vrai run avant de les compter.
