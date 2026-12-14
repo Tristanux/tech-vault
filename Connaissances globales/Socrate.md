@@ -30,8 +30,9 @@ règles d'un projet s'appliquent à ses agents, pas à lui.
 - Dossier de travail `/home/workshop` (`terminal.cwd`) : c'est ce qui charge la page commune
   `/home/workshop/AGENTS.md` (Hermes ne lit un `AGENTS.md` que dans le dossier de travail
   ou son dépôt git).
-- Les questions à choix attendent ma réponse sans limite de temps
-  (`agent.clarify_timeout: 0`) ; écrire un message à la place l'annule.
+- Plus de questions à choix (QCM) : l'outil `clarify` est retiré des outils de la
+  surface `cli` (`hermes tools disable clarify`, 2026-12-14) ; Discord le garde. Socrate
+  pose ses questions dans le texte. `agent.clarify_timeout: 0` n'a plus d'effet pour `cli`.
 - Pendant qu'il travaille, Entrée glisse mon message sans l'interrompre
   (`display.busy_input_mode: steer`). Bouton OK et Ctrl+Alt+O : plugin `quick-ok`.
 - Avatar : le robot jouet (`~/media/socrate/`, CC0).
@@ -44,5 +45,8 @@ en revue ensemble de temps en temps. Une retouche laisse le prompt aussi court o
 La page commune à tous les agents ([[Connaissances globales/Working with me|Working with me]]) passe avant : le prompt ne
 garde que ce qui est propre à Socrate. Revu le 2026-12-11 : « Court et haut niveau »,
 « Vérifie ce que tu affirmes » et « Garde ce qui dure » retirés, couverts par la page.
+
+Revu le 2026-12-14 : « Ne construis pas ce qu'une conversation règle » reformulée (le petit outil
+de la machine tient dans la conversation) ; la délégation n'y figure plus, elle relève de la règle 7 de « Working with me ».
 
 À revoir : (rien)

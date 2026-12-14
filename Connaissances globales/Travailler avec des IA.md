@@ -234,10 +234,13 @@ Encore ouvert :
 - Comment l'étage « Moi » atteint les sessions de projet : Hermes ne lit un `AGENTS.md`
   que du dossier de travail jusqu'à la racine de son dépôt git (vérifié dans le code), donc
   `/home/workshop/AGENTS.md` n'atteint pas un projet ; un lien symbolique est refusé.
-  Socrate le charge par son dossier de travail. À régler au démarrage de CharSheets, puis
-  à la reconstruction de YouTube, dont l'`AGENTS.md` répète aujourd'hui l'étage « Moi » (sections *The human* et
-  *Replying*) ; celui de CharSheets le contredit (expliquer avant d'agir, attendre mon
-  accord sur les choix).
+  **Réglé pour CharSheets (2026-12-14)** : son `AGENTS.md` commence par une copie de
+  `Working with me`, puis ne garde que le spécifique au projet ; vérifié sur une session
+  fraîche. Le prix : la copie ne suit pas la note du vault, à resynchroniser à la main.
+  Reste YouTube, à la reconstruction, dont l'`AGENTS.md` répète aujourd'hui l'étage « Moi »
+  (sections *The human* et *Replying*).
+- `/compress` ne recharge pas le prompt système (vérifié 2026-12-14) : tout changement
+  d'`AGENTS.md`, de `SOUL.md`, de mémoire ou de skills demande un `/new`.
 - Comment l'interface choisit toolsets et skills au démarrage d'une session (supposé : les
   réglages `cli`, non vérifié).
 - Les traces de Hermes suffisent-elles à retrouver les phases d'un workflow.
