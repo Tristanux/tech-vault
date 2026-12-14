@@ -10,7 +10,9 @@ de la discussion, dans l'ordre où c'est venu, est archivé :
 
 **État : le mur est construit et la migration terminée (2026-12-11).** Tous les agents
 tournent sous le compte `agents` ; l'ancienne installation est supprimée. Le reste du
-schéma n'est pas construit ; YouTube est en pause jusqu'à sa reconstruction. Disposition :
+schéma n'est pas construit ; YouTube est en pause jusqu'à sa reconstruction. Premier
+terrain d'essai (2026-12-14) : CharSheets, repris des docs en une première version
+minimale, avant YouTube. Disposition :
 [[Connaissances globales/Tooling|Tooling]] ; déroulé :
 [[Archives/Mise en œuvre, étape 1 le mur|Mise en œuvre, étape 1 : le mur]].
 
@@ -191,6 +193,18 @@ consignes par bonne idée, des scripts autour, et de nouveau un système trop gr
   Avant de changer de modèle, essayer l'effort (levier recommandé par Anthropic) ; Fable
   seulement si Opus à effort élevé ne suffit pas. Les coûts de l'historique sont des
   estimations Hermes, pas une facture (abonnements).
+- **L'effort compense la précipitation, le modèle compense la compréhension.** La
+  réflexion est un brouillon avant la réponse : elle réduit les erreurs sur les problèmes
+  à plusieurs étapes (débogage, plan, contraintes croisées), n'apporte rien au mécanique,
+  ni connaissance ni goût. Elle se paie en tokens de sortie et en attente, à chaque étape
+  d'une boucle d'agent. Sur une dictée chargée, le risque d'un effort bas est l'oubli
+  d'une demande secondaire ou d'une correction, pas le contresens ; la lecture en une
+  ligne de l'agent sert de filet (raisonné, non mesuré).
+- Mode fast : Opus seulement, même qualité, réponse écrite plus vite, facturé plusieurs
+  fois plus cher, cache séparé par vitesse. Laissé de côté.
+- Continuer un même sujet sur un contexte neuf : `/compress` dans la conversation (résumé,
+  suite dans une session neuve, une seule ligne dans la liste selon la doc). La barre
+  latérale groupe par projet selon le dossier de lancement.
 - Sous-agents : utiles pour chercher ou extraire en gros volume, pas pour croiser ni juger
   (un modèle léger invente plus), ni pour des étapes dépendantes (code). Le modèle du
   sous-agent vient de `delegation.model` du profil, pas de l'agent.
@@ -220,8 +234,8 @@ Encore ouvert :
 - Comment l'étage « Moi » atteint les sessions de projet : Hermes ne lit un `AGENTS.md`
   que du dossier de travail jusqu'à la racine de son dépôt git (vérifié dans le code), donc
   `/home/workshop/AGENTS.md` n'atteint pas un projet ; un lien symbolique est refusé.
-  Socrate le charge par son dossier de travail. À régler à la reconstruction de YouTube,
-  dont l'`AGENTS.md` répète aujourd'hui l'étage « Moi » (sections *The human* et
+  Socrate le charge par son dossier de travail. À régler au démarrage de CharSheets, puis
+  à la reconstruction de YouTube, dont l'`AGENTS.md` répète aujourd'hui l'étage « Moi » (sections *The human* et
   *Replying*) ; celui de CharSheets le contredit (expliquer avant d'agir, attendre mon
   accord sur les choix).
 - Comment l'interface choisit toolsets et skills au démarrage d'une session (supposé : les
